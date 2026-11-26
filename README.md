@@ -5,7 +5,7 @@ relational tables (shipments, scan events, route segments, invoices, customers, 
 service packages, promotions). Scored with **macro F1**, so every class counts the same even though
 `normal` covers 38% of rows and `klaim_hilang` only 3%.
 
-Team **#admin123** · Kaggle *task-1-datavidia-11-0* · Python 3.14, LightGBM 4.7, XGBoost 3.4, CatBoost 1.2.
+Team **#admin123** · Kaggle *task-1-datavidia-11-0* · **final rank 101 / 213** · Python 3.14, LightGBM 4.7, XGBoost 3.4, CatBoost 1.2.
 
 ---
 
