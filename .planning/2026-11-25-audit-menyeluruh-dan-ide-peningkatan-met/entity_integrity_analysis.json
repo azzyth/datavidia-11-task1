@@ -1,0 +1,363 @@
+{
+  "shape": {
+    "train": 1243617,
+    "test": 362245
+  },
+  "classes": [
+    "gagal_antar_awal",
+    "klaim_hilang",
+    "konfirmasi_alamat",
+    "normal",
+    "retur_pengirim",
+    "rusak_perjalanan",
+    "tertunda_operasional"
+  ],
+  "shipment_id_overlap": 0,
+  "customer_id": {
+    "train_unique": 508086,
+    "test_unique": 268812,
+    "test_unique_seen_train": 237921,
+    "test_unique_new": 30891,
+    "test_rows_seen_train": 0.8858314124418557,
+    "train_rows_seen_test": 0.46814091476716707
+  },
+  "courier_id": {
+    "train_unique": 23806,
+    "test_unique": 23806,
+    "test_unique_seen_train": 23806,
+    "test_unique_new": 0,
+    "test_rows_seen_train": 1.0,
+    "train_rows_seen_test": 1.0
+  },
+  "hub_id": {
+    "train_unique": 654,
+    "test_unique": 654,
+    "test_unique_seen_train": 654,
+    "test_unique_new": 0,
+    "test_rows_seen_train": 1.0,
+    "train_rows_seen_test": 1.0
+  },
+  "package_id": {
+    "train_unique": 62,
+    "test_unique": 62,
+    "test_unique_seen_train": 62,
+    "test_unique_new": 0,
+    "test_rows_seen_train": 1.0,
+    "train_rows_seen_test": 1.0
+  },
+  "promo_id": {
+    "train_unique": 35,
+    "test_unique": 35,
+    "test_unique_seen_train": 35,
+    "test_unique_new": 0,
+    "test_rows_seen_train": 1.0,
+    "train_rows_seen_test": 1.0
+  },
+  "customer_id_referential": {
+    "train_missing_ref": 0,
+    "test_missing_ref": 0,
+    "ref_duplicate_keys": 0
+  },
+  "courier_id_referential": {
+    "train_missing_ref": 0,
+    "test_missing_ref": 0,
+    "ref_duplicate_keys": 0
+  },
+  "hub_id_referential": {
+    "train_missing_ref": 0,
+    "test_missing_ref": 0,
+    "ref_duplicate_keys": 0
+  },
+  "package_id_referential": {
+    "train_missing_ref": 0,
+    "test_missing_ref": 0,
+    "ref_duplicate_keys": 0
+  },
+  "promo_id_referential": {
+    "train_missing_ref": 1032408,
+    "test_missing_ref": 300502,
+    "ref_duplicate_keys": 0
+  },
+  "invoices": {
+    "orphan_shipments": 0,
+    "customer_mismatch": 0,
+    "duplicate_shipment_customer_pairs": 224105,
+    "exact_duplicate_full_rows_verified_separately": 0
+  },
+  "homogeneity": {
+    "customer_id": {
+      "entities": 508086,
+      "repeat_entities": 365606,
+      "all_same_among_repeat": 0,
+      "all_same_rate_repeat": 0.0,
+      "median_rows_per_entity": 2.0,
+      "p95_rows_per_entity": 5.0,
+      "max_rows_per_entity": 13
+    },
+    "courier_id": {
+      "entities": 23806,
+      "repeat_entities": 23806,
+      "all_same_among_repeat": 0,
+      "all_same_rate_repeat": 0.0,
+      "median_rows_per_entity": 52.0,
+      "p95_rows_per_entity": 65.0,
+      "max_rows_per_entity": 85
+    },
+    "hub_id": {
+      "entities": 654,
+      "repeat_entities": 654,
+      "all_same_among_repeat": 0,
+      "all_same_rate_repeat": 0.0,
+      "median_rows_per_entity": 1900.5,
+      "p95_rows_per_entity": 2473.7,
+      "max_rows_per_entity": 3068
+    },
+    "package_id": {
+      "entities": 62,
+      "repeat_entities": 62,
+      "all_same_among_repeat": 0,
+      "all_same_rate_repeat": 0.0,
+      "median_rows_per_entity": 20036.0,
+      "p95_rows_per_entity": 20316.0,
+      "max_rows_per_entity": 20447
+    },
+    "promo_id": {
+      "entities": 35,
+      "repeat_entities": 35,
+      "all_same_among_repeat": 0,
+      "all_same_rate_repeat": 0.0,
+      "median_rows_per_entity": 6224.0,
+      "p95_rows_per_entity": 6319.0,
+      "max_rows_per_entity": 1032408
+    }
+  },
+  "entity_majority_oof": {
+    "customer_id": {
+      "macro_f1": 0.28603396829849564,
+      "seen_rate": 0.8232615025365526,
+      "per_class": {
+        "gagal_antar_awal": 0.11934139137356767,
+        "klaim_hilang": 0.0304783572283131,
+        "konfirmasi_alamat": 0.5904860952704976,
+        "normal": 0.5926301874321326,
+        "retur_pengirim": 0.3639624666735916,
+        "rusak_perjalanan": 0.11309130913091309,
+        "tertunda_operasional": 0.19224797098045357
+      }
+    },
+    "courier_id": {
+      "macro_f1": 0.2670122393979521,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.30973195548090093,
+        "klaim_hilang": 0.10278353698883938,
+        "konfirmasi_alamat": 0.17533213495642672,
+        "normal": 0.641672063566428,
+        "retur_pengirim": 0.0016254472801977627,
+        "rusak_perjalanan": 0.0468025015130119,
+        "tertunda_operasional": 0.5911380359998605
+      }
+    },
+    "hub_id": {
+      "macro_f1": 0.18572021332914274,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.0,
+        "klaim_hilang": 0.11552378237319356,
+        "konfirmasi_alamat": 0.12259957226197274,
+        "normal": 0.591578899691583,
+        "retur_pengirim": 0.0,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.47033923897724983
+      }
+    },
+    "package_id": {
+      "macro_f1": 0.07879027982944477,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.0,
+        "klaim_hilang": 0.0,
+        "konfirmasi_alamat": 0.0,
+        "normal": 0.5515319588061134,
+        "retur_pengirim": 0.0,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.0
+      }
+    },
+    "promo_id": {
+      "macro_f1": 0.07879027982944477,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.0,
+        "klaim_hilang": 0.0,
+        "konfirmasi_alamat": 0.0,
+        "normal": 0.5515319588061134,
+        "retur_pengirim": 0.0,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.0
+      }
+    },
+    "ship_month": {
+      "macro_f1": 0.07879027982944477,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.0,
+        "klaim_hilang": 0.0,
+        "konfirmasi_alamat": 0.0,
+        "normal": 0.5515319588061134,
+        "retur_pengirim": 0.0,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.0
+      }
+    },
+    "customer_id+ship_month": {
+      "macro_f1": 0.13530157445544527,
+      "seen_rate": 0.13776588772909987,
+      "per_class": {
+        "gagal_antar_awal": 0.03776699443598537,
+        "klaim_hilang": 0.012956724540036279,
+        "konfirmasi_alamat": 0.15352112676056337,
+        "normal": 0.5531353520142256,
+        "retur_pengirim": 0.09646755548394893,
+        "rusak_perjalanan": 0.029257378883056535,
+        "tertunda_operasional": 0.06400588907030078
+      }
+    },
+    "courier_id+ship_month": {
+      "macro_f1": 0.2540813153953644,
+      "seen_rate": 0.9675076812233991,
+      "per_class": {
+        "gagal_antar_awal": 0.22303416753660807,
+        "klaim_hilang": 0.0757657929095109,
+        "konfirmasi_alamat": 0.21913022073026203,
+        "normal": 0.5900410140753829,
+        "retur_pengirim": 0.04333662813184924,
+        "rusak_perjalanan": 0.09082040323329926,
+        "tertunda_operasional": 0.5364409811506383
+      }
+    },
+    "hub_id+ship_month": {
+      "macro_f1": 0.1912667764347928,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.0017598873672084988,
+        "klaim_hilang": 0.11164344424420905,
+        "konfirmasi_alamat": 0.14271360484812776,
+        "normal": 0.5922782001571801,
+        "retur_pengirim": 0.0,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.4904722984268242
+      }
+    },
+    "customer_id+hub_id": {
+      "macro_f1": 0.08044519143478115,
+      "seen_rate": 0.0027315483786406907,
+      "per_class": {
+        "gagal_antar_awal": 0.0011230276826323768,
+        "klaim_hilang": 0.001059265928711403,
+        "konfirmasi_alamat": 0.0038000862327260505,
+        "normal": 0.5516640623177927,
+        "retur_pengirim": 0.002545917439534461,
+        "rusak_perjalanan": 0.0007085574414634932,
+        "tertunda_operasional": 0.0022154230006076283
+      }
+    },
+    "customer_id+courier_id": {
+      "macro_f1": 0.0788376926213437,
+      "seen_rate": 8.041060873243128e-05,
+      "per_class": {
+        "gagal_antar_awal": 6.433350488934638e-05,
+        "klaim_hilang": 0.0,
+        "konfirmasi_alamat": 5.8623949348907765e-05,
+        "normal": 0.5515419128198439,
+        "retur_pengirim": 9.116601331023795e-05,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.00010781206201349807
+      }
+    },
+    "courier_id+hub_id": {
+      "macro_f1": 0.2670122393979521,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.30973195548090093,
+        "klaim_hilang": 0.10278353698883938,
+        "konfirmasi_alamat": 0.17533213495642672,
+        "normal": 0.641672063566428,
+        "retur_pengirim": 0.0016254472801977627,
+        "rusak_perjalanan": 0.0468025015130119,
+        "tertunda_operasional": 0.5911380359998605
+      }
+    },
+    "hub_id+package_id": {
+      "macro_f1": 0.19096348520848896,
+      "seen_rate": 1.0,
+      "per_class": {
+        "gagal_antar_awal": 0.021679896621746353,
+        "klaim_hilang": 0.10151544380854394,
+        "konfirmasi_alamat": 0.1843694727091963,
+        "normal": 0.5773703336636934,
+        "retur_pengirim": 0.004668949264084663,
+        "rusak_perjalanan": 0.0023527167519791434,
+        "tertunda_operasional": 0.44478758364017895
+      }
+    },
+    "courier_id+package_id": {
+      "macro_f1": 0.1855542523899503,
+      "seen_rate": 0.4895502393421769,
+      "per_class": {
+        "gagal_antar_awal": 0.13300153781630086,
+        "klaim_hilang": 0.053416269802701914,
+        "konfirmasi_alamat": 0.15447904841814322,
+        "normal": 0.547955953671146,
+        "retur_pengirim": 0.042320875490398514,
+        "rusak_perjalanan": 0.06830126701079306,
+        "tertunda_operasional": 0.29940481452016854
+      }
+    },
+    "customer_id+package_id": {
+      "macro_f1": 0.09115989998647564,
+      "seen_rate": 0.027724773784854984,
+      "per_class": {
+        "gagal_antar_awal": 0.009719298520193759,
+        "klaim_hilang": 0.0021699258608664203,
+        "konfirmasi_alamat": 0.03442378811306907,
+        "normal": 0.5516522346269882,
+        "retur_pengirim": 0.02301832817749393,
+        "rusak_perjalanan": 0.006009218329688999,
+        "tertunda_operasional": 0.011126506277029012
+      }
+    },
+    "customer_id+courier_id+hub_id": {
+      "macro_f1": 0.0788376926213437,
+      "seen_rate": 8.041060873243128e-05,
+      "per_class": {
+        "gagal_antar_awal": 6.433350488934638e-05,
+        "klaim_hilang": 0.0,
+        "konfirmasi_alamat": 5.8623949348907765e-05,
+        "normal": 0.5515419128198439,
+        "retur_pengirim": 9.116601331023795e-05,
+        "rusak_perjalanan": 0.0,
+        "tertunda_operasional": 0.00010781206201349807
+      }
+    },
+    "courier_id+hub_id+ship_month": {
+      "macro_f1": 0.2540813153953644,
+      "seen_rate": 0.9675076812233991,
+      "per_class": {
+        "gagal_antar_awal": 0.22303416753660807,
+        "klaim_hilang": 0.0757657929095109,
+        "konfirmasi_alamat": 0.21913022073026203,
+        "normal": 0.5900410140753829,
+        "retur_pengirim": 0.04333662813184924,
+        "rusak_perjalanan": 0.09082040323329926,
+        "tertunda_operasional": 0.5364409811506383
+      }
+    }
+  },
+  "shipment_id": {
+    "numeric_suffix_parse_rate": 0.2498156586794809,
+    "min": 2.0,
+    "max": 99276733.0,
+    "target_spearman": 2.8001152050311264e-05
+  }
+}

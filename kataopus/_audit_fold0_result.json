@@ -1,0 +1,29 @@
+{
+  "fold": 0,
+  "macro_f1_argmax": 0.572545169638098,
+  "best_iter": 400,
+  "detik_fit": 231.7,
+  "detik_total": 240.5,
+  "per_class_f1": {
+    "normal": 0.771323,
+    "konfirmasi_alamat": 0.683013,
+    "tertunda_operasional": 0.734083,
+    "gagal_antar_awal": 0.416569,
+    "retur_pengirim": 0.496027,
+    "rusak_perjalanan": 0.432728,
+    "klaim_hilang": 0.474072
+  },
+  "pred_rate": {
+    "normal": 0.31731,
+    "konfirmasi_alamat": 0.20524,
+    "tertunda_operasional": 0.16135,
+    "gagal_antar_awal": 0.11034,
+    "retur_pengirim": 0.09337,
+    "rusak_perjalanan": 0.07289,
+    "klaim_hilang": 0.0395
+  },
+  "selfcheck_te": {
+    "validasi": true,
+    "latih": true
+  }
+}

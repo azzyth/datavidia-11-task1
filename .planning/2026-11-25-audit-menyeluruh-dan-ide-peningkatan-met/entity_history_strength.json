@@ -1,0 +1,71 @@
+{
+  "customer_id": {
+    "train_LOO": {
+      "coverage_gt0": 0.885430964678032,
+      "mean_all": 2.1691597975904156,
+      "mean_given_seen": 2.449835034151064,
+      "p50_given_seen": 2.0,
+      "p90_given_seen": 4.0
+    },
+    "OOF_80pct": {
+      "coverage_gt0": 0.8232615025365526,
+      "mean_all": 1.7352207311415009,
+      "mean_given_seen": 2.107739431268326,
+      "p50_given_seen": 2.0,
+      "p90_given_seen": 4.0
+    },
+    "test_from_full_train": {
+      "coverage_gt0": 0.8858314124418557,
+      "mean_all": 2.167099614901517,
+      "mean_given_seen": 2.446401859838947,
+      "p50_given_seen": 2.0,
+      "p90_given_seen": 4.0
+    }
+  },
+  "courier_id": {
+    "train_LOO": {
+      "coverage_gt0": 1.0,
+      "mean_all": 52.239136325733725,
+      "mean_given_seen": 52.239136325733725,
+      "p50_given_seen": 52.0,
+      "p90_given_seen": 62.0
+    },
+    "OOF_80pct": {
+      "coverage_gt0": 1.0,
+      "mean_all": 41.78837214351364,
+      "mean_given_seen": 41.78837214351364,
+      "p50_given_seen": 42.0,
+      "p90_given_seen": 50.0
+    },
+    "test_from_full_train": {
+      "coverage_gt0": 1.0,
+      "mean_all": 52.240726580077016,
+      "mean_given_seen": 52.240726580077016,
+      "p50_given_seen": 52.0,
+      "p90_given_seen": 62.0
+    }
+  },
+  "hub_id": {
+    "train_LOO": {
+      "coverage_gt0": 1.0,
+      "mean_all": 1960.0885706773065,
+      "mean_given_seen": 1960.0885706773065,
+      "p50_given_seen": 1955.0,
+      "p90_given_seen": 2408.0
+    },
+    "OOF_80pct": {
+      "coverage_gt0": 1.0,
+      "mean_all": 1568.0342388371982,
+      "mean_given_seen": 1568.0342388371982,
+      "p50_given_seen": 1565.0,
+      "p90_given_seen": 1929.0
+    },
+    "test_from_full_train": {
+      "coverage_gt0": 1.0,
+      "mean_all": 1960.3324490331129,
+      "mean_given_seen": 1960.3324490331129,
+      "p50_given_seen": 1956.0,
+      "p90_given_seen": 2409.0
+    }
+  }
+}

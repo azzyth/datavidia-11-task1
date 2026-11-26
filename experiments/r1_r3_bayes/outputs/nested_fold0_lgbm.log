@@ -1,0 +1,22 @@
+[context] base=115 + LOO=13; X=(1605862, 128) (822.2 MB); load=11.4s
+[features] train=746,169 valid=248,724 cols=152 A=454MB B=151MB
+[features] siap dalam 2.4s; self-check={'valid': True, 'train': True}
+[model:lgbm] best_iter=400; fit+predict=258.4s; early_stopping=False; n_jobs=4
+[inner:0] selesai; train=746,169 valid=248,724
+[features] train=746,170 valid=248,723 cols=152 A=454MB B=151MB
+[features] siap dalam 2.1s; self-check={'train': True, 'valid': True}
+[model:lgbm] best_iter=400; fit+predict=268.2s; early_stopping=False; n_jobs=4
+[inner:1] selesai; train=746,170 valid=248,723
+[features] train=746,170 valid=248,723 cols=152 A=454MB B=151MB
+[features] siap dalam 2.2s; self-check={'train': True, 'valid': True}
+[model:lgbm] best_iter=400; fit+predict=226.6s; early_stopping=False; n_jobs=4
+[inner:2] selesai; train=746,170 valid=248,723
+[features] train=746,170 valid=248,723 cols=152 A=454MB B=151MB
+[features] siap dalam 2.2s; self-check={'train': True, 'valid': True}
+[model:lgbm] best_iter=400; fit+predict=208.8s; early_stopping=False; n_jobs=4
+[inner:3] selesai; train=746,170 valid=248,723
+[features] train=994,893 valid=248,724 cols=152 A=605MB B=151MB
+[features] siap dalam 1.9s; self-check={'valid': True, 'train': True}
+[model:lgbm] best_iter=400; fit+predict=250.9s; early_stopping=False; n_jobs=4
+[outer-result:r1] raw=0.568682938; original=0.578357457; residual=0.578357457; delta=+0.000000000
+[nested-done] total=1272.2s output=C:\Users\PONGO AMD\Documents\codingstuff\KAGGLE_COMPETITIONS\DATAVIDIA\experiments\r1_r3_bayes\outputs\nested_seed20261125

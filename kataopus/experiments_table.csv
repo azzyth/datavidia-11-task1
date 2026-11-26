@@ -1,0 +1,22 @@
+id,run,setup,isi,acuan,honest_fold_mean,delta,fold_positif,dF1_kelas_min,d_normal,d_konfir,d_tertun,d_gagal_,d_retur_,d_rusak_,d_klaim_,gate,runtime_s
+E0,s190_base,S190,133 fitur (acuan S190),—,0.49116,,,,,,,,,,,acuan,296.0
+E1,s190_te,S190,+ TE bersarang customer/courier/hub (24 kolom),s190_base,0.56645,0.07529,5.0,0.05,0.05,0.0564,0.1155,0.0693,0.1278,0.0524,0.0556,PASS,339.0
+E1b,s190_te_k16,S190,TE sub-fold dalam 16,s190_te,0.56746,0.00101,3.0,-0.006,0.0015,0.0037,0.0033,0.0018,0.0041,-0.0014,-0.006,REJECT,334.0
+E1c,s190_te_m,S190,"TE smoothing 0,5/3/20",s190_te,0.56712,0.00067,3.0,-0.0082,0.0017,0.0019,0.0018,0.0043,0.0005,0.0028,-0.0082,REJECT,357.0
+E2,s190_te_agg,S190,+ 13 agregat LOO entitas (tanpa label),s190_te,0.57702,0.01057,5.0,0.0002,0.001,0.0049,0.0151,0.0002,0.0234,0.0071,0.0222,PASS,671.0
+E2b,s190_te_agg2,S190,"+ LOO kurir durasi segmen & scan, LOO days_pay_max",s190_te_agg,0.57944,0.00242,5.0,-0.0001,0.0017,-0.0001,0.002,0.0043,0.0033,0.0029,0.0029,REJECT,345.0
+E3,s190_te_agg_tm,S190,"+ TE hub×bulan, courier×bulan",s190_te_agg,0.57749,0.00047,2.0,-0.002,0.0068,-0.0007,-0.0016,0.0001,-0.002,-0.0005,0.0012,REJECT,473.0
+E6a,s190_xgb_te_agg,S190,"XGBoost, fitur E2",s190_te_agg,0.58297,0.00595,5.0,-0.0013,-0.0013,0.0057,0.0047,0.0123,0.0085,0.0029,0.0087,PASS,1646.0
+E6,s190_te_agg+s190_xgb_te_agg,S190,"blend 0,5 LGBM + 0,5 XGB",s190_te_agg,0.58443,0.00741,5.0,0.0042,0.0051,0.0056,0.0057,0.0147,0.0083,0.0042,0.0082,PASS,2316.0
+E7a,s190_te_agg_l255,S190,"LGBM num_leaves 255, min_child 50",s190_te_agg,0.57609,-0.00093,1.0,-0.0037,0.0076,-0.0023,-0.0014,-0.0009,-0.0022,-0.0035,-0.0037,REJECT,357.0
+E7b,s190_te_agg_nocw,S190,LGBM tanpa class weight (scaling saja),s190_te_agg,0.579,0.00198,4.0,-0.0072,0.0174,-0.0003,-0.0029,0.0056,0.0014,-0.0002,-0.0072,REJECT,192.0
+D1,s190_te_agg_noscan,S190,diagnostik: E2 tanpa 18 kolom scan,s190_te_agg,0.57548,-0.00154,1.0,-0.0086,0.0023,-0.0036,-0.0016,-0.0007,-0.0025,-0.0086,0.0038,diagnostik,472.0
+F0,full_ns_base,FULL-noscan,115 fitur (acuan FULL),—,0.50838,,,,,,,,,,,acuan,2891.0
+F1,full_ns_te_agg,FULL-noscan,+ TE bersarang + 13 agregat LOO,full_ns_base,0.58209,0.07372,5.0,0.0434,0.0434,0.0585,0.0939,0.0634,0.1421,0.06,0.0547,PASS,2941.0
+E5,full_ns_te_agg (grid lebar),FULL-noscan,"grid scaling geomspace(0,2;2,0;21)",full_ns_te_agg,0.58216,6e-05,3.0,-0.0004,,,,,,,,REJECT,
+E4,full_ns_te_agg_cap1000 (fold 0-1),FULL-noscan,kapasitas cap 1000 (D-33),full_ns_te_agg,,-0.00064,0.0,-0.0077,,,,,,,,REJECT (2 fold),1491.0
+R1,"final_lgbm (train+test, tanpa scan)",FULL-final,kandidat: LGBM + TE + agregat LOO,"kandidat terkirim 0,5166",0.57909,0.06253,,,,,,,,,,TERPILIH,3069.0
+R2,final_xgb,FULL-final,XGBoost fitur sama,final_lgbm,0.58258,0.00348,5.0,-0.0042,,,,,,,,REJECT,2776.0
+R3,final_lgbm+final_xgb,FULL-final,"blend 0,5/0,5",final_lgbm,0.58326,0.00417,5.0,-0.0022,,,,,,,,REJECT,5845.0
+D2,s190_te_agg_cntTT,S190,diagnostik: count train+test,s190_te_agg,0.57606,-0.00096,2.0,-0.0065,,,,,,,,diagnostik,637.0
+D3,s190_te_aggTT,S190,diagnostik: agregat LOO train+test,s190_te_agg,0.57662,-0.0004,3.0,-0.0045,,,,,,,,diagnostik,671.0

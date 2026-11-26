@@ -1,0 +1,22 @@
+{
+  "model": "lgbm",
+  "outer_fold": 0,
+  "outer_seed": 20261125,
+  "inner_seed": 20261126,
+  "inner_folds": 4,
+  "drop_scan": true,
+  "early_stopping": false,
+  "fixed_iterations": 400,
+  "n_jobs": 4,
+  "te_inner_folds": 8,
+  "te_inner_seed": 20261123,
+  "model_seed": 42,
+  "best_iteration": 400,
+  "fit_seconds": 250.87211084365845,
+  "macro_f1_argmax": 0.5686829379021996,
+  "self_check": {
+    "valid": true,
+    "train": true
+  },
+  "feature_count": 152
+}

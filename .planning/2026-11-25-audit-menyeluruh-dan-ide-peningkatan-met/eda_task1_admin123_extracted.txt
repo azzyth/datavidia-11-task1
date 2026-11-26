@@ -1,0 +1,146 @@
+
+===== PAGE 1 =====
+EDA — Task 1 DataVidia 11.0
+Tim #admin123 · Klasifikasi status_penanganan  (7 kelas, macro-F1) · run run_20261123T025538Z_s42  · disusun 23 November 2026
+Dokumen ini merangkum exploratory data analysis yang benar-benar dijalankan di notebook
+#admin123_Task1_Notebook.ipynb : Fase 1 (load 9 tabel, audit label, audit struktur & kebocoran) dan Fase 2 (EDA class-first
+dengan Information Value + adversarial validation). Setiap angka di sini diambil dari output sel atau artefak CSV di folder
+artifacts/ ; tidak ada angka tambahan yang dihitung ulang untuk laporan ini.
+1. Struktur data: sembilan tabel relasional
+Sembilan tabel dibaca dengan dtype yang sudah dioptimalkan; total memori in-memory 1.371 MB. Tabel induk berlabel
+adalah shipments ; tiga tabel anak harus diagregasi per shipment_id ; lima tabel sisanya adalah dimensi.
+Tabel Baris train Kolom Baris test Kolom Ukuran train Peran
+shipments 1.243.617 38 362.245 37 232,8 MB induk berlabel
+customers 573.841 14 573.841 14 24,7 MB dimensi (identik)
+couriers 23.806 11 23.806 11 1,4 MB dimensi (identik)
+hubs 654 9 654 9 <0,1 MB dimensi (identik)
+service_packages 62 10 62 10 <0,1 MB dimensi (identik)
+promotions 34 6 34 6 <0,1 MB dimensi (identik)
+scan_events 6.837.111 8 1.993.132 8 492,3 MB anak (agregasi)
+route_segments 2.200.148 8 641.446 8 171,6 MB anak (agregasi)
+invoices 1.467.722 12 427.458 12 124,8 MB anak (agregasi)
+Cakupan tabel anak terhadap induk
+Tabel anak Baris/shipment (rata-rata) Maks Shipment tercakup Orphan
+scan_events 5,498 18 100,0% 0
+route_segments 1,769 3 100,0% 0
+invoices 1,180 2 100,0% 0
+Setiap shipment punya jejak lengkap di ketiga tabel anak (cakupan 100%, tanpa orphan), jadi agregasi per shipment_id
+tidak menghasilkan baris kosong. Beban terbesar ada di scan_events : rata-rata 5,5 baris dan sampai 18 baris per pengiriman
+— ini sumber fitur proses yang tidak ada di tabel induk.
+2. Distribusi kelas dan titik nol metrik
+1.243.617
+baris train, 0 label kosong
+12,6 : 1
+rasio mayoritas : minoritas
+0,0788
+macro-F1 prediksi konstan
+"normal"
+0,3808
+akurasi prediksi konstan yang
+sama
+Kelas Jumlah Prior Bobot balanced N/(C·n) Proporsi
+normal 473.531 38,08% 0,3752
+konfirmasi_alamat 272.911 21,94% 0,6510
+tertunda_operasional 185.496 14,92% 0,9578
+
+===== PAGE 2 =====
+gagal_antar_awal 124.341 10,00% 1,4288
+retur_pengirim 87.740 7,06% 2,0248
+rusak_perjalanan 61.942 4,98% 2,8682
+klaim_hilang 37.656 3,03% 4,7180
+Tiga kelas di bawah 8% (retur_pengirim , rusak_perjalanan , klaim_hilang ) menyumbang 3/7 dari skor tetapi hanya 15,1%
+baris. Karena macro-F1 memberi bobot sama per kelas, prediksi konstan normal  hanya mendapat F1 0,5511 di kelas itu dan
+0,0000 di enam kelas lain, sehingga skornya jatuh ke 0,0788 walau akurasinya 38,08%. Angka ini yang dipakai sebagai titik
+nol: setiap kandidat model harus dibandingkan terhadap 0,0788 (CV) / 0,07290 (LB publik, ref 58750436).
+Multiclass murni  Tidak ada baris dengan lebih dari satu label (0 baris memuat pemisah | , ; ), dan sample_submission  berisi
+362.245 baris dengan satu nilai unik normal  — format yang harus ditiru persis.
+3. Audit struktur, kebocoran, dan kualitas data
+Pemeriksaan Hasil Implikasi
+Overlap shipment_id  train × test 0 tidak ada kebocoran ID; split bersih di level baris
+Duplikat baris (fitur identik, tanpa id &
+label) 0 tidak perlu dedup
+Grup fitur identik dengan label berbeda 0 grup (0baris) label noise dari konflik = 0; noise (bila ada) berasal dari prosesgeneratif
+Kolom dengan nilai kosong 1 kolom hanya volume_l : 2,98% train / 3,04% test
+Missingness volume_l  vs kelas 2,89%–3,03% tidak berkorelasi kelas → boleh diimputasi tanpa sinyal label
+Nilai sentinel (-1 / -99 / 99 / 999 / 9999) 3 kolom volume_l  2, distance_km  119, varian_cuaca_rute  1
+Tabel dimensi train vs test 5/5 identik aman sebagai lookup, tidak ada risiko drift dimensi
+Kardinalitas dan entity berulang
+Sebaran kardinalitas fitur shipments : 15 kolom rendah (<13 nilai), 6 sedang (13–100), 15 tinggi (>100).
+Kandidat encoding: customer_id  508.086 nilai unik di train vs 268.812 di test, courier_id  23.806, hub_id  654. Numerik
+kontinu juga berkardinalitas tinggi (distance_km  18.525, deklared_value  3.015, weight_kg  4.283).
+Customer berulang: 508.086 customer unik untuk 1.243.617 shipment (rata-rata 2,45 baris, maks 13); 237.921 customer
+muncul di train dan test. Seluruh 23.806 courier dan 654 hub juga dipakai di kedua split.
+Konsekuensi penting: test tidak memisahkan entity, sehingga group split (per customer/courier) akan membuat validasi
+lebih keras daripada test sebenarnya. Skema yang meniru test adalah stratifikasi per baris — keputusan ini yang diuji ulang
+lewat adversarial validation di bagian 5.
+4. EDA class-first: fitur yang benar-benar memisahkan kelas
+Alih-alih membaca korelasi global, setiap fitur diuji dengan Information Value one-vs-rest (binning desil untuk numerik,
+NaN sebagai bin sendiri, smoothing 0,5). IV dihitung untuk 31 fitur shipments  non-ID × 7 kelas = 217 baris tabel IV.
+Peringkat Fitur MeanIV Kekuatan
+1 declared_value 0,1851 kuat(>0,1)
+2 distance_km 0,1074 kuat
+3 ship_month 0,0212 sedang
+4 jumlah_catatan 0,0076 lemah
+
+===== PAGE 3 =====
+5 ship_hour 0,0044 lemah
+6 kota_tujuan 0,0006 lemah
+7 kota_asal 0,0004 lemah
+8 order_to_ship_hours 0,0004 lemah
+9–15 indeks_waktu_proses, faktor_muatan_internal, berat_volumetrik, prioritas_pengiriman, volume_l,varian_cuaca_rute, skor_kualitas_cek ≤0,0002 lemah
+Dari 31 fitur induk, 28 punya mean IV < 0,02 — praktis distraktor bila dipakai sendirian. Sinyal kuat sangat terpusat pada
+dua kolom: nilai barang dan jarak.
+Fitur terkuat per kelas (IV one-vs-rest)
+Kelas Fitur teratas IV Catatan
+klaim_hilang declared_value 1,256 sinyal terkuat di seluruh dataset
+rusak_perjalanan distance_km 0,655 jarak jauh → kerusakan
+tertunda_operasional ship_month 0,121 pola musiman/bulan pengiriman
+normal distance_km 0,041 jarak pendek cenderung normal
+konfirmasi_alamat jumlah_catatan 0,033 catatan alamat menandai kasus alamat
+gagal_antar_awal distance_km 0,013 sinyal lemah
+retur_pengirim declared_value 0,005 nyaris tanpa sinyal di tabel induk
+Dua kelas tersulit (gagal_antar_awal  dan retur_pengirim ) hampir tidak terpisahkan memakai kolom induk saja. Inilah dasar
+keputusan Fase 4: menambah agregasi tiga tabel anak (jumlah scan, status scan terakhir, jumlah/rataan segmen, ringkasan
+invoice) — 51 kolom agregat baru, bukan menambah transformasi pada kolom yang sudah lemah.
+5. Adversarial validation: apakah train dan test bisa dibedakan?
+0,5154
+AUC adversarial (holdout 25%)
+AMAN
+verdict: <0,55
+1.605.862 × 36
+matriks train+test
+0,74 → 0,52
+AUC bila kategori di-encode
+per split
+LightGBM dilatih membedakan train (label 0) dan test (label 1) memakai 36 kolom shipments . AUC 0,5154 berarti split
+train/test praktis acak: tidak ada fitur yang membocorkan asal baris, sehingga skema CV per baris memang meniru test. Fitur
+"paling membedakan" hanya berselisih tipis di sekitar 500 (customer_id  507, indeks_rute_sekunder  503, hub_id  502) —
+level noise, bukan drift nyata.
+Jebakan yang tertangkap di sini: bila kolom kategorikal di-encode terpisah pada train dan test, kode kategori bergeser
+dan model melihat drift palsu (AUC 0,74). Encode setelah concat menghasilkan 0,52. Kesalahan encoding ini akan membuat
+orang menyimpulkan "ada drift" padahal tidak ada.
+6. Yang ditetapkan EDA ini untuk fase berikutnya
+Gate Temuan EDA Keputusan turunan
+GATE
+1 multiclass murni, 7 kelas, 12,6:1, tanpa konflik label titik nol 0,0788 (CV) / 0,07290 (LB); submission format divalidasisebelum modeling
+GATE
+1 customer/courier/hub muncul di kedua split stratifikasi per baris; group split ditolak karena mismatch dengantest
+GATE
+2
+28/31 fitur induk mean IV < 0,02; sinyal di
+declared_value & distance_km
+feature engineering diarahkan ke agregasi tabel anak + interaksi,
+bukan menambah kolom induk
+
+===== PAGE 4 =====
+GATE
+2 AUC adversarial 0,5154 (aman) CV per baris dipakai; gap CV–LB tetap dipantau di submission akhir
+GATE
+2 bobot balanced naif mencapai 4,72 untuk klaim_hilang koreksi imbalance diuji dengan cap, dihitung dari train-fold saja
+Batas dokumen ini. (1) Semua angka berasal dari output sel notebook Fase 1–2 dan artifacts/fase1_class_distribution.csv ; tidak ada
+perhitungan baru. (2) Ada satu ketidakcocokan kecil yang sengaja dicatat: output sel adversarial menulis AUC 0,5154, sedangkan ringkasan
+artifacts/fase10_summary.csv  mencatat 0,5162 — keduanya tetap di bawah ambang 0,55 dan tidak mengubah kesimpulan. (3) EDA ini
+tidak memeriksa distribusi fitur turunan tabel anak per kelas; agregasi tersebut baru dibuat di Fase 4, sehingga klaim sinyal di bagian 4 hanya
+berlaku untuk kolom induk. (4) Tidak ada grafik distribusi per kelas; analisis visual belum dijalankan — laporan ini murni tabular.
+Sumber: #admin123_Task1_Notebook.ipynb  (Fase 1.1–1.6, 2.1–2.2) · artifacts/fase1_class_distribution.csv  ·
+artifacts/fase10_summary.csv  · artifacts/metrics_summary.csv  · writeup_task1.md .

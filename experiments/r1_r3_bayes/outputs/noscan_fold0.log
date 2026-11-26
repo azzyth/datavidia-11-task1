@@ -1,0 +1,12 @@
+[context] base=115 + LOO=13; X=(1605862, 128) (822.2 MB); load=6.9s
+[features] train=994,893 valid=248,724 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 1.9s; self-check={'valid': True, 'train': True}
+C:\Users\PONGO AMD\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[model:lgbm] best_iter=269; fit+predict=295.6s; early_stopping=True; n_jobs=4
+[fold:lgbm:0] macro=0.567328674; best_iter=269; checkpoint tersimpan
+[features] train=994,893 valid=248,724 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.8s; self-check={'valid': True, 'train': True}
+[model:xgb] best_iter=302; fit+predict=400.1s; early_stopping=True; n_jobs=4
+[fold:xgb:0] macro=0.565879145; best_iter=302; checkpoint tersimpan
+[done] total=701.6s output=C:\Users\PONGO AMD\Documents\codingstuff\KAGGLE_COMPETITIONS\DATAVIDIA\experiments\r1_r3_bayes\outputs\noscan

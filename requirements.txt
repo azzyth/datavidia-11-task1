@@ -1,0 +1,9 @@
+# Tested with Python 3.14.7 on the exact versions below
+# (see experiments/r1_r3_bayes/run_manifest.json for the recorded environment).
+# Looser pins are used so the pipeline also installs on older interpreters.
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.4
+lightgbm>=4.0
+xgboost>=2.0
+catboost>=1.2

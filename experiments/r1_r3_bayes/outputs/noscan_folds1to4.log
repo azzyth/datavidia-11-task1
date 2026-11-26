@@ -1,0 +1,44 @@
+[context] base=115 + LOO=13; X=(1605862, 128) (822.2 MB); load=9.3s
+[features] train=994,893 valid=248,724 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.6s; self-check={'train': True, 'valid': True}
+C:\Users\PONGO AMD\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[model:lgbm] best_iter=400; fit+predict=409.5s; early_stopping=True; n_jobs=4
+[fold:lgbm:1] macro=0.569031658; best_iter=400; checkpoint tersimpan
+[features] train=994,894 valid=248,723 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.3s; self-check={'train': True, 'valid': True}
+C:\Users\PONGO AMD\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[model:lgbm] best_iter=400; fit+predict=372.7s; early_stopping=True; n_jobs=4
+[fold:lgbm:2] macro=0.571277679; best_iter=400; checkpoint tersimpan
+[features] train=994,894 valid=248,723 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.7s; self-check={'train': True, 'valid': True}
+C:\Users\PONGO AMD\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[model:lgbm] best_iter=400; fit+predict=426.7s; early_stopping=True; n_jobs=4
+[fold:lgbm:3] macro=0.570312451; best_iter=400; checkpoint tersimpan
+[features] train=994,894 valid=248,723 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.9s; self-check={'train': True, 'valid': True}
+C:\Users\PONGO AMD\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[model:lgbm] best_iter=400; fit+predict=397.3s; early_stopping=True; n_jobs=4
+[fold:lgbm:4] macro=0.569322044; best_iter=400; checkpoint tersimpan
+[features] train=994,893 valid=248,724 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.6s; self-check={'train': True, 'valid': True}
+[model:xgb] best_iter=368; fit+predict=456.5s; early_stopping=True; n_jobs=4
+[fold:xgb:1] macro=0.569545745; best_iter=368; checkpoint tersimpan
+[features] train=994,894 valid=248,723 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.8s; self-check={'train': True, 'valid': True}
+[model:xgb] best_iter=393; fit+predict=458.6s; early_stopping=True; n_jobs=4
+[fold:xgb:2] macro=0.569601063; best_iter=393; checkpoint tersimpan
+[features] train=994,894 valid=248,723 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.7s; self-check={'train': True, 'valid': True}
+[model:xgb] best_iter=347; fit+predict=448.9s; early_stopping=True; n_jobs=4
+[fold:xgb:3] macro=0.568301424; best_iter=347; checkpoint tersimpan
+[features] train=994,894 valid=248,723 cols=152 A=605MB B=151MB C=220MB
+[features] siap dalam 2.6s; self-check={'train': True, 'valid': True}
+[model:xgb] best_iter=399; fit+predict=452.2s; early_stopping=True; n_jobs=4
+[fold:xgb:4] macro=0.569061617; best_iter=399; checkpoint tersimpan
+[final:r1] argmax=0.569454501; honest=0.579024092; scale_mean=[1.0, 0.9345, 0.6454, 0.7937, 0.5122, 0.5, 0.5122]
+[final:r3] argmax=0.571780370; honest=0.583783911; scale_mean=[1.0, 0.9782, 0.63, 0.7764, 0.5122, 0.5, 0.5]
+[done] total=3560.0s output=C:\Users\PONGO AMD\Documents\codingstuff\KAGGLE_COMPETITIONS\DATAVIDIA\experiments\r1_r3_bayes\outputs\noscan

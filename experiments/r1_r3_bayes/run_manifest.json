@@ -1,0 +1,30 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "threads_per_training_worker": 4,
+  "parallel_training_workers": 1,
+  "targets": {
+    "R1_honest_fold_mean": 0.5790943144540639,
+    "R3_honest_fold_mean": 0.5832616091417429,
+    "R1_argmax_fold_mean": 0.5693545020780666,
+    "R3_argmax_fold_mean": 0.5715883830420154
+  },
+  "original_sha256": {
+    "artifacts/features_train.parquet": "22c902b26043ca4fe648f9fecad7e0e4d20e923fa8585038e616263395cfe035",
+    "artifacts/features_test.parquet": "3b38edb0ade17ed15b167c32b66d3677d7ba1164b82ebf1c042de2a73dcf51f5",
+    "artifacts/folds.csv": "9f3e4352abf7ca302ac4487f75033b3c20bc71ac6ac5c78451cb1825285ad69a",
+    "kataopus/final_candidates.csv": "3e27e7423ab174bf023c30fc75f1153e33e9e85d4c0a4677113c0e2342165da7",
+    "kataopus/submission_fase11_lgbm.csv": "9e77ab9c3b998b1ea314d11ed662ea106242aafd2c70418584e2f476529fd36d"
+  },
+  "notes": [
+    "Parity reproduction memakai early stopping asli; skor development.",
+    "Nested residual memakai fixed 400 dan inner OOF; outer validation untouched.",
+    "Tidak ada output yang menimpa file pada original_sha256."
+  ]
+}

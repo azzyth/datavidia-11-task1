@@ -1,0 +1,6705 @@
+{
+  "artifacts/brainstorm_probe.csv": {
+    "rows": 44,
+    "columns": [
+      "fakta",
+      "nilai",
+      "n_baris",
+      "buktikan_dengan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {},
+    "numeric_metric_summary": {}
+  },
+  "artifacts/eda_iv_full.csv": {
+    "rows": 217,
+    "columns": [
+      "fitur",
+      "kelas",
+      "iv"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "gagal_antar_awal": 31,
+          "klaim_hilang": 31,
+          "konfirmasi_alamat": 31,
+          "normal": 31,
+          "retur_pengirim": 31,
+          "rusak_perjalanan": 31,
+          "tertunda_operasional": 31
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase10_inventory.csv": {
+    "rows": 5,
+    "columns": [
+      "berkas",
+      "lokasi",
+      "baris",
+      "kelas_unik",
+      "peran",
+      "sha256_16"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "berkas": {
+        "unique": 5,
+        "counts": {
+          "submission_fase9_best_single_lgbm.csv": 1,
+          "submission_fase9_fallback_unscaled.csv": 1,
+          "submission_fase9_final_scaled.csv": 1,
+          "submission_final.csv": 1,
+          "QUARANTINE_collapse_1class_normal__submission_baseline_majority.csv": 1
+        }
+      },
+      "lokasi": {
+        "unique": 2,
+        "counts": {
+          "artifacts/": 4,
+          "artifacts/quarantine/": 1
+        }
+      },
+      "baris": {
+        "unique": 1,
+        "counts": {
+          "362245": 5
+        }
+      },
+      "kelas_unik": {
+        "unique": 2,
+        "counts": {
+          "7": 4,
+          "1": 1
+        }
+      },
+      "peran": {
+        "unique": 4,
+        "counts": {
+          "FALLBACK": 2,
+          "SALINAN-UPLOAD": 1,
+          "UPLOAD": 1,
+          "QUARANTINE": 1
+        }
+      },
+      "sha256_16": {
+        "unique": 4,
+        "counts": {
+          "c33a515c7031c18c": 2,
+          "7bbc9bdae2264ba6": 1,
+          "a27c5f2710e54f66": 1,
+          "15c09b3af50a297c": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase10_quarantine.csv": {
+    "rows": 1,
+    "columns": [
+      "berkas_asal",
+      "berkas_karantina",
+      "baris",
+      "kelas_unik",
+      "kelas",
+      "alasan",
+      "lb_public",
+      "sha256_16"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "berkas_asal": {
+        "unique": 1,
+        "counts": {
+          "submission_baseline_majority.csv": 1
+        }
+      },
+      "berkas_karantina": {
+        "unique": 1,
+        "counts": {
+          "quarantine/QUARANTINE_collapse_1class_normal__submission_baseline_majority.csv": 1
+        }
+      },
+      "baris": {
+        "unique": 1,
+        "counts": {
+          "362245": 1
+        }
+      },
+      "kelas_unik": {
+        "unique": 1,
+        "counts": {
+          "1": 1
+        }
+      },
+      "kelas": {
+        "unique": 1,
+        "counts": {
+          "normal": 1
+        }
+      },
+      "alasan": {
+        "unique": 1,
+        "counts": {
+          "collapse: 1 dari 7 kelas (normal)": 1
+        }
+      },
+      "lb_public": {
+        "unique": 1,
+        "counts": {
+          "0.0729": 1
+        }
+      },
+      "sha256_16": {
+        "unique": 1,
+        "counts": {
+          "15c09b3af50a297c": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase10_summary.csv": {
+    "rows": 10,
+    "columns": [
+      "fase",
+      "judul",
+      "angka_kunci",
+      "sumber",
+      "status"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fase": {
+        "unique": 10,
+        "counts": {
+          "0-1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1
+        }
+      },
+      "judul": {
+        "unique": 10,
+        "counts": {
+          "Setup, metrik, audit label, titik nol": 1,
+          "EDA + adversarial validation": 1,
+          "Fold beku + OOF": 1,
+          "Preprocessing + feature engineering": 1,
+          "Modeling (linear + 3 GBDT)": 1,
+          "Error analysis + diagnosis ceiling": 1,
+          "Ensembling + class-scaling honest": 1,
+          "Final fit + parity test-time": 1,
+          "Submission multi-kandidat + sanity distribusi": 1,
+          "Wrap-up: karantina + metrics final": 1
+        }
+      },
+      "angka_kunci": {
+        "unique": 10,
+        "counts": {
+          "prior normal 0.3808 | titik nol CV 0.078790 | LB publik 0.07290": 1,
+          "AUC adversarial 0,5162 | 0 duplikat baris | 0 grup fitur-identik berlabel beda": 1,
+          "1,243,617 baris | StratifiedKFold(5) per baris | sha 4d6dd7c9bb7bb57b": 1,
+          "133 fitur (128 fold-invariant + 5 count) | probe CV 0.4812 (3_raw+child+dim) | target encoding ditolak (D-26)": 1,
+          "LGBM 0.5045 | XGB 0.4978 | CatBoost 0.4854 | LogReg 0,4540": 1,
+          "F1 terendah gagal_antar_awal 0.348 | pasangan teratas normal <-> konfirmasi_alamat 10.9% dari baris": 1,
+          "0.516565 (+0.0118 vs blend, 5/5 fold positif)": 1,
+          "fold-mean, skala identik 5/5 | parity 12/12 PASS | tanpa scaling flip 11.23%": 1,
+          "3 kandidat, guard 6/6 | terpilih final_scaled CV 0.516565 +/- 0.0008": 1,
+          "1 upload (submission_final.csv) | 1 salinan upload | 2 fallback lokal | 1 dikarantina | 5 berkas total": 1
+        }
+      },
+      "sumber": {
+        "unique": 10,
+        "counts": {
+          "fase1_class_distribution.csv + metrics_summary.csv (1-baseline-format, 3-baseline-cv)": 1,
+          "output sel Fase 2 (adversarial LGBM)": 1,
+          "folds.csv": 1,
+          "metrics_summary.csv stage 4-fe": 1,
+          "fase5_cv.csv": 1,
+          "fase6_per_class.csv + fase6_pairs.csv": 1,
+          "fase7_scaling_summary.csv": 1,
+          "fase8_parity.csv + fase8_transfer.csv": 1,
+          "fase9_candidates.csv": 1,
+          "fase10_inventory.csv + fase10_quarantine.csv": 1
+        }
+      },
+      "status": {
+        "unique": 1,
+        "counts": {
+          "selesai": 10
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase1_class_distribution.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "count",
+      "prior",
+      "weight_balanced_N/(C*count)"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "count": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      },
+      "prior": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 1,
+          "0.2194493963977655": 1,
+          "0.1491584627743107": 1,
+          "0.0999833550039923": 1,
+          "0.0705522681018352": 1,
+          "0.0498079392610425": 1,
+          "0.0302794188242843": 1
+        }
+      },
+      "weight_balanced_N/(C*count)": {
+        "unique": 7,
+        "counts": {
+          "0.3751804452687816": 1,
+          "0.6509798851221513": 1,
+          "0.9577541910799772": 1,
+          "1.4288092538146824": 1,
+          "2.0248412517503014": 1,
+          "2.868160076015812": 1,
+          "4.717961850132022": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "weight_balanced_N/(C*count)": {
+        "min": 0.3751804452687816,
+        "max": 4.717961850132022,
+        "mean": 1.8605267075976755
+      }
+    }
+  },
+  "artifacts/fase4_fe_delta.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "d_2_raw+child",
+      "d_3_raw+child+dim",
+      "d_4_fe+te"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "d_2_raw+child": {
+        "unique": 5,
+        "counts": {
+          "0.1133682971246892": 1,
+          "0.1135459770098143": 1,
+          "0.1204402323378342": 1,
+          "0.1122069904566708": 1,
+          "0.1139739523483299": 1
+        }
+      },
+      "d_3_raw+child+dim": {
+        "unique": 5,
+        "counts": {
+          "0.2719954249178455": 1,
+          "0.2720105890777872": 1,
+          "0.2792001301346339": 1,
+          "0.2694128007422184": 1,
+          "0.2727280545005837": 1
+        }
+      },
+      "d_4_fe+te": {
+        "unique": 5,
+        "counts": {
+          "0.3472186386544804": 1,
+          "0.3488459259929509": 1,
+          "0.3528457301005133": 1,
+          "0.344941898430313": 1,
+          "0.3538467927358173": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase4_probe_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "1_raw",
+      "2_raw+child",
+      "3_raw+child+dim",
+      "4_fe+te"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "1_raw": {
+        "unique": 5,
+        "counts": {
+          "0.2084425582010928": 1,
+          "0.2074691697602192": 1,
+          "0.2055101357288853": 1,
+          "0.2111259271257589": 1,
+          "0.208135661584105": 1
+        }
+      },
+      "2_raw+child": {
+        "unique": 5,
+        "counts": {
+          "0.3218108553257821": 1,
+          "0.3210151467700336": 1,
+          "0.3259503680667195": 1,
+          "0.3233329175824297": 1,
+          "0.3221096139324349": 1
+        }
+      },
+      "3_raw+child+dim": {
+        "unique": 5,
+        "counts": {
+          "0.4804379831189384": 1,
+          "0.4794797588380065": 1,
+          "0.4847102658635193": 1,
+          "0.4805387278679773": 1,
+          "0.4808637160846886": 1
+        }
+      },
+      "4_fe+te": {
+        "unique": 5,
+        "counts": {
+          "0.5556611968555732": 1,
+          "0.5563150957531702": 1,
+          "0.5583558658293987": 1,
+          "0.5560678255560719": 1,
+          "0.5619824543199223": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase4_te_audit.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "tanpa_te",
+      "te_oof_style",
+      "te_fold_honest",
+      "gap_optimisme",
+      "delta_honest_vs_tanpa_te"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "tanpa_te": {
+        "unique": 5,
+        "counts": {
+          "0.4804379831189384": 1,
+          "0.4794797588380065": 1,
+          "0.4847102658635193": 1,
+          "0.4805387278679773": 1,
+          "0.4808637160846886": 1
+        }
+      },
+      "te_oof_style": {
+        "unique": 5,
+        "counts": {
+          "0.5556611968555732": 1,
+          "0.5563150957531702": 1,
+          "0.5583558658293987": 1,
+          "0.5560678255560719": 1,
+          "0.5619824543199223": 1
+        }
+      },
+      "te_fold_honest": {
+        "unique": 5,
+        "counts": {
+          "0.3692613710062414": 1,
+          "0.3675314017123513": 1,
+          "0.3656938085990163": 1,
+          "0.3700763078986531": 1,
+          "0.3726006925931959": 1
+        }
+      },
+      "gap_optimisme": {
+        "unique": 5,
+        "counts": {
+          "0.1863998258493318": 1,
+          "0.1887836940408188": 1,
+          "0.1926620572303823": 1,
+          "0.1859915176574187": 1,
+          "0.1893817617267264": 1
+        }
+      },
+      "delta_honest_vs_tanpa_te": {
+        "unique": 5,
+        "counts": {
+          "-0.111176612112697": 1,
+          "-0.1119483571256551": 1,
+          "-0.1190164572645029": 1,
+          "-0.1104624199693241": 1,
+          "-0.1082630234914927": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "delta_honest_vs_tanpa_te": {
+        "min": -0.1190164572645029,
+        "max": -0.1082630234914927,
+        "mean": -0.11217337399273437
+      }
+    }
+  },
+  "artifacts/fase5_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "lgbm",
+      "xgb",
+      "catboost"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "lgbm": {
+        "unique": 5,
+        "counts": {
+          "0.5040437589911797": 1,
+          "0.5031901300019668": 1,
+          "0.5069993586874924": 1,
+          "0.5044221154315424": 1,
+          "0.504064936413204": 1
+        }
+      },
+      "xgb": {
+        "unique": 5,
+        "counts": {
+          "0.4970899024947793": 1,
+          "0.4974927079138059": 1,
+          "0.4998158067450365": 1,
+          "0.4968234863930023": 1,
+          "0.4979948395931591": 1
+        }
+      },
+      "catboost": {
+        "unique": 5,
+        "counts": {
+          "0.4845880830652646": 1,
+          "0.484937477622995": 1,
+          "0.4867090677016685": 1,
+          "0.4850157456434514": 1,
+          "0.4859058045471601": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase5_pred_dist.csv": {
+    "rows": 21,
+    "columns": [
+      "model",
+      "kelas",
+      "prior",
+      "pred_rate",
+      "rasio_pred_prior",
+      "f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "model": {
+        "unique": 3,
+        "counts": {
+          "lgbm": 7,
+          "xgb": 7,
+          "catboost": 7
+        }
+      },
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 3,
+          "konfirmasi_alamat": 3,
+          "tertunda_operasional": 3,
+          "gagal_antar_awal": 3,
+          "retur_pengirim": 3,
+          "rusak_perjalanan": 3,
+          "klaim_hilang": 3
+        }
+      },
+      "prior": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 3,
+          "0.2194493963977655": 3,
+          "0.1491584627743107": 3,
+          "0.0999833550039923": 3,
+          "0.0705522681018352": 3,
+          "0.0498079392610425": 3,
+          "0.0302794188242843": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1": {
+        "min": 0.3482660685865347,
+        "max": 0.7272115461814197,
+        "mean": 0.49593797163932135
+      }
+    }
+  },
+  "artifacts/fase5_weight_screen.csv": {
+    "rows": 3,
+    "columns": [
+      "policy",
+      "cap",
+      "macro_f1_fold0",
+      "detik"
+    ],
+    "missing_cells": 1,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "policy": {
+        "unique": 3,
+        "counts": {
+          "balanced": 1,
+          "capped3": 1,
+          "none": 1
+        }
+      },
+      "cap": {
+        "unique": 3,
+        "counts": {
+          "nan": 1,
+          "3.0": 1,
+          "0.0": 1
+        }
+      },
+      "macro_f1_fold0": {
+        "unique": 3,
+        "counts": {
+          "0.4939775614038512": 1,
+          "0.4993135686740685": 1,
+          "0.4980888361239141": 1
+        }
+      },
+      "detik": {
+        "unique": 3,
+        "counts": {
+          "84.36934566497803": 1,
+          "80.69262146949768": 1,
+          "82.61446118354797": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1_fold0": {
+        "min": 0.4939775614038512,
+        "max": 0.4993135686740685,
+        "mean": 0.4971266554006113
+      }
+    }
+  },
+  "artifacts/fase6_ambiguity.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "support",
+      "error",
+      "error_rate",
+      "f1",
+      "mean_conf_saat_salah",
+      "pangsa_error_top2"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "support": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      },
+      "error": {
+        "unique": 7,
+        "counts": {
+          "165570": 1,
+          "112028": 1,
+          "60779": 1,
+          "78185": 1,
+          "48411": 1,
+          "29431": 1,
+          "17968": 1
+        }
+      },
+      "error_rate": {
+        "unique": 7,
+        "counts": {
+          "0.1331358448782864": 1,
+          "0.0900823967507681": 1,
+          "0.0488727638814844": 1,
+          "0.0628690344374514": 1,
+          "0.0389275797934573": 1,
+          "0.0236656462560418": 1,
+          "0.0144481781770432": 1
+        }
+      },
+      "f1": {
+        "unique": 7,
+        "counts": {
+          "0.7272115461814198": 1,
+          "0.6189724126123666": 1,
+          "0.643592687678196": 1,
+          "0.3545824690788968": 1,
+          "0.3667826200490548": 1,
+          "0.3904029396401102": 1,
+          "0.430240054195212": 1
+        }
+      },
+      "mean_conf_saat_salah": {
+        "unique": 7,
+        "counts": {
+          "0.4841094315052032": 1,
+          "0.4826948046684265": 1,
+          "0.4824584126472473": 1,
+          "0.4980156123638153": 1,
+          "0.4979394674301147": 1,
+          "0.4882219731807709": 1,
+          "0.4933513402938843": 1
+        }
+      },
+      "pangsa_error_top2": {
+        "unique": 7,
+        "counts": {
+          "0.4952588029232349": 1,
+          "0.4939747206055629": 1,
+          "0.4889024169532239": 1,
+          "0.5043166847860843": 1,
+          "0.474768131209849": 1,
+          "0.4201012537800279": 1,
+          "0.3311442564559216": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1": {
+        "min": 0.3545824690788968,
+        "max": 0.7272115461814198,
+        "mean": 0.504540675633608
+      }
+    }
+  },
+  "artifacts/fase6_confusion.csv": {
+    "rows": 147,
+    "columns": [
+      "model",
+      "true",
+      "pred",
+      "count",
+      "row_pct"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "model": {
+        "unique": 3,
+        "counts": {
+          "lgbm": 49,
+          "xgb": 49,
+          "catboost": 49
+        }
+      },
+      "true": {
+        "unique": 7,
+        "counts": {
+          "normal": 21,
+          "konfirmasi_alamat": 21,
+          "tertunda_operasional": 21,
+          "gagal_antar_awal": 21,
+          "retur_pengirim": 21,
+          "rusak_perjalanan": 21,
+          "klaim_hilang": 21
+        }
+      },
+      "pred": {
+        "unique": 7,
+        "counts": {
+          "normal": 21,
+          "konfirmasi_alamat": 21,
+          "tertunda_operasional": 21,
+          "gagal_antar_awal": 21,
+          "retur_pengirim": 21,
+          "rusak_perjalanan": 21,
+          "klaim_hilang": 21
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase6_errors.csv": {
+    "rows": 200,
+    "columns": [
+      "shipment_id",
+      "label_asli",
+      "prediksi",
+      "p_pred",
+      "p_true",
+      "peringkat_asli",
+      "n_ev",
+      "n_upaya_antar",
+      "n_selesai",
+      "gap_mean",
+      "gap_sum",
+      "n_manual",
+      "scanq_mean",
+      "seg_dur_sum",
+      "has_klaim",
+      "n_klaim",
+      "n_seg",
+      "channel",
+      "pickup_type",
+      "goods_category",
+      "dest_region"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "label_asli": {
+        "unique": 7,
+        "counts": {
+          "retur_pengirim": 41,
+          "rusak_perjalanan": 33,
+          "klaim_hilang": 32,
+          "konfirmasi_alamat": 31,
+          "tertunda_operasional": 29,
+          "gagal_antar_awal": 26,
+          "normal": 8
+        }
+      },
+      "prediksi": {
+        "unique": 4,
+        "counts": {
+          "normal": 140,
+          "tertunda_operasional": 54,
+          "klaim_hilang": 5,
+          "rusak_perjalanan": 1
+        }
+      },
+      "p_true": {
+        "unique": 12,
+        "counts": {
+          "0.001": 66,
+          "0.002": 50,
+          "0.003": 20,
+          "0.004": 20,
+          "0.0": 14,
+          "0.005": 13,
+          "0.006": 5,
+          "0.008": 5,
+          "0.007": 3,
+          "0.009": 2,
+          "0.011": 1,
+          "0.015": 1
+        }
+      },
+      "peringkat_asli": {
+        "unique": 6,
+        "counts": {
+          "2": 42,
+          "1": 36,
+          "5": 33,
+          "4": 32,
+          "3": 32,
+          "6": 25
+        }
+      },
+      "n_ev": {
+        "unique": 11,
+        "counts": {
+          "5.0": 47,
+          "6.0": 39,
+          "7.0": 33,
+          "4.0": 29,
+          "8.0": 22,
+          "9.0": 15,
+          "3.0": 10,
+          "2.0": 2,
+          "12.0": 1,
+          "10.0": 1,
+          "11.0": 1
+        }
+      },
+      "n_upaya_antar": {
+        "unique": 5,
+        "counts": {
+          "1.0": 80,
+          "0.0": 63,
+          "2.0": 38,
+          "3.0": 15,
+          "4.0": 4
+        }
+      },
+      "n_selesai": {
+        "unique": 2,
+        "counts": {
+          "1.0": 155,
+          "0.0": 45
+        }
+      },
+      "n_manual": {
+        "unique": 5,
+        "counts": {
+          "0.0": 105,
+          "1.0": 63,
+          "2.0": 20,
+          "3.0": 9,
+          "4.0": 3
+        }
+      },
+      "has_klaim": {
+        "unique": 2,
+        "counts": {
+          "0.0": 168,
+          "1.0": 32
+        }
+      },
+      "n_klaim": {
+        "unique": 2,
+        "counts": {
+          "0.0": 168,
+          "1.0": 32
+        }
+      },
+      "n_seg": {
+        "unique": 3,
+        "counts": {
+          "2.0": 97,
+          "1.0": 78,
+          "3.0": 25
+        }
+      },
+      "channel": {
+        "unique": 4,
+        "counts": {
+          "aplikasi": 86,
+          "web": 51,
+          "agen": 38,
+          "korporat": 25
+        }
+      },
+      "pickup_type": {
+        "unique": 3,
+        "counts": {
+          "jemput": 107,
+          "dropoff": 50,
+          "agen": 43
+        }
+      },
+      "goods_category": {
+        "unique": 6,
+        "counts": {
+          "dokumen": 41,
+          "makanan": 39,
+          "perabot": 38,
+          "kesehatan": 37,
+          "elektronik": 30,
+          "fashion": 15
+        }
+      },
+      "dest_region": {
+        "unique": 7,
+        "counts": {
+          "jawa_timur": 40,
+          "sulawesi": 32,
+          "kalimantan": 28,
+          "jawa_tengah": 28,
+          "jawa_barat": 26,
+          "bali_nusa": 23,
+          "sumatera": 23
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase6_examples.csv": {
+    "rows": 30,
+    "columns": [
+      "shipment_id",
+      "label_asli",
+      "prediksi",
+      "p_pred",
+      "p_true",
+      "peringkat_asli",
+      "n_ev",
+      "n_upaya_antar",
+      "n_selesai",
+      "gap_mean",
+      "gap_sum",
+      "n_manual",
+      "scanq_mean",
+      "seg_dur_sum",
+      "has_klaim",
+      "n_klaim",
+      "n_seg",
+      "channel",
+      "pickup_type",
+      "goods_category",
+      "dest_region",
+      "pasangan",
+      "arah"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "label_asli": {
+        "unique": 4,
+        "counts": {
+          "konfirmasi_alamat": 15,
+          "normal": 5,
+          "gagal_antar_awal": 5,
+          "retur_pengirim": 5
+        }
+      },
+      "prediksi": {
+        "unique": 4,
+        "counts": {
+          "konfirmasi_alamat": 15,
+          "normal": 5,
+          "gagal_antar_awal": 5,
+          "retur_pengirim": 5
+        }
+      },
+      "peringkat_asli": {
+        "unique": 6,
+        "counts": {
+          "1": 15,
+          "2": 5,
+          "3": 4,
+          "5": 4,
+          "4": 1,
+          "6": 1
+        }
+      },
+      "n_ev": {
+        "unique": 8,
+        "counts": {
+          "7.0": 6,
+          "8.0": 6,
+          "6.0": 4,
+          "5.0": 4,
+          "4.0": 4,
+          "9.0": 3,
+          "3.0": 2,
+          "12.0": 1
+        }
+      },
+      "n_upaya_antar": {
+        "unique": 8,
+        "counts": {
+          "3.0": 7,
+          "2.0": 6,
+          "1.0": 5,
+          "4.0": 4,
+          "0.0": 4,
+          "7.0": 2,
+          "5.0": 1,
+          "8.0": 1
+        }
+      },
+      "n_selesai": {
+        "unique": 2,
+        "counts": {
+          "0.0": 15,
+          "1.0": 15
+        }
+      },
+      "n_manual": {
+        "unique": 4,
+        "counts": {
+          "1.0": 14,
+          "2.0": 8,
+          "0.0": 5,
+          "3.0": 3
+        }
+      },
+      "has_klaim": {
+        "unique": 2,
+        "counts": {
+          "0.0": 24,
+          "1.0": 6
+        }
+      },
+      "n_klaim": {
+        "unique": 2,
+        "counts": {
+          "0.0": 24,
+          "1.0": 6
+        }
+      },
+      "n_seg": {
+        "unique": 3,
+        "counts": {
+          "2.0": 13,
+          "1.0": 12,
+          "3.0": 5
+        }
+      },
+      "channel": {
+        "unique": 4,
+        "counts": {
+          "aplikasi": 10,
+          "agen": 8,
+          "web": 7,
+          "korporat": 5
+        }
+      },
+      "pickup_type": {
+        "unique": 3,
+        "counts": {
+          "dropoff": 17,
+          "agen": 7,
+          "jemput": 6
+        }
+      },
+      "goods_category": {
+        "unique": 6,
+        "counts": {
+          "fashion": 8,
+          "kesehatan": 6,
+          "makanan": 6,
+          "dokumen": 5,
+          "elektronik": 3,
+          "perabot": 2
+        }
+      },
+      "dest_region": {
+        "unique": 7,
+        "counts": {
+          "jawa_tengah": 8,
+          "jawa_timur": 6,
+          "sulawesi": 4,
+          "sumatera": 4,
+          "bali_nusa": 3,
+          "jawa_barat": 3,
+          "kalimantan": 2
+        }
+      },
+      "pasangan": {
+        "unique": 3,
+        "counts": {
+          "normal vs konfirmasi_alamat": 10,
+          "konfirmasi_alamat vs gagal_antar_awal": 10,
+          "konfirmasi_alamat vs retur_pengirim": 10
+        }
+      },
+      "arah": {
+        "unique": 6,
+        "counts": {
+          "normal->konfirmasi_alamat": 5,
+          "konfirmasi_alamat->normal": 5,
+          "konfirmasi_alamat->gagal_antar_awal": 5,
+          "gagal_antar_awal->konfirmasi_alamat": 5,
+          "konfirmasi_alamat->retur_pengirim": 5,
+          "retur_pengirim->konfirmasi_alamat": 5
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase6_pair_probe.csv": {
+    "rows": 3,
+    "columns": [
+      "pasangan",
+      "n",
+      "auc_probe",
+      "auc_std",
+      "akurasi_probe",
+      "akurasi_std",
+      "akurasi_pasangan_multiclass",
+      "selisih_probe_minus_multiclass"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "pasangan": {
+        "unique": 3,
+        "counts": {
+          "normal vs konfirmasi_alamat": 1,
+          "konfirmasi_alamat vs gagal_antar_awal": 1,
+          "konfirmasi_alamat vs retur_pengirim": 1
+        }
+      },
+      "n": {
+        "unique": 3,
+        "counts": {
+          "746442": 1,
+          "397252": 1,
+          "360651": 1
+        }
+      },
+      "auc_probe": {
+        "unique": 3,
+        "counts": {
+          "0.9425637500168323": 1,
+          "0.865079355447951": 1,
+          "0.8530386609905228": 1
+        }
+      },
+      "auc_std": {
+        "unique": 3,
+        "counts": {
+          "0.0002215502946251": 1,
+          "0.0014800541201117": 1,
+          "0.0013870334825387": 1
+        }
+      },
+      "akurasi_probe": {
+        "unique": 3,
+        "counts": {
+          "0.865491223749159": 1,
+          "0.7808947521941381": 1,
+          "0.7818583636924303": 1
+        }
+      },
+      "akurasi_std": {
+        "unique": 3,
+        "counts": {
+          "0.0004165672587724": 1,
+          "0.0018738732036423": 1,
+          "0.0010095492024964": 1
+        }
+      },
+      "akurasi_pasangan_multiclass": {
+        "unique": 3,
+        "counts": {
+          "0.6281050637557908": 1,
+          "0.5211779928106088": 1,
+          "0.5551405652556072": 1
+        }
+      },
+      "selisih_probe_minus_multiclass": {
+        "unique": 3,
+        "counts": {
+          "0.2373861599933682": 1,
+          "0.2597167593835292": 1,
+          "0.2267177984368231": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "auc_probe": {
+        "min": 0.8530386609905228,
+        "max": 0.9425637500168323,
+        "mean": 0.8868939221517688
+      },
+      "auc_std": {
+        "min": 0.0002215502946251,
+        "max": 0.0014800541201117,
+        "mean": 0.0010295459657585
+      }
+    }
+  },
+  "artifacts/fase6_pair_profile.csv": {
+    "rows": 6,
+    "columns": [
+      "profil",
+      "gap_mean",
+      "n_upaya_antar",
+      "n_selesai",
+      "n_manual",
+      "scanq_mean",
+      "seg_dur_sum",
+      "has_klaim",
+      "n_klaim",
+      "distance_km",
+      "declared_value",
+      "pasangan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "profil": {
+        "unique": 4,
+        "counts": {
+          "asli_konfirmasi_alamat": 3,
+          "asli_normal": 1,
+          "asli_gagal_antar_awal": 1,
+          "asli_retur_pengirim": 1
+        }
+      },
+      "gap_mean": {
+        "unique": 4,
+        "counts": {
+          "8.2288": 3,
+          "7.5641685": 1,
+          "8.066941": 1,
+          "8.193137": 1
+        }
+      },
+      "n_upaya_antar": {
+        "unique": 4,
+        "counts": {
+          "1.8855377": 3,
+          "1.3083452": 1,
+          "1.5815299": 1,
+          "1.5131867": 1
+        }
+      },
+      "n_selesai": {
+        "unique": 4,
+        "counts": {
+          "0.5818161": 3,
+          "0.7092271": 1,
+          "0.6481772": 1,
+          "0.66294736": 1
+        }
+      },
+      "n_manual": {
+        "unique": 4,
+        "counts": {
+          "0.9665019": 3,
+          "0.82254803": 1,
+          "1.2260638": 1,
+          "1.0264531": 1
+        }
+      },
+      "scanq_mean": {
+        "unique": 4,
+        "counts": {
+          "3.6527846": 3,
+          "3.7906442": 1,
+          "3.398056": 1,
+          "3.589322": 1
+        }
+      },
+      "seg_dur_sum": {
+        "unique": 4,
+        "counts": {
+          "24.435123": 3,
+          "21.817322": 1,
+          "23.04387": 1,
+          "24.17385": 1
+        }
+      },
+      "has_klaim": {
+        "unique": 4,
+        "counts": {
+          "0.16188428": 3,
+          "0.16261871": 1,
+          "0.14925085": 1,
+          "0.37237293": 1
+        }
+      },
+      "n_klaim": {
+        "unique": 4,
+        "counts": {
+          "0.16188428": 3,
+          "0.16261871": 1,
+          "0.14925085": 1,
+          "0.37237293": 1
+        }
+      },
+      "distance_km": {
+        "unique": 4,
+        "counts": {
+          "893.2958": 3,
+          "842.30096": 1,
+          "856.2344": 1,
+          "889.37024": 1
+        }
+      },
+      "declared_value": {
+        "unique": 4,
+        "counts": {
+          "134808.95": 3,
+          "116181.77": 1,
+          "131354.86": 1,
+          "122482.66": 1
+        }
+      },
+      "pasangan": {
+        "unique": 3,
+        "counts": {
+          "normal vs konfirmasi_alamat": 2,
+          "konfirmasi_alamat vs gagal_antar_awal": 2,
+          "konfirmasi_alamat vs retur_pengirim": 2
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase6_pairs.csv": {
+    "rows": 21,
+    "columns": [
+      "kelas_a",
+      "kelas_b",
+      "a_ke_b",
+      "b_ke_a",
+      "total",
+      "pangsa_error",
+      "gain_maks_jika_beres"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas_a": {
+        "unique": 6,
+        "counts": {
+          "normal": 6,
+          "konfirmasi_alamat": 5,
+          "tertunda_operasional": 4,
+          "gagal_antar_awal": 3,
+          "retur_pengirim": 2,
+          "rusak_perjalanan": 1
+        }
+      },
+      "kelas_b": {
+        "unique": 6,
+        "counts": {
+          "klaim_hilang": 6,
+          "rusak_perjalanan": 5,
+          "retur_pengirim": 4,
+          "gagal_antar_awal": 3,
+          "tertunda_operasional": 2,
+          "konfirmasi_alamat": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase6_per_class.csv": {
+    "rows": 21,
+    "columns": [
+      "model",
+      "kelas",
+      "support",
+      "precision",
+      "recall",
+      "f1",
+      "pred_rate"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "model": {
+        "unique": 3,
+        "counts": {
+          "lgbm": 7,
+          "xgb": 7,
+          "catboost": 7
+        }
+      },
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 3,
+          "konfirmasi_alamat": 3,
+          "tertunda_operasional": 3,
+          "gagal_antar_awal": 3,
+          "retur_pengirim": 3,
+          "rusak_perjalanan": 3,
+          "klaim_hilang": 3
+        }
+      },
+      "support": {
+        "unique": 7,
+        "counts": {
+          "473531": 3,
+          "272911": 3,
+          "185496": 3,
+          "124341": 3,
+          "87740": 3,
+          "61942": 3,
+          "37656": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1": {
+        "min": 0.3482660685865347,
+        "max": 0.7272115461814198,
+        "mean": 0.49593797163932135
+      }
+    }
+  },
+  "artifacts/fase6_segments.csv": {
+    "rows": 49,
+    "columns": [
+      "segmen",
+      "nilai",
+      "n",
+      "error_rate",
+      "lift_vs_keseluruhan",
+      "pangsa_seluruh_error"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {},
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase7_blend.csv": {
+    "rows": 9,
+    "columns": [
+      "kandidat",
+      "oof",
+      "fold_mean",
+      "fold_std",
+      "gain_vs_best_single"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 9,
+        "counts": {
+          "weighted honest (w per fold)": 1,
+          "mean lgbm+xgb": 1,
+          "single_lgbm": 1,
+          "mean3 (equal)": 1,
+          "geo3 (log-mean)": 1,
+          "mean lgbm+catboost": 1,
+          "single_xgb": 1,
+          "mean xgb+catboost": 1,
+          "single_catboost": 1
+        }
+      },
+      "oof": {
+        "unique": 9,
+        "counts": {
+          "0.5052114885924811": 1,
+          "0.5047427572520221": 1,
+          "0.504540675633608": 1,
+          "0.5015019953014525": 1,
+          "0.501469007784342": 1,
+          "0.5007254981706147": 1,
+          "0.4978430070150401": 1,
+          "0.4945175630573568": 1,
+          "0.4854302322693161": 1
+        }
+      },
+      "fold_mean": {
+        "unique": 9,
+        "counts": {
+          "0.5052129222636521": 1,
+          "0.5047441821621809": 1,
+          "0.504544059905077": 1,
+          "0.5015034959041799": 1,
+          "0.5014707487128909": 1,
+          "0.5007260691676096": 1,
+          "0.4978433486279566": 1,
+          "0.4945196561881413": 1,
+          "0.4854312357161079": 1
+        }
+      },
+      "fold_std": {
+        "unique": 9,
+        "counts": {
+          "0.0014262741592199": 1,
+          "0.0010983736933531": 1,
+          "0.0014453675201313": 1,
+          "0.0011708210225275": 1,
+          "0.0012195301367729": 1,
+          "0.0011091883992917": 1,
+          "0.0011878856742631": 1,
+          "0.001242923412405": 1,
+          "0.0008639163163094": 1
+        }
+      },
+      "gain_vs_best_single": {
+        "unique": 9,
+        "counts": {
+          "0.0006688623585751": 1,
+          "0.0002001222571038": 1,
+          "0.0": 1,
+          "-0.0030405640008971": 1,
+          "-0.0030733111921861": 1,
+          "-0.0038179907374673": 1,
+          "-0.0067007112771203": 1,
+          "-0.0100244037169356": 1,
+          "-0.019112824188969": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase7_blend_weights.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "w_lgbm",
+      "w_xgb",
+      "w_catboost",
+      "jumlah",
+      "f1_fit_4fold",
+      "f1_fold_val"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "w_lgbm": {
+        "unique": 3,
+        "counts": {
+          "0.74": 2,
+          "0.68": 2,
+          "0.8": 1
+        }
+      },
+      "w_xgb": {
+        "unique": 3,
+        "counts": {
+          "0.26": 2,
+          "0.32": 2,
+          "0.2": 1
+        }
+      },
+      "w_catboost": {
+        "unique": 1,
+        "counts": {
+          "0.0": 5
+        }
+      },
+      "jumlah": {
+        "unique": 1,
+        "counts": {
+          "1.0": 5
+        }
+      },
+      "f1_fit_4fold": {
+        "unique": 5,
+        "counts": {
+          "0.5055758635475617": 1,
+          "0.5054223856027795": 1,
+          "0.5046478197302956": 1,
+          "0.5054133919732822": 1,
+          "0.505420269706596": 1
+        }
+      },
+      "f1_fold_val": {
+        "unique": 5,
+        "counts": {
+          "0.5042467993564383": 1,
+          "0.5045537818082155": 1,
+          "0.5077301732879635": 1,
+          "0.5048988348078066": 1,
+          "0.5046350220578366": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_fit_4fold": {
+        "min": 0.5046478197302956,
+        "max": 0.5055758635475617,
+        "mean": 0.5052959461121029
+      },
+      "f1_fold_val": {
+        "min": 0.5042467993564383,
+        "max": 0.5077301732879635,
+        "mean": 0.5052129222636521
+      }
+    }
+  },
+  "artifacts/fase7_candidates.csv": {
+    "rows": 11,
+    "columns": [
+      "kandidat",
+      "jenis",
+      "fold_mean",
+      "fold_std",
+      "gain_vs_best_single"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 11,
+        "counts": {
+          "scale[mean lgbm+xgb]": 1,
+          "scale[single_lgbm]": 1,
+          "weighted honest (w per fold)": 1,
+          "mean lgbm+xgb": 1,
+          "single_lgbm": 1,
+          "mean3 (equal)": 1,
+          "geo3 (log-mean)": 1,
+          "mean lgbm+catboost": 1,
+          "single_xgb": 1,
+          "mean xgb+catboost": 1,
+          "single_catboost": 1
+        }
+      },
+      "jenis": {
+        "unique": 2,
+        "counts": {
+          "single/blend": 9,
+          "class-scaling (honest)": 2
+        }
+      },
+      "fold_mean": {
+        "unique": 11,
+        "counts": {
+          "0.5165646337558736": 1,
+          "0.5151281445010869": 1,
+          "0.5052129222636521": 1,
+          "0.5047441821621809": 1,
+          "0.504544059905077": 1,
+          "0.5015034959041799": 1,
+          "0.5014707487128909": 1,
+          "0.5007260691676096": 1,
+          "0.4978433486279566": 1,
+          "0.4945196561881413": 1,
+          "0.4854312357161079": 1
+        }
+      },
+      "fold_std": {
+        "unique": 11,
+        "counts": {
+          "0.0008390278265251": 1,
+          "0.0012146379686928": 1,
+          "0.0014262741592199": 1,
+          "0.0010983736933531": 1,
+          "0.0014453675201313": 1,
+          "0.0011708210225275": 1,
+          "0.0012195301367729": 1,
+          "0.0011091883992917": 1,
+          "0.0011878856742631": 1,
+          "0.001242923412405": 1,
+          "0.0008639163163094": 1
+        }
+      },
+      "gain_vs_best_single": {
+        "unique": 11,
+        "counts": {
+          "0.0120205738507965": 1,
+          "0.0105840845960099": 1,
+          "0.0006688623585751": 1,
+          "0.0002001222571038": 1,
+          "0.0": 1,
+          "-0.0030405640008971": 1,
+          "-0.0030733111921861": 1,
+          "-0.0038179907374673": 1,
+          "-0.0067007112771203": 1,
+          "-0.0100244037169356": 1,
+          "-0.019112824188969": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase7_per_class.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "support",
+      "f1_best_single",
+      "f1_final",
+      "pred_rate_best_single",
+      "pred_rate_final",
+      "delta_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "support": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      },
+      "f1_best_single": {
+        "unique": 7,
+        "counts": {
+          "0.7272115461814198": 1,
+          "0.6189724126123666": 1,
+          "0.643592687678196": 1,
+          "0.3545824690788968": 1,
+          "0.3667826200490548": 1,
+          "0.3904029396401102": 1,
+          "0.430240054195212": 1
+        }
+      },
+      "f1_final": {
+        "unique": 7,
+        "counts": {
+          "0.7450130787667875": 1,
+          "0.6401911753837058": 1,
+          "0.6441634990009332": 1,
+          "0.3738769088452419": 1,
+          "0.3686930785719726": 1,
+          "0.3972324943337707": 1,
+          "0.4467662198664695": 1
+        }
+      },
+      "pred_rate_best_single": {
+        "unique": 7,
+        "counts": {
+          "0.3002797485077801": 1,
+          "0.1985563079308179": 1,
+          "0.1624849129595365": 1,
+          "0.1093576237700192": 1,
+          "0.1018914987492129": 1,
+          "0.084116733688909": 1,
+          "0.0433131743937241": 1
+        }
+      },
+      "pred_rate_final": {
+        "unique": 7,
+        "counts": {
+          "0.3244270543101292": 1,
+          "0.237503186270371": 1,
+          "0.1558823978765166": 1,
+          "0.1208056821352554": 1,
+          "0.0772472553848974": 1,
+          "0.0513043806895531": 1,
+          "0.032830043333277": 1
+        }
+      },
+      "delta_f1": {
+        "unique": 7,
+        "counts": {
+          "0.0178015325853676": 1,
+          "0.0212187627713392": 1,
+          "0.0005708113227371": 1,
+          "0.019294439766345": 1,
+          "0.0019104585229178": 1,
+          "0.0068295546936605": 1,
+          "0.0165261656712575": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_best_single": {
+        "min": 0.3545824690788968,
+        "max": 0.7272115461814198,
+        "mean": 0.504540675633608
+      },
+      "f1_final": {
+        "min": 0.3686930785719726,
+        "max": 0.7450130787667875,
+        "mean": 0.5165623506812688
+      },
+      "delta_f1": {
+        "min": 0.0005708113227371,
+        "max": 0.0212187627713392,
+        "mean": 0.012021675047660673
+      }
+    }
+  },
+  "artifacts/fase7_pred_dist.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "prior_train",
+      "pred_oof_rate",
+      "pred_test_rate",
+      "rasio_test_vs_prior"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "prior_train": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 1,
+          "0.2194493963977655": 1,
+          "0.1491584627743107": 1,
+          "0.0999833550039923": 1,
+          "0.0705522681018352": 1,
+          "0.0498079392610425": 1,
+          "0.0302794188242843": 1
+        }
+      },
+      "pred_oof_rate": {
+        "unique": 7,
+        "counts": {
+          "0.3002797485077801": 1,
+          "0.1985563079308179": 1,
+          "0.1624849129595365": 1,
+          "0.1093576237700192": 1,
+          "0.1018914987492129": 1,
+          "0.084116733688909": 1,
+          "0.0433131743937241": 1
+        }
+      },
+      "pred_test_rate": {
+        "unique": 7,
+        "counts": {
+          "0.3124459964940855": 1,
+          "0.2381150878549048": 1,
+          "0.1650788830763709": 1,
+          "0.1227981062540545": 1,
+          "0.0763737249651479": 1,
+          "0.0529586329693991": 1,
+          "0.032229568386037": 1
+        }
+      },
+      "rasio_test_vs_prior": {
+        "unique": 7,
+        "counts": {
+          "0.8205653966096942": 1,
+          "1.0850569277634583": 1,
+          "1.1067349448763706": 1,
+          "1.2281854939669827": 1,
+          "1.0825126820148432": 1,
+          "1.063256857342438": 1,
+          "1.064405118640808": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase7_scale_stability.csv": {
+    "rows": 14,
+    "columns": [
+      "target",
+      "kelas",
+      "median",
+      "min",
+      "max",
+      "sepakat_5fold"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "target": {
+        "unique": 2,
+        "counts": {
+          "single_lgbm": 7,
+          "mean lgbm+xgb": 7
+        }
+      },
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 2,
+          "konfirmasi_alamat": 2,
+          "tertunda_operasional": 2,
+          "gagal_antar_awal": 2,
+          "retur_pengirim": 2,
+          "rusak_perjalanan": 2,
+          "klaim_hilang": 2
+        }
+      },
+      "median": {
+        "unique": 8,
+        "counts": {
+          "0.5": 3,
+          "1.0": 2,
+          "0.8909000158309937": 2,
+          "0.707099974155426": 2,
+          "0.7936999797821045": 2,
+          "0.6299999952316284": 1,
+          "1.122499942779541": 1,
+          "0.5612000226974487": 1
+        }
+      },
+      "min": {
+        "unique": 8,
+        "counts": {
+          "0.5": 3,
+          "1.0": 2,
+          "0.8909000158309937": 2,
+          "0.707099974155426": 2,
+          "0.7936999797821045": 2,
+          "0.6299999952316284": 1,
+          "1.122499942779541": 1,
+          "0.5612000226974487": 1
+        }
+      },
+      "max": {
+        "unique": 7,
+        "counts": {
+          "1.0": 3,
+          "0.707099974155426": 3,
+          "0.7936999797821045": 2,
+          "0.5": 2,
+          "0.5612000226974487": 2,
+          "1.122499942779541": 1,
+          "0.8909000158309937": 1
+        }
+      },
+      "sepakat_5fold": {
+        "unique": 2,
+        "counts": {
+          "5": 11,
+          "3": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase7_scaling.csv": {
+    "rows": 10,
+    "columns": [
+      "target",
+      "fold",
+      "x_normal",
+      "x_konfirmasi_alamat",
+      "x_tertunda_operasional",
+      "x_gagal_antar_awal",
+      "x_retur_pengirim",
+      "x_rusak_perjalanan",
+      "x_klaim_hilang",
+      "f1_fit_4fold",
+      "f1_fold_unscaled",
+      "f1_fold_honest"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "target": {
+        "unique": 2,
+        "counts": {
+          "single_lgbm": 5,
+          "mean lgbm+xgb": 5
+        }
+      },
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        }
+      },
+      "x_normal": {
+        "unique": 1,
+        "counts": {
+          "1.0": 10
+        }
+      },
+      "x_konfirmasi_alamat": {
+        "unique": 3,
+        "counts": {
+          "1.122": 5,
+          "0.891": 3,
+          "1.0": 2
+        }
+      },
+      "x_tertunda_operasional": {
+        "unique": 2,
+        "counts": {
+          "0.707": 5,
+          "0.794": 5
+        }
+      },
+      "x_gagal_antar_awal": {
+        "unique": 2,
+        "counts": {
+          "0.794": 5,
+          "0.891": 5
+        }
+      },
+      "x_retur_pengirim": {
+        "unique": 2,
+        "counts": {
+          "0.707": 7,
+          "0.63": 3
+        }
+      },
+      "x_rusak_perjalanan": {
+        "unique": 1,
+        "counts": {
+          "0.5": 10
+        }
+      },
+      "x_klaim_hilang": {
+        "unique": 2,
+        "counts": {
+          "0.561": 7,
+          "0.5": 3
+        }
+      },
+      "f1_fit_4fold": {
+        "unique": 10,
+        "counts": {
+          "0.5156493769694656": 1,
+          "0.5156675270813766": 1,
+          "0.5150820454232435": 1,
+          "0.5151877287089762": 1,
+          "0.5149105533237438": 1,
+          "0.5166338433585852": 1,
+          "0.5166125812245774": 1,
+          "0.5161994910939117": 1,
+          "0.5167368578039355": 1,
+          "0.5166296890089519": 1
+        }
+      },
+      "f1_fold_unscaled": {
+        "unique": 10,
+        "counts": {
+          "0.5040437589911797": 1,
+          "0.5031901300019668": 1,
+          "0.5069993586874924": 1,
+          "0.5044221154315424": 1,
+          "0.504064936413204": 1,
+          "0.5044422322275923": 1,
+          "0.504597855802723": 1,
+          "0.5066527459184069": 1,
+          "0.5040602908194194": 1,
+          "0.5039677860427633": 1
+        }
+      },
+      "f1_fold_honest": {
+        "unique": 10,
+        "counts": {
+          "0.5148676505884608": 1,
+          "0.5147935012609162": 1,
+          "0.5171501586728057": 1,
+          "0.5138601755239967": 1,
+          "0.5149692364592551": 1,
+          "0.516281142244479": 1,
+          "0.5163590805280808": 1,
+          "0.5180241868070677": 1,
+          "0.5158648884495192": 1,
+          "0.5162938707502216": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_fit_4fold": {
+        "min": 0.5149105533237438,
+        "max": 0.5167368578039355,
+        "mean": 0.5159309693996768
+      },
+      "f1_fold_unscaled": {
+        "min": 0.5031901300019668,
+        "max": 0.5069993586874924,
+        "mean": 0.504644121033629
+      },
+      "f1_fold_honest": {
+        "min": 0.5138601755239967,
+        "max": 0.5180241868070677,
+        "mean": 0.5158463891284802
+      }
+    }
+  },
+  "artifacts/fase7_scaling_summary.csv": {
+    "rows": 2,
+    "columns": [
+      "target",
+      "base_fold_mean",
+      "in_sample",
+      "honest_fold_mean",
+      "honest_fold_std",
+      "gain_in_sample",
+      "gain_honest",
+      "fold_positif_honest"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "target": {
+        "unique": 2,
+        "counts": {
+          "single_lgbm": 1,
+          "mean lgbm+xgb": 1
+        }
+      },
+      "base_fold_mean": {
+        "unique": 2,
+        "counts": {
+          "0.504544059905077": 1,
+          "0.5047441821621809": 1
+        }
+      },
+      "in_sample": {
+        "unique": 2,
+        "counts": {
+          "0.51492205722754": 1,
+          "0.5165623506812688": 1
+        }
+      },
+      "honest_fold_mean": {
+        "unique": 2,
+        "counts": {
+          "0.5151281445010869": 1,
+          "0.5165646337558736": 1
+        }
+      },
+      "honest_fold_std": {
+        "unique": 2,
+        "counts": {
+          "0.0012146379686928": 1,
+          "0.0008390278265251": 1
+        }
+      },
+      "gain_in_sample": {
+        "unique": 2,
+        "counts": {
+          "0.010377997322463": 1,
+          "0.0118181685190879": 1
+        }
+      },
+      "gain_honest": {
+        "unique": 2,
+        "counts": {
+          "0.0105840845960099": 1,
+          "0.0118204515936927": 1
+        }
+      },
+      "fold_positif_honest": {
+        "unique": 1,
+        "counts": {
+          "5": 2
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase8_final_fit.csv": {
+    "rows": 7,
+    "columns": [
+      "kriteria",
+      "fold_mean",
+      "refit_full"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kriteria": {
+        "unique": 7,
+        "counts": {
+          "model yang menyusun prob test": 1,
+          "std macro-F1 antar fold": 1,
+          "status cap iterasi (D-33)": 1,
+          "keabsahan OOF sebagai estimasi konfigurasi": 1,
+          "transfer skala/bobot ke model test": 1,
+          "estimasi biaya latih": 1,
+          "risiko utama": 1
+        }
+      },
+      "fold_mean": {
+        "unique": 7,
+        "counts": {
+          "5 model (rata-rata 5 fold, bagging gratis)": 1,
+          "lgbm 0.0014 | xgb 0.0012 | blend (lgbm+xgb) 0.0011": 1,
+          "lgbm [400]/400, xgb [386, 398, 400]/400 (cap mengikat)": 1,
+          "sah: OOF = prediksi model fold-mean yang sama": 1,
+          "terverifikasi lintas fold (Fase 7.2 + 8.2)": 1,
+          "sudah dibayar: 141 + 180 dtk x 5 fold": 1,
+          "model per fold melihat 80% data (varian lebih tinggi)": 1
+        }
+      },
+      "refit_full": {
+        "unique": 7,
+        "counts": {
+          "1 model dilatih di 100% baris": 1,
+          "tidak terdefinisi (satu model)": 1,
+          "cap sama dipakai di 1,25x baris -> under-fit lebih parah": 1,
+          "tidak sah: OOF mengukur model lain": 1,
+          "butuh holdout baru; tidak tersedia": 1,
+          "~402 dtk (1 model, 1.25x baris/fold)": 1,
+          "kapasitas efektif berubah tanpa cara verifikasi; skala tidak terkonfirmasi": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase8_parity.csv": {
+    "rows": 12,
+    "columns": [
+      "check",
+      "lulus",
+      "detail"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "check": {
+        "unique": 12,
+        "counts": {
+          "kolom test == [shipment_id] + 133 fitur (urutan sama)": 1,
+          "tipe kolom fitur identik train vs test": 1,
+          "tidak ada kolom te_* (D-26)": 1,
+          "urutan shipment_id test == sample_submission": 1,
+          "prob test finite, tanpa NaN": 1,
+          "prob test ternormalisasi (jumlah baris = 1)": 1,
+          "resep final dapat direproduksi dari npz per model": 1,
+          "skala test == rata-rata skala 5 fold (identik)": 1,
+          "mapping indeks -> label terkunci & label valid": 1,
+          "argmax OOF jalur deployed == jalur honest (0 flip)": 1,
+          "drift massa probabilitas test vs OOF <= 10%": 1,
+          "tidak ada collapse (7 kelas terprediksi)": 1
+        }
+      },
+      "lulus": {
+        "unique": 1,
+        "counts": {
+          "True": 12
+        }
+      },
+      "detail": {
+        "unique": 12,
+        "counts": {
+          "134 kolom test": 1,
+          "1 tipe unik di train": 1,
+          "0 kolom te_*": 1,
+          "362,245 baris": 1,
+          "NaN 0": 1,
+          "max |sum-1| 2.98e-07": 1,
+          "max |selisih| 0.00e+00": 1,
+          "deviasi 0.00e+00": 1,
+          "7 label unik": 1,
+          "0 baris berbeda": 1,
+          "deviasi maksimum 0.0491": 1,
+          "7/7 kelas": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase8_scale_identity.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "skala_npz",
+      "min_5fold",
+      "max_5fold",
+      "median_5fold",
+      "identik_5fold"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "skala_npz": {
+        "unique": 7,
+        "counts": {
+          "1.0": 1,
+          "1.1225": 1,
+          "0.7937": 1,
+          "0.8909": 1,
+          "0.7071": 1,
+          "0.5": 1,
+          "0.5612": 1
+        }
+      },
+      "min_5fold": {
+        "unique": 7,
+        "counts": {
+          "1.0": 1,
+          "1.122499942779541": 1,
+          "0.7936999797821045": 1,
+          "0.8909000158309937": 1,
+          "0.707099974155426": 1,
+          "0.5": 1,
+          "0.5612000226974487": 1
+        }
+      },
+      "max_5fold": {
+        "unique": 7,
+        "counts": {
+          "1.0": 1,
+          "1.122499942779541": 1,
+          "0.7936999797821045": 1,
+          "0.8909000158309937": 1,
+          "0.707099974155426": 1,
+          "0.5": 1,
+          "0.5612000226974487": 1
+        }
+      },
+      "median_5fold": {
+        "unique": 7,
+        "counts": {
+          "1.0": 1,
+          "1.122499942779541": 1,
+          "0.7936999797821045": 1,
+          "0.8909000158309937": 1,
+          "0.707099974155426": 1,
+          "0.5": 1,
+          "0.5612000226974487": 1
+        }
+      },
+      "identik_5fold": {
+        "unique": 1,
+        "counts": {
+          "True": 7
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase8_transfer.csv": {
+    "rows": 14,
+    "columns": [
+      "skenario",
+      "oof_f1",
+      "test_flip_vs_base",
+      "test_agree_vs_base",
+      "kelas_terprediksi",
+      "max_delta_pred_rate",
+      "delta_oof_vs_base"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "oof_f1": {
+        "unique": 8,
+        "counts": {
+          "0.5165646337558736": 7,
+          "0.5047441821621809": 1,
+          "0.5157919263612063": 1,
+          "0.5173575665115804": 1,
+          "0.5149563716043419": 1,
+          "0.518039223523856": 1,
+          "0.5160096255924336": 1,
+          "0.514077583413315": 1
+        }
+      },
+      "test_flip_vs_base": {
+        "unique": 8,
+        "counts": {
+          "0.0": 7,
+          "0.1123493768029924": 1,
+          "0.0065839418073403": 1,
+          "0.0070725613880108": 1,
+          "0.0127289541608579": 1,
+          "0.0145095170395726": 1,
+          "0.0252425844387086": 1,
+          "0.0503554224350922": 1
+        }
+      },
+      "test_agree_vs_base": {
+        "unique": 8,
+        "counts": {
+          "1.0": 7,
+          "0.8876506231970076": 1,
+          "0.9934160581926595": 1,
+          "0.9929274386119892": 1,
+          "0.987271045839142": 1,
+          "0.9854904829604272": 1,
+          "0.9747574155612914": 1,
+          "0.9496445775649076": 1
+        }
+      },
+      "kelas_terprediksi": {
+        "unique": 1,
+        "counts": {
+          "7": 14
+        }
+      },
+      "max_delta_pred_rate": {
+        "unique": 8,
+        "counts": {
+          "0.0": 7,
+          "0.0430454526632527": 1,
+          "0.0065839418073403": 1,
+          "0.0070725613880108": 1,
+          "0.012728954160858": 1,
+          "0.0145095170395726": 1,
+          "0.012494306339632": 1,
+          "0.0256124998274648": 1
+        }
+      },
+      "delta_oof_vs_base": {
+        "unique": 8,
+        "counts": {
+          "0.0": 7,
+          "-0.0118204515936927": 1,
+          "-0.0007727073946672": 1,
+          "0.0007929327557067": 1,
+          "-0.0016082621515316": 1,
+          "0.0014745897679824": 1,
+          "-0.00055500816344": 1,
+          "-0.0024870503425585": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "oof_f1": {
+        "min": 0.5047441821621809,
+        "max": 0.518039223523856,
+        "mean": 0.5154949225328592
+      },
+      "max_delta_pred_rate": {
+        "min": 0.0,
+        "max": 0.0430454526632527,
+        "mean": 0.00871765951615223
+      },
+      "delta_oof_vs_base": {
+        "min": -0.0118204515936927,
+        "max": 0.0014745897679824,
+        "mean": -0.0010697112230143501
+      }
+    }
+  },
+  "artifacts/fase9_candidates.csv": {
+    "rows": 3,
+    "columns": [
+      "kandidat",
+      "config",
+      "cv_oof_foldmean",
+      "cv_oof_std",
+      "file",
+      "baris",
+      "kelas_terprediksi",
+      "rasio_prior_min",
+      "rasio_prior_max",
+      "max_dev_vs_oof_rate",
+      "assert_lolos",
+      "assert_total"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 3,
+        "counts": {
+          "final_scaled": 1,
+          "fallback_unscaled": 1,
+          "best_single_lgbm": 1
+        }
+      },
+      "config": {
+        "unique": 3,
+        "counts": {
+          "scale[mean lgbm+xgb] + skala rata-rata 5 fold": 1,
+          "weighted honest (w per fold) tanpa post-processing": 1,
+          "LightGBM tunggal, argmax": 1
+        }
+      },
+      "cv_oof_foldmean": {
+        "unique": 3,
+        "counts": {
+          "0.5165646337558736": 1,
+          "0.5052129222636521": 1,
+          "0.504544059905077": 1
+        }
+      },
+      "cv_oof_std": {
+        "unique": 3,
+        "counts": {
+          "0.0008390278265251": 1,
+          "0.0014262741592199": 1,
+          "0.0014453675201313": 1
+        }
+      },
+      "file": {
+        "unique": 3,
+        "counts": {
+          "submission_fase9_final_scaled.csv": 1,
+          "submission_fase9_fallback_unscaled.csv": 1,
+          "submission_fase9_best_single_lgbm.csv": 1
+        }
+      },
+      "baris": {
+        "unique": 1,
+        "counts": {
+          "362245": 3
+        }
+      },
+      "kelas_terprediksi": {
+        "unique": 1,
+        "counts": {
+          "7": 3
+        }
+      },
+      "rasio_prior_min": {
+        "unique": 3,
+        "counts": {
+          "0.8205653966096942": 1,
+          "0.7506394962872003": 1,
+          "0.7604196973794807": 1
+        }
+      },
+      "rasio_prior_max": {
+        "unique": 3,
+        "counts": {
+          "1.2281854939669827": 1,
+          "1.8066609559420064": 1,
+          "1.757555160716537": 1
+        }
+      },
+      "max_dev_vs_oof_rate": {
+        "unique": 3,
+        "counts": {
+          "0.0395587799240869": 1,
+          "0.014459378316335": 1,
+          "0.0107353793653489": 1
+        }
+      },
+      "assert_lolos": {
+        "unique": 1,
+        "counts": {
+          "6": 3
+        }
+      },
+      "assert_total": {
+        "unique": 1,
+        "counts": {
+          "6": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/fase9_distribution.csv": {
+    "rows": 21,
+    "columns": [
+      "kandidat",
+      "kelas",
+      "prior_train",
+      "pred_rate_test",
+      "rasio_vs_prior",
+      "pred_oof_rate"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 3,
+        "counts": {
+          "final_scaled": 7,
+          "fallback_unscaled": 7,
+          "best_single_lgbm": 7
+        }
+      },
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 3,
+          "konfirmasi_alamat": 3,
+          "tertunda_operasional": 3,
+          "gagal_antar_awal": 3,
+          "retur_pengirim": 3,
+          "rusak_perjalanan": 3,
+          "klaim_hilang": 3
+        }
+      },
+      "prior_train": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 3,
+          "0.2194493963977655": 3,
+          "0.1491584627743107": 3,
+          "0.0999833550039923": 3,
+          "0.0705522681018352": 3,
+          "0.0498079392610425": 3,
+          "0.0302794188242843": 3
+        }
+      },
+      "pred_oof_rate": {
+        "unique": 7,
+        "counts": {
+          "0.3002797485077801": 3,
+          "0.1985563079308179": 3,
+          "0.1624849129595365": 3,
+          "0.1093576237700192": 3,
+          "0.1018914987492129": 3,
+          "0.084116733688909": 3,
+          "0.0433131743937241": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/folds.csv": {
+    "rows": 1243617,
+    "columns": [
+      "shipment_id",
+      "label",
+      "target",
+      "fold"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "label": {
+        "unique": 7,
+        "counts": {
+          "normal": 473531,
+          "konfirmasi_alamat": 272911,
+          "tertunda_operasional": 185496,
+          "gagal_antar_awal": 124341,
+          "retur_pengirim": 87740,
+          "rusak_perjalanan": 61942,
+          "klaim_hilang": 37656
+        }
+      },
+      "target": {
+        "unique": 7,
+        "counts": {
+          "0": 473531,
+          "1": 272911,
+          "2": 185496,
+          "3": 124341,
+          "4": 87740,
+          "5": 61942,
+          "6": 37656
+        }
+      },
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 248724,
+          "1": 248724,
+          "2": 248723,
+          "3": 248723,
+          "4": 248723
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/i3_pair_weights.csv": {
+    "rows": 7,
+    "columns": [
+      "fold",
+      "normal|konfirmasi_alamat",
+      "normal|tertunda_operasional",
+      "normal|gagal_antar_awal",
+      "normal|retur_pengirim",
+      "normal|rusak_perjalanan",
+      "normal|klaim_hilang",
+      "konfirmasi_alamat|tertunda_operasional",
+      "konfirmasi_alamat|gagal_antar_awal",
+      "konfirmasi_alamat|retur_pengirim",
+      "konfirmasi_alamat|rusak_perjalanan",
+      "konfirmasi_alamat|klaim_hilang",
+      "tertunda_operasional|gagal_antar_awal",
+      "tertunda_operasional|retur_pengirim",
+      "tertunda_operasional|rusak_perjalanan",
+      "tertunda_operasional|klaim_hilang",
+      "gagal_antar_awal|retur_pengirim",
+      "gagal_antar_awal|rusak_perjalanan",
+      "gagal_antar_awal|klaim_hilang",
+      "retur_pengirim|rusak_perjalanan",
+      "retur_pengirim|klaim_hilang",
+      "rusak_perjalanan|klaim_hilang"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 7,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "mean": 1,
+          "median": 1
+        }
+      },
+      "normal|konfirmasi_alamat": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "normal|tertunda_operasional": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "normal|gagal_antar_awal": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "normal|retur_pengirim": {
+        "unique": 3,
+        "counts": {
+          "0.0": 5,
+          "-0.1": 1,
+          "-0.02": 1
+        }
+      },
+      "normal|rusak_perjalanan": {
+        "unique": 3,
+        "counts": {
+          "0.0": 5,
+          "-0.1": 1,
+          "-0.02": 1
+        }
+      },
+      "normal|klaim_hilang": {
+        "unique": 3,
+        "counts": {
+          "0.0": 5,
+          "-0.1": 1,
+          "-0.02": 1
+        }
+      },
+      "konfirmasi_alamat|tertunda_operasional": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "konfirmasi_alamat|gagal_antar_awal": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "konfirmasi_alamat|retur_pengirim": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "konfirmasi_alamat|rusak_perjalanan": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "konfirmasi_alamat|klaim_hilang": {
+        "unique": 3,
+        "counts": {
+          "-0.1": 5,
+          "0.0": 1,
+          "-0.08": 1
+        }
+      },
+      "tertunda_operasional|gagal_antar_awal": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "tertunda_operasional|retur_pengirim": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "tertunda_operasional|rusak_perjalanan": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "tertunda_operasional|klaim_hilang": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "gagal_antar_awal|retur_pengirim": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "gagal_antar_awal|rusak_perjalanan": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "gagal_antar_awal|klaim_hilang": {
+        "unique": 3,
+        "counts": {
+          "0.0": 4,
+          "-0.2": 2,
+          "-0.08": 1
+        }
+      },
+      "retur_pengirim|rusak_perjalanan": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "retur_pengirim|klaim_hilang": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      },
+      "rusak_perjalanan|klaim_hilang": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/i3_per_class.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "f1_base",
+      "f1_i3",
+      "delta",
+      "support"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "f1_base": {
+        "unique": 7,
+        "counts": {
+          "0.7450130787667875": 1,
+          "0.6401911753837057": 1,
+          "0.6441634990009332": 1,
+          "0.3738769088452419": 1,
+          "0.3686930785719726": 1,
+          "0.3972324943337707": 1,
+          "0.4467662198664696": 1
+        }
+      },
+      "f1_i3": {
+        "unique": 7,
+        "counts": {
+          "0.7448743359844536": 1,
+          "0.6401597803899486": 1,
+          "0.6441634990009332": 1,
+          "0.3738489938139675": 1,
+          "0.3685226574438118": 1,
+          "0.3969339397601857": 1,
+          "0.4461189310485516": 1
+        }
+      },
+      "delta": {
+        "unique": 7,
+        "counts": {
+          "-0.0001387427823338": 1,
+          "-3.139499375715005e-05": 1,
+          "0.0": 1,
+          "-2.7915031274416968e-05": 1,
+          "-0.0001704211281608": 1,
+          "-0.0002985545735849": 1,
+          "-0.0006472888179179": 1
+        }
+      },
+      "support": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_base": {
+        "min": 0.3686930785719726,
+        "max": 0.7450130787667875,
+        "mean": 0.5165623506812687
+      },
+      "f1_i3": {
+        "min": 0.3685226574438118,
+        "max": 0.7448743359844536,
+        "mean": 0.5163745910631218
+      },
+      "delta": {
+        "min": -0.0006472888179179,
+        "max": 0.0,
+        "mean": -0.00018775961814699528
+      }
+    }
+  },
+  "artifacts/i3_results.csv": {
+    "rows": 23,
+    "columns": [
+      "metrik",
+      "nilai"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {},
+    "numeric_metric_summary": {}
+  },
+  "artifacts/metrics_summary.csv": {
+    "rows": 17,
+    "columns": [
+      "run_id",
+      "timestamp_utc",
+      "stage",
+      "model",
+      "features",
+      "imbalance",
+      "cv_scheme",
+      "cv_macro_f1_mean",
+      "cv_macro_f1_std",
+      "holdout_macro_f1",
+      "lb_score",
+      "submission_file",
+      "status",
+      "notes"
+    ],
+    "missing_cells": 33,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "run_id": {
+        "unique": 5,
+        "counts": {
+          "run_20261123T025538Z_s42": 13,
+          "run_20261123T053605Z_s42": 1,
+          "run_20261123T061156Z_s42": 1,
+          "run_20261123T063006Z_s42": 1,
+          "run_20261123T072540Z_s42": 1
+        }
+      },
+      "timestamp_utc": {
+        "unique": 10,
+        "counts": {
+          "2026-11-23T03:02:35+00:00": 4,
+          "2026-11-23T04:09:10+00:00": 4,
+          "2026-11-23T02:57:38+00:00": 2,
+          "2026-11-23T02:56:28+00:00": 1,
+          "2026-11-23T03:04:05+00:00": 1,
+          "2026-11-23T04:46:59+00:00": 1,
+          "2026-11-23T05:40:59+00:00": 1,
+          "2026-11-23T06:15:27+00:00": 1,
+          "2026-11-23T06:33:00+00:00": 1,
+          "2026-11-23T07:27:36+00:00": 1
+        }
+      },
+      "stage": {
+        "unique": 9,
+        "counts": {
+          "4-fe": 5,
+          "5-model": 4,
+          "3-baseline-cv": 2,
+          "1-baseline-format": 1,
+          "6-error": 1,
+          "7-ensemble": 1,
+          "8-final-fit": 1,
+          "9-submission": 1,
+          "10-wrapup": 1
+        }
+      },
+      "features": {
+        "unique": 8,
+        "counts": {
+          "133 fitur (128 fold-invariant + 5 count)": 5,
+          "133 fitur (Fase 4/D-25)": 4,
+          "none": 3,
+          "32 fitur": 1,
+          "83 fitur": 1,
+          "128 fitur": 1,
+          "168 fitur": 1,
+          "163 fitur (TE per train-fold)": 1
+        }
+      },
+      "imbalance": {
+        "unique": 5,
+        "counts": {
+          "class_weight=balanced": 6,
+          "class_weight=capped3 (dari train-fold)": 4,
+          "none": 3,
+          "class_weight capped 3,0 dari train-fold (D-30) + class-scaling Fase 7": 3,
+          "class_weight capped 3,0 dari train-fold (D-30) + post-processing Fase 7": 1
+        }
+      },
+      "cv_scheme": {
+        "unique": 7,
+        "counts": {
+          "OOF fold-mean Fase 5, StratifiedKFold(5) sha=4d6dd7c9bb7b": 5,
+          "probe 300k stratified, StratifiedKFold(5) sha=4d6dd7c9bb7b": 4,
+          "StratifiedKFold(5) sha=4d6dd7c9bb7b, early stopping macro-F1": 3,
+          "StratifiedKFold(5) sha=4d6dd7c9bb7b": 2,
+          "none (fold belum dibekukan)": 1,
+          "probe 300k stratified, TE per train-fold, StratifiedKFold(5) sha=4d6dd7c9bb7b": 1,
+          "probe 300,001 baris, StandardScaler per train-fold, StratifiedKFold(5) sha=4d6dd7c9bb7b": 1
+        }
+      },
+      "holdout_macro_f1": {
+        "unique": 1,
+        "counts": {
+          "nan": 17
+        }
+      },
+      "lb_score": {
+        "unique": 3,
+        "counts": {
+          "nan": 14,
+          "0.49983": 2,
+          "0.0729": 1
+        }
+      },
+      "submission_file": {
+        "unique": 3,
+        "counts": {
+          "none": 14,
+          "submission_final.csv": 2,
+          "submission_baseline_majority.csv": 1
+        }
+      },
+      "status": {
+        "unique": 10,
+        "counts": {
+          "FE-PROBE": 5,
+          "CV-OOF-SAVED": 3,
+          "BASELINE-CV": 2,
+          "SUBMITTED-COMPLETE (ref 58750436)": 1,
+          "CV-LINEAR-BASELINE": 1,
+          "ERROR-ANALYSIS": 1,
+          "ENSEMBLE-DECISION": 1,
+          "FINAL-FIT-DECISION": 1,
+          "SUBMITTED-COMPLETE (ref 58765862)": 1,
+          "WRAPUP-COMPLETE": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "cv_macro_f1_mean": {
+        "min": 0.07879,
+        "max": 0.557676,
+        "mean": 0.417075
+      },
+      "cv_macro_f1_std": {
+        "min": 0.0,
+        "max": 0.002622,
+        "mean": 0.0013729375
+      },
+      "lb_score": {
+        "min": 0.0729,
+        "max": 0.49983,
+        "mean": 0.35752
+      }
+    }
+  },
+  "artifacts/nn_fase10_inventory.csv": {
+    "rows": 45,
+    "columns": [
+      "berkas",
+      "byte",
+      "sha16"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {},
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase1_class_distribution.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "count",
+      "prior",
+      "weight_balanced",
+      "weight_capped3"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "count": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      },
+      "prior": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 1,
+          "0.2194493963977655": 1,
+          "0.1491584627743107": 1,
+          "0.0999833550039923": 1,
+          "0.0705522681018352": 1,
+          "0.0498079392610425": 1,
+          "0.0302794188242843": 1
+        }
+      },
+      "weight_balanced": {
+        "unique": 7,
+        "counts": {
+          "0.3751804452687816": 1,
+          "0.6509798851221513": 1,
+          "0.9577541910799772": 1,
+          "1.4288092538146824": 1,
+          "2.0248412517503014": 1,
+          "2.868160076015812": 1,
+          "4.717961850132022": 1
+        }
+      },
+      "weight_capped3": {
+        "unique": 7,
+        "counts": {
+          "0.3751804452687816": 1,
+          "0.6509798851221513": 1,
+          "0.9577541910799772": 1,
+          "1.4288092538146824": 1,
+          "2.0248412517503014": 1,
+          "2.868160076015812": 1,
+          "3.0": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "weight_balanced": {
+        "min": 0.3751804452687816,
+        "max": 4.717961850132022,
+        "mean": 1.8605267075976755
+      },
+      "weight_capped3": {
+        "min": 0.3751804452687816,
+        "max": 3.0,
+        "mean": 1.6151035861502439
+      }
+    }
+  },
+  "artifacts/nn_fase3_baseline.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "n",
+      "majority_macro_f1",
+      "prior_random_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "n": {
+        "unique": 2,
+        "counts": {
+          "248723": 3,
+          "248724": 2
+        }
+      },
+      "majority_macro_f1": {
+        "unique": 3,
+        "counts": {
+          "0.0787902510936966": 3,
+          "0.0787906241927573": 1,
+          "0.0787900216721228": 1
+        }
+      },
+      "prior_random_macro_f1": {
+        "unique": 5,
+        "counts": {
+          "0.1423791664260851": 1,
+          "0.1434510009541023": 1,
+          "0.141786243150076": 1,
+          "0.1429916864689533": 1,
+          "0.1438744972700528": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "majority_macro_f1": {
+        "min": 0.0787900216721228,
+        "max": 0.0787906241927573,
+        "mean": 0.07879027982919398
+      },
+      "prior_random_macro_f1": {
+        "min": 0.141786243150076,
+        "max": 0.1438744972700528,
+        "mean": 0.14289651885385393
+      }
+    }
+  },
+  "artifacts/nn_fase4_scale.csv": {
+    "rows": 133,
+    "columns": [
+      "fitur",
+      "mean_trainfold0",
+      "std_trainfold0",
+      "z_max_val_fold0",
+      "share_above_clip"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {},
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase5_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "mlp_m",
+      "mlp_s"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "mlp_m": {
+        "unique": 5,
+        "counts": {
+          "0.471592605228138": 1,
+          "0.4686626844765723": 1,
+          "0.4710106196204737": 1,
+          "0.4666964855493008": 1,
+          "0.4712215978195631": 1
+        }
+      },
+      "mlp_s": {
+        "unique": 5,
+        "counts": {
+          "0.4726607909926218": 1,
+          "0.4696913087924746": 1,
+          "0.4730075219814132": 1,
+          "0.4721984077206683": 1,
+          "0.4735234275975377": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase5_cv_summary.csv": {
+    "rows": 2,
+    "columns": [
+      "model",
+      "cv_mean",
+      "cv_std",
+      "oof_pooled",
+      "epoch_terbaik",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "model": {
+        "unique": 2,
+        "counts": {
+          "mlp_m": 1,
+          "mlp_s": 1
+        }
+      },
+      "cv_mean": {
+        "unique": 2,
+        "counts": {
+          "0.4698367985388095": 1,
+          "0.4722162914169431": 1
+        }
+      },
+      "cv_std": {
+        "unique": 2,
+        "counts": {
+          "0.0020987193483911": 1,
+          "0.0014923209904381": 1
+        }
+      },
+      "oof_pooled": {
+        "unique": 2,
+        "counts": {
+          "0.4698739632736164": 1,
+          "0.4722193445608326": 1
+        }
+      },
+      "epoch_terbaik": {
+        "unique": 2,
+        "counts": {
+          "[9, 3, 4, 1, 3]": 1,
+          "[3, 5, 3, 6, 4]": 1
+        }
+      },
+      "detik": {
+        "unique": 2,
+        "counts": {
+          "32.62882423400879": 1,
+          "33.7038471698761": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase5_pred_dist.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "support",
+      "prior_train",
+      "pred_rate_mlp_m",
+      "rasio_mlp_m",
+      "pred_rate_mlp_s",
+      "rasio_mlp_s"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "support": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      },
+      "prior_train": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 1,
+          "0.2194493963977655": 1,
+          "0.1491584627743107": 1,
+          "0.0999833550039923": 1,
+          "0.0705522681018352": 1,
+          "0.0498079392610425": 1,
+          "0.0302794188242843": 1
+        }
+      },
+      "pred_rate_mlp_m": {
+        "unique": 7,
+        "counts": {
+          "0.2751345470510615": 1,
+          "0.1896749561963208": 1,
+          "0.1574093953363455": 1,
+          "0.1070096339950322": 1,
+          "0.1131111909856491": 1,
+          "0.0993738425898005": 1,
+          "0.0582864338457901": 1
+        }
+      },
+      "rasio_mlp_m": {
+        "unique": 7,
+        "counts": {
+          "0.7225757131000927": 1,
+          "0.8643220683666103": 1,
+          "1.0553165566912497": 1,
+          "1.07027448709597": 1,
+          "1.6032254387964442": 1,
+          "1.99514061541442": 1,
+          "1.9249521988527725": 1
+        }
+      },
+      "pred_rate_mlp_s": {
+        "unique": 7,
+        "counts": {
+          "0.276278790013324": 1,
+          "0.1881230314477849": 1,
+          "0.1633171627599172": 1,
+          "0.106193466316398": 1,
+          "0.1111588214056256": 1,
+          "0.0995909512333781": 1,
+          "0.0553377768235718": 1
+        }
+      },
+      "rasio_mlp_s": {
+        "unique": 7,
+        "counts": {
+          "0.7255807961886339": 1,
+          "0.8572501658049694": 1,
+          "1.0949238797602103": 1,
+          "1.0621114515726913": 1,
+          "1.5755527695463871": 1,
+          "1.9994995318200897": 1,
+          "1.827570639473125": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase5_screen.csv": {
+    "rows": 4,
+    "columns": [
+      "arsitektur",
+      "hidden",
+      "dropout",
+      "label_smoothing",
+      "val_fold0_macro_f1",
+      "epoch_terbaik",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "arsitektur": {
+        "unique": 4,
+        "counts": {
+          "mlp_m": 1,
+          "mlp_s": 1,
+          "mlp_l": 1,
+          "mlp_ls": 1
+        }
+      },
+      "hidden": {
+        "unique": 3,
+        "counts": {
+          "(512, 256, 128)": 2,
+          "(512, 256)": 1,
+          "(256, 128)": 1
+        }
+      },
+      "dropout": {
+        "unique": 3,
+        "counts": {
+          "0.2": 2,
+          "0.15": 1,
+          "0.1": 1
+        }
+      },
+      "label_smoothing": {
+        "unique": 2,
+        "counts": {
+          "0.0": 3,
+          "0.05": 1
+        }
+      },
+      "val_fold0_macro_f1": {
+        "unique": 4,
+        "counts": {
+          "0.4643217999610599": 1,
+          "0.4642196931277661": 1,
+          "0.4630523239288965": 1,
+          "0.4621112768068428": 1
+        }
+      },
+      "epoch_terbaik": {
+        "unique": 1,
+        "counts": {
+          "3": 4
+        }
+      },
+      "detik": {
+        "unique": 4,
+        "counts": {
+          "1.4319071769714355": 1,
+          "4.952959775924683": 1,
+          "1.551253080368042": 1,
+          "2.5644774436950684": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_fold0_macro_f1": {
+        "min": 0.4621112768068428,
+        "max": 0.4643217999610599,
+        "mean": 0.46342627345614135
+      }
+    }
+  },
+  "artifacts/nn_fase6_confusion.csv": {
+    "rows": 7,
+    "columns": [
+      "aktual",
+      "normal",
+      "konfirmasi_alamat",
+      "tertunda_operasional",
+      "gagal_antar_awal",
+      "retur_pengirim",
+      "rusak_perjalanan",
+      "klaim_hilang"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "aktual": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "normal": {
+        "unique": 7,
+        "counts": {
+          "280200": 1,
+          "19834": 1,
+          "14905": 1,
+          "12404": 1,
+          "7248": 1,
+          "5301": 1,
+          "3693": 1
+        }
+      },
+      "konfirmasi_alamat": {
+        "unique": 7,
+        "counts": {
+          "33396": 1,
+          "153787": 1,
+          "12238": 1,
+          "15507": 1,
+          "13830": 1,
+          "2790": 1,
+          "2405": 1
+        }
+      },
+      "tertunda_operasional": {
+        "unique": 7,
+        "counts": {
+          "40531": 1,
+          "20637": 1,
+          "112732": 1,
+          "12799": 1,
+          "7375": 1,
+          "5809": 1,
+          "3221": 1
+        }
+      },
+      "gagal_antar_awal": {
+        "unique": 7,
+        "counts": {
+          "30521": 1,
+          "28325": 1,
+          "11277": 1,
+          "43705": 1,
+          "8568": 1,
+          "6829": 1,
+          "2839": 1
+        }
+      },
+      "retur_pengirim": {
+        "unique": 7,
+        "counts": {
+          "32898": 1,
+          "32842": 1,
+          "11323": 1,
+          "13839": 1,
+          "40539": 1,
+          "3503": 1,
+          "3295": 1
+        }
+      },
+      "rusak_perjalanan": {
+        "unique": 7,
+        "counts": {
+          "35694": 1,
+          "9092": 1,
+          "15150": 1,
+          "19750": 1,
+          "5928": 1,
+          "35001": 1,
+          "3238": 1
+        }
+      },
+      "klaim_hilang": {
+        "unique": 7,
+        "counts": {
+          "20291": 1,
+          "8394": 1,
+          "7871": 1,
+          "6337": 1,
+          "4252": 1,
+          "2709": 1,
+          "18965": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase6_oracle.csv": {
+    "rows": 3,
+    "columns": [
+      "skenario",
+      "macro_f1",
+      "gain_vs_argmax"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "skenario": {
+        "unique": 3,
+        "counts": {
+          "argmax (deployed)": 1,
+          "oracle top-2": 1,
+          "oracle top-3": 1
+        }
+      },
+      "macro_f1": {
+        "unique": 3,
+        "counts": {
+          "0.4722193445608326": 1,
+          "0.6912804019110196": 1,
+          "0.8239631038251602": 1
+        }
+      },
+      "gain_vs_argmax": {
+        "unique": 3,
+        "counts": {
+          "0.0": 1,
+          "0.219061057350187": 1,
+          "0.3517437592643276": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1": {
+        "min": 0.4722193445608326,
+        "max": 0.8239631038251602,
+        "mean": 0.6624876167656708
+      }
+    }
+  },
+  "artifacts/nn_fase6_pairs.csv": {
+    "rows": 10,
+    "columns": [
+      "aktual",
+      "diprediksi",
+      "jumlah",
+      "share_dari_error"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "aktual": {
+        "unique": 2,
+        "counts": {
+          "normal": 6,
+          "konfirmasi_alamat": 4
+        }
+      },
+      "diprediksi": {
+        "unique": 7,
+        "counts": {
+          "tertunda_operasional": 2,
+          "retur_pengirim": 2,
+          "gagal_antar_awal": 2,
+          "rusak_perjalanan": 1,
+          "konfirmasi_alamat": 1,
+          "klaim_hilang": 1,
+          "normal": 1
+        }
+      },
+      "jumlah": {
+        "unique": 10,
+        "counts": {
+          "40531": 1,
+          "35694": 1,
+          "33396": 1,
+          "32898": 1,
+          "32842": 1,
+          "30521": 1,
+          "28325": 1,
+          "20637": 1,
+          "20291": 1,
+          "19834": 1
+        }
+      },
+      "share_dari_error": {
+        "unique": 10,
+        "counts": {
+          "0.0725467523913168": 1,
+          "0.0638889684403459": 1,
+          "0.0597757603528266": 1,
+          "0.058884386276419": 1,
+          "0.0587841514405177": 1,
+          "0.0546297754739675": 1,
+          "0.0506991379804112": 1,
+          "0.0369383269373961": 1,
+          "0.0363190188441491": 1,
+          "0.0355010309868835": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase6_per_class.csv": {
+    "rows": 7,
+    "columns": [
+      "kelas",
+      "support",
+      "precision",
+      "recall",
+      "f1_nn",
+      "f1_lgbm",
+      "delta_vs_lgbm",
+      "pred_rate_nn"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 1,
+          "konfirmasi_alamat": 1,
+          "tertunda_operasional": 1,
+          "gagal_antar_awal": 1,
+          "retur_pengirim": 1,
+          "rusak_perjalanan": 1,
+          "klaim_hilang": 1
+        }
+      },
+      "support": {
+        "unique": 7,
+        "counts": {
+          "473531": 1,
+          "272911": 1,
+          "185496": 1,
+          "124341": 1,
+          "87740": 1,
+          "61942": 1,
+          "37656": 1
+        }
+      },
+      "precision": {
+        "unique": 7,
+        "counts": {
+          "0.8155187217136953": 1,
+          "0.6573414318260505": 1,
+          "0.5550456908775799": 1,
+          "0.3309380300460383": 1,
+          "0.2932529893879441": 1,
+          "0.2826011481352894": 1,
+          "0.2755779653874656": 1
+        }
+      },
+      "recall": {
+        "unique": 7,
+        "counts": {
+          "0.59172472340776": 1,
+          "0.5635060514233577": 1,
+          "0.6077327812998663": 1,
+          "0.3514930714728046": 1,
+          "0.4620355596079325": 1,
+          "0.5650608633883311": 1,
+          "0.5036381984278734": 1
+        }
+      },
+      "f1_nn": {
+        "unique": 7,
+        "counts": {
+          "0.6858267369626834": 1,
+          "0.6068176078790366": 1,
+          "0.5801955738548635": 1,
+          "0.3409059885727657": 1,
+          "0.358785550869771": 1,
+          "0.3767700960736295": 1,
+          "0.3562338577130782": 1
+        }
+      },
+      "f1_lgbm": {
+        "unique": 7,
+        "counts": {
+          "0.7272115461814198": 1,
+          "0.6189724126123666": 1,
+          "0.643592687678196": 1,
+          "0.3545824690788968": 1,
+          "0.3667826200490548": 1,
+          "0.3904029396401102": 1,
+          "0.430240054195212": 1
+        }
+      },
+      "delta_vs_lgbm": {
+        "unique": 7,
+        "counts": {
+          "-0.0413848092187364": 1,
+          "-0.0121548047333299": 1,
+          "-0.0633971138233324": 1,
+          "-0.0136764805061311": 1,
+          "-0.0079970691792837": 1,
+          "-0.0136328435664806": 1,
+          "-0.0740061964821338": 1
+        }
+      },
+      "pred_rate_nn": {
+        "unique": 7,
+        "counts": {
+          "0.276278790013324": 1,
+          "0.1881230314477849": 1,
+          "0.1633171627599172": 1,
+          "0.106193466316398": 1,
+          "0.1111588214056256": 1,
+          "0.0995909512333781": 1,
+          "0.0553377768235718": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_nn": {
+        "min": 0.3409059885727657,
+        "max": 0.6858267369626834,
+        "mean": 0.4722193445608326
+      },
+      "f1_lgbm": {
+        "min": 0.3545824690788968,
+        "max": 0.7272115461814198,
+        "mean": 0.504540675633608
+      },
+      "delta_vs_lgbm": {
+        "min": -0.0740061964821338,
+        "max": -0.0079970691792837,
+        "mean": -0.03232133107277541
+      }
+    }
+  },
+  "artifacts/nn_fase7_blend.csv": {
+    "rows": 4,
+    "columns": [
+      "kandidat",
+      "oof",
+      "fold_mean",
+      "fold_std",
+      "gain_vs_best_single"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 4,
+        "counts": {
+          "mean2 (equal)": 1,
+          "weighted honest (w per fold)": 1,
+          "single_mlp_s": 1,
+          "single_mlp_m": 1
+        }
+      },
+      "oof": {
+        "unique": 4,
+        "counts": {
+          "0.4731576231491558": 1,
+          "0.4731420687500388": 1,
+          "0.4722193445608326": 1,
+          "0.4698739632736164": 1
+        }
+      },
+      "fold_mean": {
+        "unique": 4,
+        "counts": {
+          "0.4731517337418847": 1,
+          "0.4731388457323378": 1,
+          "0.4722162914169431": 1,
+          "0.4698367985388095": 1
+        }
+      },
+      "fold_std": {
+        "unique": 4,
+        "counts": {
+          "0.0013042752111238": 1,
+          "0.0014574243067602": 1,
+          "0.0014923209904381": 1,
+          "0.0020987193483911": 1
+        }
+      },
+      "gain_vs_best_single": {
+        "unique": 4,
+        "counts": {
+          "0.0009354423249415": 1,
+          "0.0009225543153947": 1,
+          "0.0": 1,
+          "-0.0023794928781335": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase7_blend_weights.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "w_mlp_m",
+      "w_mlp_s",
+      "jumlah",
+      "f1_fit_4fold",
+      "f1_fold_val"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "w_mlp_m": {
+        "unique": 3,
+        "counts": {
+          "0.36": 2,
+          "0.45": 2,
+          "0.46": 1
+        }
+      },
+      "w_mlp_s": {
+        "unique": 3,
+        "counts": {
+          "0.64": 2,
+          "0.55": 2,
+          "0.54": 1
+        }
+      },
+      "jumlah": {
+        "unique": 1,
+        "counts": {
+          "1.0": 5
+        }
+      },
+      "f1_fit_4fold": {
+        "unique": 5,
+        "counts": {
+          "0.4731337029751669": 1,
+          "0.4739329560887683": 1,
+          "0.4732131673031685": 1,
+          "0.4734519274909651": 1,
+          "0.4730347407930926": 1
+        }
+      },
+      "f1_fold_val": {
+        "unique": 5,
+        "counts": {
+          "0.4739792511073415": 1,
+          "0.4707770125235795": 1,
+          "0.4737565290034257": 1,
+          "0.4727475408677649": 1,
+          "0.4744338951595773": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_fit_4fold": {
+        "min": 0.4730347407930926,
+        "max": 0.4739329560887683,
+        "mean": 0.4733532989302322
+      },
+      "f1_fold_val": {
+        "min": 0.4707770125235795,
+        "max": 0.4744338951595773,
+        "mean": 0.47313884573233783
+      }
+    }
+  },
+  "artifacts/nn_fase7_candidates.csv": {
+    "rows": 6,
+    "columns": [
+      "kandidat",
+      "jenis",
+      "fold_mean",
+      "fold_std",
+      "gain_vs_best_single"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 6,
+        "counts": {
+          "scale[mean2 (equal)]": 1,
+          "scale[single_mlp_s]": 1,
+          "mean2 (equal)": 1,
+          "weighted honest (w per fold)": 1,
+          "single_mlp_s": 1,
+          "single_mlp_m": 1
+        }
+      },
+      "jenis": {
+        "unique": 2,
+        "counts": {
+          "single/blend": 4,
+          "class-scaling (honest)": 2
+        }
+      },
+      "fold_mean": {
+        "unique": 6,
+        "counts": {
+          "0.4888639913201799": 1,
+          "0.4874551066638068": 1,
+          "0.4731517337418847": 1,
+          "0.4731388457323378": 1,
+          "0.4722162914169431": 1,
+          "0.4698367985388095": 1
+        }
+      },
+      "fold_std": {
+        "unique": 6,
+        "counts": {
+          "0.0007097438071441": 1,
+          "0.0013826031503889": 1,
+          "0.0013042752111238": 1,
+          "0.0014574243067602": 1,
+          "0.0014923209904381": 1,
+          "0.0020987193483911": 1
+        }
+      },
+      "gain_vs_best_single": {
+        "unique": 6,
+        "counts": {
+          "0.0166476999032367": 1,
+          "0.0152388152468637": 1,
+          "0.0009354423249415": 1,
+          "0.0009225543153947": 1,
+          "0.0": 1,
+          "-0.0023794928781335": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase7_scale_stability.csv": {
+    "rows": 14,
+    "columns": [
+      "target",
+      "kelas",
+      "median",
+      "min",
+      "max",
+      "sepakat_5fold"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "target": {
+        "unique": 2,
+        "counts": {
+          "single_mlp_s": 7,
+          "mean2 (equal)": 7
+        }
+      },
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 2,
+          "konfirmasi_alamat": 2,
+          "tertunda_operasional": 2,
+          "gagal_antar_awal": 2,
+          "retur_pengirim": 2,
+          "rusak_perjalanan": 2,
+          "klaim_hilang": 2
+        }
+      },
+      "median": {
+        "unique": 6,
+        "counts": {
+          "0.5": 4,
+          "1.0": 2,
+          "1.122499942779541": 2,
+          "0.7936999797821045": 2,
+          "0.8909000158309937": 2,
+          "0.707099974155426": 2
+        }
+      },
+      "min": {
+        "unique": 7,
+        "counts": {
+          "0.5": 4,
+          "1.0": 3,
+          "0.707099974155426": 2,
+          "0.7936999797821045": 2,
+          "0.6299999952316284": 1,
+          "1.122499942779541": 1,
+          "0.8909000158309937": 1
+        }
+      },
+      "max": {
+        "unique": 6,
+        "counts": {
+          "0.5": 4,
+          "1.0": 2,
+          "1.122499942779541": 2,
+          "0.7936999797821045": 2,
+          "0.8909000158309937": 2,
+          "0.707099974155426": 2
+        }
+      },
+      "sepakat_5fold": {
+        "unique": 2,
+        "counts": {
+          "5": 10,
+          "4": 4
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase7_scaling.csv": {
+    "rows": 10,
+    "columns": [
+      "target",
+      "fold",
+      "x_normal",
+      "x_konfirmasi_alamat",
+      "x_tertunda_operasional",
+      "x_gagal_antar_awal",
+      "x_retur_pengirim",
+      "x_rusak_perjalanan",
+      "x_klaim_hilang",
+      "f1_fit_4fold",
+      "f1_fold_unscaled",
+      "f1_fold_honest"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "target": {
+        "unique": 2,
+        "counts": {
+          "single_mlp_s": 5,
+          "mean2 (equal)": 5
+        }
+      },
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        }
+      },
+      "x_normal": {
+        "unique": 1,
+        "counts": {
+          "1.0": 10
+        }
+      },
+      "x_konfirmasi_alamat": {
+        "unique": 2,
+        "counts": {
+          "1.122": 9,
+          "1.0": 1
+        }
+      },
+      "x_tertunda_operasional": {
+        "unique": 2,
+        "counts": {
+          "0.794": 9,
+          "0.707": 1
+        }
+      },
+      "x_gagal_antar_awal": {
+        "unique": 2,
+        "counts": {
+          "0.891": 9,
+          "0.794": 1
+        }
+      },
+      "x_retur_pengirim": {
+        "unique": 2,
+        "counts": {
+          "0.707": 9,
+          "0.63": 1
+        }
+      },
+      "x_rusak_perjalanan": {
+        "unique": 1,
+        "counts": {
+          "0.5": 10
+        }
+      },
+      "x_klaim_hilang": {
+        "unique": 1,
+        "counts": {
+          "0.5": 10
+        }
+      },
+      "f1_fit_4fold": {
+        "unique": 10,
+        "counts": {
+          "0.4878353342000721": 1,
+          "0.4884393416690609": 1,
+          "0.4875472871168663": 1,
+          "0.4870762648143336": 1,
+          "0.4870383672193735": 1,
+          "0.4886937135039004": 1,
+          "0.4888992952437664": 1,
+          "0.488864806734492": 1,
+          "0.489157031190219": 1,
+          "0.4887968027134626": 1
+        }
+      },
+      "f1_fold_unscaled": {
+        "unique": 10,
+        "counts": {
+          "0.4726607909926218": 1,
+          "0.4696913087924746": 1,
+          "0.4730075219814132": 1,
+          "0.4721984077206683": 1,
+          "0.4735234275975377": 1,
+          "0.4741903185795342": 1,
+          "0.4711738790342923": 1,
+          "0.4736688162902256": 1,
+          "0.4725091669997711": 1,
+          "0.4742164878056": 1
+        }
+      },
+      "f1_fold_honest": {
+        "unique": 10,
+        "counts": {
+          "0.4854921285332093": 1,
+          "0.4879671391708257": 1,
+          "0.4865693178828709": 1,
+          "0.488533696771658": 1,
+          "0.4887132509604705": 1,
+          "0.4896334622934022": 1,
+          "0.4887876837343152": 1,
+          "0.4889515863848679": 1,
+          "0.4877304526613139": 1,
+          "0.4892167715270005": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "f1_fit_4fold": {
+        "min": 0.4870383672193735,
+        "max": 0.489157031190219,
+        "mean": 0.48823482444055466
+      },
+      "f1_fold_unscaled": {
+        "min": 0.4696913087924746,
+        "max": 0.4742164878056,
+        "mean": 0.4726840125794139
+      },
+      "f1_fold_honest": {
+        "min": 0.4854921285332093,
+        "max": 0.4896334622934022,
+        "mean": 0.4881595489919934
+      }
+    }
+  },
+  "artifacts/nn_fase7_scaling_summary.csv": {
+    "rows": 2,
+    "columns": [
+      "target",
+      "base_fold_mean",
+      "in_sample",
+      "honest_fold_mean",
+      "honest_fold_std",
+      "gain_in_sample",
+      "gain_honest",
+      "fold_positif_honest"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "target": {
+        "unique": 2,
+        "counts": {
+          "single_mlp_s": 1,
+          "mean2 (equal)": 1
+        }
+      },
+      "base_fold_mean": {
+        "unique": 2,
+        "counts": {
+          "0.4722162914169431": 1,
+          "0.4731517337418847": 1
+        }
+      },
+      "in_sample": {
+        "unique": 2,
+        "counts": {
+          "0.4873782350708953": 1,
+          "0.4888835388494427": 1
+        }
+      },
+      "honest_fold_mean": {
+        "unique": 2,
+        "counts": {
+          "0.4874551066638068": 1,
+          "0.4888639913201799": 1
+        }
+      },
+      "honest_fold_std": {
+        "unique": 2,
+        "counts": {
+          "0.0013826031503889": 1,
+          "0.0007097438071441": 1
+        }
+      },
+      "gain_in_sample": {
+        "unique": 2,
+        "counts": {
+          "0.0151619436539521": 1,
+          "0.015731805107558": 1
+        }
+      },
+      "gain_honest": {
+        "unique": 2,
+        "counts": {
+          "0.0152388152468637": 1,
+          "0.0157122575782951": 1
+        }
+      },
+      "fold_positif_honest": {
+        "unique": 1,
+        "counts": {
+          "5": 2
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase8_final_fit.csv": {
+    "rows": 5,
+    "columns": [
+      "kriteria",
+      "fold_mean",
+      "refit_full"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kriteria": {
+        "unique": 5,
+        "counts": {
+          "model yang menyusun prob test": 1,
+          "std macro-F1 antar fold": 1,
+          "keabsahan OOF sebagai estimasi": 1,
+          "estimasi biaya latih": 1,
+          "risiko utama": 1
+        }
+      },
+      "fold_mean": {
+        "unique": 5,
+        "counts": {
+          "5 model (rata-rata 5 fold)": 1,
+          "mlp_m 0.0021 | mlp_s 0.0015": 1,
+          "sah: OOF = model fold-mean yang sama": 1,
+          "sudah dibayar: 7 dtk + 7 dtk x 5 fold": 1,
+          "tiap model melihat 80% data": 1
+        }
+      },
+      "refit_full": {
+        "unique": 5,
+        "counts": {
+          "1 model di 100% baris": 1,
+          "tidak terdefinisi (satu model)": 1,
+          "tidak sah: OOF mengukur model lain": 1,
+          "~17 dtk (1 model, 1.25x baris/fold)": 1,
+          "kapasitas berubah tanpa holdout untuk verifikasi": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase8_parity.csv": {
+    "rows": 1,
+    "columns": [
+      "cek",
+      "max_abs_diff",
+      "baris_label_beda",
+      "config"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "cek": {
+        "unique": 1,
+        "counts": {
+          "resep -> test probs vs nn_fase7_test_probs.npz": 1
+        }
+      },
+      "max_abs_diff": {
+        "unique": 1,
+        "counts": {
+          "0.0": 1
+        }
+      },
+      "baris_label_beda": {
+        "unique": 1,
+        "counts": {
+          "0": 1
+        }
+      },
+      "config": {
+        "unique": 1,
+        "counts": {
+          "scale[mean2 (equal)]": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase8_transfer.csv": {
+    "rows": 11,
+    "columns": [
+      "skenario",
+      "oof_f1",
+      "test_flip_vs_base",
+      "kelas_terprediksi",
+      "max_delta_pred_rate",
+      "delta_oof_vs_base"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "skenario": {
+        "unique": 11,
+        "counts": {
+          "base (rata-rata 5 fold)": 1,
+          "tanpa scaling": 1,
+          "tilt global +5% (non-anchor)": 1,
+          "tilt global -5% (non-anchor)": 1,
+          "tilt global +10% (non-anchor)": 1,
+          "tilt global -10% (non-anchor)": 1,
+          "skala fold0 saja": 1,
+          "skala fold1 saja": 1,
+          "skala fold2 saja": 1,
+          "skala fold3 saja": 1,
+          "skala fold4 saja": 1
+        }
+      },
+      "oof_f1": {
+        "unique": 6,
+        "counts": {
+          "0.4888835388494427": 6,
+          "0.4731576231491558": 1,
+          "0.4880314909086586": 1,
+          "0.4896186474283235": 1,
+          "0.4870772076590822": 1,
+          "0.4902847121728024": 1
+        }
+      },
+      "test_flip_vs_base": {
+        "unique": 6,
+        "counts": {
+          "0.0": 6,
+          "0.1301715689657552": 1,
+          "0.0071774627669118": 1,
+          "0.0075114908418335": 1,
+          "0.0141534044638297": 1,
+          "0.0153763336968074": 1
+        }
+      },
+      "kelas_terprediksi": {
+        "unique": 1,
+        "counts": {
+          "7": 11
+        }
+      },
+      "max_delta_pred_rate": {
+        "unique": 6,
+        "counts": {
+          "0.0": 6,
+          "0.0453781280624991": 1,
+          "0.0071774627669118": 1,
+          "0.0075114908418335": 1,
+          "0.0141534044638297": 1,
+          "0.0153763336968074": 1
+        }
+      },
+      "delta_oof_vs_base": {
+        "unique": 6,
+        "counts": {
+          "0.0": 6,
+          "-0.0157259157002869": 1,
+          "-0.000852047940784": 1,
+          "0.0007351085788807": 1,
+          "-0.0018063311903604": 1,
+          "0.0014011733233596": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "oof_f1": {
+        "min": 0.4731576231491558,
+        "max": 0.4902847121728024,
+        "mean": 0.4874064467649708
+      },
+      "max_delta_pred_rate": {
+        "min": 0.0,
+        "max": 0.0453781280624991,
+        "mean": 0.008145165439261954
+      },
+      "delta_oof_vs_base": {
+        "min": -0.0157259157002869,
+        "max": 0.0014011733233596,
+        "mean": -0.0014770920844719092
+      }
+    }
+  },
+  "artifacts/nn_fase9_candidates.csv": {
+    "rows": 3,
+    "columns": [
+      "kandidat",
+      "config",
+      "cv_oof_foldmean",
+      "cv_oof_std",
+      "file",
+      "baris",
+      "kelas_terprediksi",
+      "rasio_prior_min",
+      "rasio_prior_max",
+      "max_dev_vs_oof_rate",
+      "assert_lolos",
+      "assert_total"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 3,
+        "counts": {
+          "final": 1,
+          "fallback_unscaled": 1,
+          "best_single_nn": 1
+        }
+      },
+      "config": {
+        "unique": 3,
+        "counts": {
+          "scale[mean2 (equal)] + skala rata-rata 5 fold": 1,
+          "mean2 (equal) tanpa post-processing": 1,
+          "NN tunggal mlp_s, argmax": 1
+        }
+      },
+      "cv_oof_foldmean": {
+        "unique": 3,
+        "counts": {
+          "0.4888639913201799": 1,
+          "0.4731517337418847": 1,
+          "0.4722162914169431": 1
+        }
+      },
+      "cv_oof_std": {
+        "unique": 3,
+        "counts": {
+          "0.0007097438071441": 1,
+          "0.0013042752111238": 1,
+          "0.0014923209904381": 1
+        }
+      },
+      "file": {
+        "unique": 3,
+        "counts": {
+          "submission_nn_final.csv": 1,
+          "submission_nn_fallback_unscaled.csv": 1,
+          "submission_nn_best_single_nn.csv": 1
+        }
+      },
+      "baris": {
+        "unique": 1,
+        "counts": {
+          "362245": 3
+        }
+      },
+      "kelas_terprediksi": {
+        "unique": 1,
+        "counts": {
+          "7": 3
+        }
+      },
+      "rasio_prior_min": {
+        "unique": 3,
+        "counts": {
+          "0.7867225658470813": 1,
+          "0.6920090394797346": 1,
+          "0.6928862850929042": 1
+        }
+      },
+      "rasio_prior_max": {
+        "unique": 3,
+        "counts": {
+          "1.2721409669880344": 1,
+          "2.076354860645316": 1,
+          "2.083393727455288": 1
+        }
+      },
+      "max_dev_vs_oof_rate": {
+        "unique": 3,
+        "counts": {
+          "0.0458815786917614": 1,
+          "0.0127830895895776": 1,
+          "0.012449061514656": 1
+        }
+      },
+      "assert_lolos": {
+        "unique": 1,
+        "counts": {
+          "6": 3
+        }
+      },
+      "assert_total": {
+        "unique": 1,
+        "counts": {
+          "6": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_fase9_distribution.csv": {
+    "rows": 21,
+    "columns": [
+      "kandidat",
+      "kelas",
+      "prior_train",
+      "pred_rate_test",
+      "rasio_vs_prior",
+      "pred_oof_rate"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 3,
+        "counts": {
+          "final": 7,
+          "fallback_unscaled": 7,
+          "best_single_nn": 7
+        }
+      },
+      "kelas": {
+        "unique": 7,
+        "counts": {
+          "normal": 3,
+          "konfirmasi_alamat": 3,
+          "tertunda_operasional": 3,
+          "gagal_antar_awal": 3,
+          "retur_pengirim": 3,
+          "rusak_perjalanan": 3,
+          "klaim_hilang": 3
+        }
+      },
+      "prior_train": {
+        "unique": 7,
+        "counts": {
+          "0.3807691596367692": 3,
+          "0.2194493963977655": 3,
+          "0.1491584627743107": 3,
+          "0.0999833550039923": 3,
+          "0.0705522681018352": 3,
+          "0.0498079392610425": 3,
+          "0.0302794188242843": 3
+        }
+      },
+      "pred_oof_rate": {
+        "unique": 7,
+        "counts": {
+          "0.276278790013324": 3,
+          "0.1881230314477849": 3,
+          "0.1633171627599172": 3,
+          "0.106193466316398": 3,
+          "0.1111588214056256": 3,
+          "0.0995909512333781": 3,
+          "0.0553377768235718": 3
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/nn_hist_mlp_m_f0.csv": {
+    "rows": 12,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 12,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1
+        }
+      },
+      "loss": {
+        "unique": 12,
+        "counts": {
+          "1.4742166273613264": 1,
+          "1.3109272857187326": 1,
+          "1.291189944848726": 1,
+          "1.281840788691935": 1,
+          "1.2751479599267903": 1,
+          "1.2693870322161402": 1,
+          "1.2626566551265852": 1,
+          "1.2575982363153313": 1,
+          "1.2508273586891987": 1,
+          "1.2448880005871434": 1,
+          "1.240315667663957": 1,
+          "1.2384206998788616": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 12,
+        "counts": {
+          "0.4606817182074851": 1,
+          "0.46313798714099": 1,
+          "0.4629644830149124": 1,
+          "0.463871225873038": 1,
+          "0.4656689675475219": 1,
+          "0.4691987327897978": 1,
+          "0.4694029527651245": 1,
+          "0.4684219448120292": 1,
+          "0.470689212065502": 1,
+          "0.471592605228138": 1,
+          "0.4701508703809912": 1,
+          "0.4706188852133456": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4606817182074851,
+        "max": 0.471592605228138,
+        "mean": 0.4671999654199063
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_m_f1.csv": {
+    "rows": 6,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 6,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "loss": {
+        "unique": 6,
+        "counts": {
+          "1.4703876892231005": 1,
+          "1.3114036247251408": 1,
+          "1.2921024226014863": 1,
+          "1.2829657382502808": 1,
+          "1.2761418135059026": 1,
+          "1.269456737202583": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 6,
+        "counts": {
+          "0.4572897296781049": 1,
+          "0.4629406285569689": 1,
+          "0.4669291034948286": 1,
+          "0.4686626844765723": 1,
+          "0.4674340067760082": 1,
+          "0.4668647785606811": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4572897296781049,
+        "max": 0.4686626844765723,
+        "mean": 0.465020155257194
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_m_f2.csv": {
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 7,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "loss": {
+        "unique": 7,
+        "counts": {
+          "1.478185811206931": 1,
+          "1.3122012707571544": 1,
+          "1.292728203172729": 1,
+          "1.2835705756264502": 1,
+          "1.2764881742238376": 1,
+          "1.2705344406887016": 1,
+          "1.2647469407685872": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 7,
+        "counts": {
+          "0.4566245471517131": 1,
+          "0.4640041823511321": 1,
+          "0.4691236014560519": 1,
+          "0.4694795299693754": 1,
+          "0.4710106196204737": 1,
+          "0.46877610136108": 1,
+          "0.4709458913370094": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4566245471517131,
+        "max": 0.4710106196204737,
+        "mean": 0.4671377818924051
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_m_f3.csv": {
+    "rows": 4,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 4,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "loss": {
+        "unique": 4,
+        "counts": {
+          "1.4714136128814326": 1,
+          "1.3115874055620316": 1,
+          "1.292094647908932": 1,
+          "1.2832286442760903": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 4,
+        "counts": {
+          "0.4590139168655317": 1,
+          "0.4666964855493008": 1,
+          "0.4644253551169384": 1,
+          "0.4645583912421516": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4590139168655317,
+        "max": 0.4666964855493008,
+        "mean": 0.46367353719348064
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_m_f4.csv": {
+    "rows": 6,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 6,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "loss": {
+        "unique": 6,
+        "counts": {
+          "1.4742539242317765": 1,
+          "1.31180460419982": 1,
+          "1.2914115117086804": 1,
+          "1.282349297845944": 1,
+          "1.2761325838268924": 1,
+          "1.2698313041914553": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 6,
+        "counts": {
+          "0.4562064904551127": 1,
+          "0.4638180693484334": 1,
+          "0.4672387092156521": 1,
+          "0.4712215978195631": 1,
+          "0.4681369564998521": 1,
+          "0.4694423241707452": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4562064904551127,
+        "max": 0.4712215978195631,
+        "mean": 0.4660106912515598
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_s_f0.csv": {
+    "rows": 6,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 6,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "loss": {
+        "unique": 6,
+        "counts": {
+          "1.545046395655419": 1,
+          "1.3148364566607975": 1,
+          "1.2946142885866192": 1,
+          "1.2861660643250747": 1,
+          "1.2805044695238337": 1,
+          "1.2754402617994924": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 6,
+        "counts": {
+          "0.4579540568333263": 1,
+          "0.4623753804573593": 1,
+          "0.468764243838803": 1,
+          "0.4726607909926218": 1,
+          "0.4679495191805144": 1,
+          "0.4701015794212405": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4579540568333263,
+        "max": 0.4726607909926218,
+        "mean": 0.46663426178731093
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_s_f1.csv": {
+    "rows": 8,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 8,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1
+        }
+      },
+      "loss": {
+        "unique": 8,
+        "counts": {
+          "1.543529572533325": 1,
+          "1.315411857420243": 1,
+          "1.2951207859646392": 1,
+          "1.2866057554554864": 1,
+          "1.28061102375026": 1,
+          "1.27560964532815": 1,
+          "1.2708367689506586": 1,
+          "1.2664932849185664": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 8,
+        "counts": {
+          "0.4533786548890722": 1,
+          "0.4655053044761503": 1,
+          "0.4659503204059194": 1,
+          "0.46872534771534": 1,
+          "0.4686577800365917": 1,
+          "0.4696913087924746": 1,
+          "0.4691817421235529": 1,
+          "0.4684122319068065": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4533786548890722,
+        "max": 0.4696913087924746,
+        "mean": 0.46618783629323846
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_s_f2.csv": {
+    "rows": 6,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 6,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "loss": {
+        "unique": 6,
+        "counts": {
+          "1.5401127118530524": 1,
+          "1.3149827923027313": 1,
+          "1.2947999625268714": 1,
+          "1.287139345219302": 1,
+          "1.2808208327245112": 1,
+          "1.2759715907660407": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 6,
+        "counts": {
+          "0.4552793332086354": 1,
+          "0.4687542991276189": 1,
+          "0.4696473310950901": 1,
+          "0.4730075219814132": 1,
+          "0.4685634196712692": 1,
+          "0.4717174447035196": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4552793332086354,
+        "max": 0.4730075219814132,
+        "mean": 0.4678282249645911
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_s_f3.csv": {
+    "rows": 9,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 9,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      "loss": {
+        "unique": 9,
+        "counts": {
+          "1.544085549292672": 1,
+          "1.3145532073436028": 1,
+          "1.2948372605155387": 1,
+          "1.285622745470815": 1,
+          "1.2806796137599925": 1,
+          "1.2752016897798455": 1,
+          "1.2707983904258326": 1,
+          "1.2660372120737269": 1,
+          "1.2621414525362598": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 9,
+        "counts": {
+          "0.4524431594121118": 1,
+          "0.4650214331139392": 1,
+          "0.4687747335732262": 1,
+          "0.4685777764129225": 1,
+          "0.4690491074131692": 1,
+          "0.4690337788905624": 1,
+          "0.4721984077206683": 1,
+          "0.467077401651112": 1,
+          "0.4713860432455495": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4524431594121118,
+        "max": 0.4721984077206683,
+        "mean": 0.4670624268259178
+      }
+    }
+  },
+  "artifacts/nn_hist_mlp_s_f4.csv": {
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "loss",
+      "val_macro_f1"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "epoch": {
+        "unique": 7,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "loss": {
+        "unique": 7,
+        "counts": {
+          "1.5405394792174294": 1,
+          "1.314680140730445": 1,
+          "1.2945382768999352": 1,
+          "1.2859355218504716": 1,
+          "1.2800342222850691": 1,
+          "1.2750122237627803": 1,
+          "1.2709293963956134": 1
+        }
+      },
+      "val_macro_f1": {
+        "unique": 7,
+        "counts": {
+          "0.4533604931905838": 1,
+          "0.4620362878166077": 1,
+          "0.4651909960590139": 1,
+          "0.4731967424391802": 1,
+          "0.4735234275975377": 1,
+          "0.4697265173543212": 1,
+          "0.4718612487870105": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "val_macro_f1": {
+        "min": 0.4533604931905838,
+        "max": 0.4735234275975377,
+        "mean": 0.4669851018920364
+      }
+    }
+  },
+  "artifacts/nn_metrics_summary.csv": {
+    "rows": 4,
+    "columns": [
+      "run_id",
+      "timestamp_utc",
+      "stage",
+      "model",
+      "features",
+      "imbalance",
+      "cv_scheme",
+      "cv_macro_f1_mean",
+      "cv_macro_f1_std",
+      "holdout_macro_f1",
+      "lb_score",
+      "submission_file",
+      "status",
+      "notes"
+    ],
+    "missing_cells": 9,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "run_id": {
+        "unique": 1,
+        "counts": {
+          "run_nn_20261124T150621Z_s42": 4
+        }
+      },
+      "timestamp_utc": {
+        "unique": 3,
+        "counts": {
+          "2026-11-24T15:10:31+00:00": 2,
+          "2026-11-24T15:18:05+00:00": 1,
+          "2026-11-24T15:18:06+00:00": 1
+        }
+      },
+      "stage": {
+        "unique": 3,
+        "counts": {
+          "5-model": 2,
+          "9-submission": 1,
+          "10-wrapup": 1
+        }
+      },
+      "model": {
+        "unique": 3,
+        "counts": {
+          "final": 2,
+          "mlp_m": 1,
+          "mlp_s": 1
+        }
+      },
+      "features": {
+        "unique": 2,
+        "counts": {
+          "133 fitur (Fase 4/D-25, parquet dipakai ulang)": 2,
+          "133 fitur (parquet dipakai ulang)": 2
+        }
+      },
+      "imbalance": {
+        "unique": 3,
+        "counts": {
+          "CrossEntropy weight cap 3.0 dari train-fold": 2,
+          "CrossEntropy cap 3.0 + class-scaling Fase 7": 1,
+          "CrossEntropy cap 3.0": 1
+        }
+      },
+      "cv_scheme": {
+        "unique": 3,
+        "counts": {
+          "StratifiedKFold(5) sha=4d6dd7c9bb7b (identik jalur GBDT)": 2,
+          "OOF fold-mean, StratifiedKFold(5) sha=4d6dd7c9bb7b": 1,
+          "OOF fold-mean, sha=4d6dd7c9bb7b": 1
+        }
+      },
+      "cv_macro_f1_mean": {
+        "unique": 3,
+        "counts": {
+          "0.488864": 2,
+          "0.469837": 1,
+          "0.472216": 1
+        }
+      },
+      "cv_macro_f1_std": {
+        "unique": 4,
+        "counts": {
+          "0.002099": 1,
+          "0.001492": 1,
+          "0.00071": 1,
+          "nan": 1
+        }
+      },
+      "holdout_macro_f1": {
+        "unique": 1,
+        "counts": {
+          "nan": 4
+        }
+      },
+      "lb_score": {
+        "unique": 1,
+        "counts": {
+          "nan": 4
+        }
+      },
+      "submission_file": {
+        "unique": 2,
+        "counts": {
+          "none": 2,
+          "submission_nn_final.csv": 2
+        }
+      },
+      "status": {
+        "unique": 3,
+        "counts": {
+          "CV-OOF-SAVED": 2,
+          "SUBMISSION-GENERATED (tidak diupload)": 1,
+          "WRAPUP-COMPLETE (tidak diupload)": 1
+        }
+      },
+      "notes": {
+        "unique": 4,
+        "counts": {
+          "MLP (512, 256) dropout 0.15 labelsmooth 0.0; epoch terbaik [9, 3, 4, 1, 3]; 33s": 1,
+          "MLP (256, 128) dropout 0.1 labelsmooth 0.0; epoch terbaik [3, 5, 3, 6, 4]; 34s": 1,
+          "scale[mean2 (equal)] + skala rata-rata 5 fold; delta vs OOF GBDT -0.0277": 1,
+          "delta vs OOF GBDT -0.0277; 45 artefak nn_*": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "cv_macro_f1_mean": {
+        "min": 0.469837,
+        "max": 0.488864,
+        "mean": 0.47994525
+      },
+      "cv_macro_f1_std": {
+        "min": 0.00071,
+        "max": 0.002099,
+        "mean": 0.0014336666666666666
+      }
+    }
+  },
+  "artifacts/nn_submission_log.csv": {
+    "rows": 3,
+    "columns": [
+      "run_id",
+      "candidate",
+      "file",
+      "cv_macro_f1",
+      "lb_public",
+      "kaggle_ref",
+      "status",
+      "notes"
+    ],
+    "missing_cells": 6,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "run_id": {
+        "unique": 1,
+        "counts": {
+          "run_nn_20261124T150621Z_s42": 3
+        }
+      },
+      "candidate": {
+        "unique": 3,
+        "counts": {
+          "nn_final": 1,
+          "nn_fallback_unscaled": 1,
+          "nn_best_single_nn": 1
+        }
+      },
+      "file": {
+        "unique": 3,
+        "counts": {
+          "submission_nn_final.csv": 1,
+          "submission_nn_fallback_unscaled.csv": 1,
+          "submission_nn_best_single_nn.csv": 1
+        }
+      },
+      "cv_macro_f1": {
+        "unique": 3,
+        "counts": {
+          "0.488864": 1,
+          "0.473152": 1,
+          "0.472216": 1
+        }
+      },
+      "lb_public": {
+        "unique": 1,
+        "counts": {
+          "nan": 3
+        }
+      },
+      "kaggle_ref": {
+        "unique": 1,
+        "counts": {
+          "nan": 3
+        }
+      },
+      "status": {
+        "unique": 1,
+        "counts": {
+          "GENERATED-LOCAL (tidak diupload)": 3
+        }
+      },
+      "notes": {
+        "unique": 3,
+        "counts": {
+          "scale[mean2 (equal)] + skala rata-rata 5 fold": 1,
+          "mean2 (equal) tanpa post-processing": 1,
+          "NN tunggal mlp_s, argmax": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "cv_macro_f1": {
+        "min": 0.472216,
+        "max": 0.488864,
+        "mean": 0.4780773333333333
+      }
+    }
+  },
+  "artifacts/oof/catboost_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "macro_f1",
+      "best_iter",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "macro_f1": {
+        "unique": 5,
+        "counts": {
+          "0.4845880830652646": 1,
+          "0.484937477622995": 1,
+          "0.4867090677016685": 1,
+          "0.4850157456434514": 1,
+          "0.4859058045471601": 1
+        }
+      },
+      "best_iter": {
+        "unique": 5,
+        "counts": {
+          "312": 1,
+          "318": 1,
+          "319": 1,
+          "320": 1,
+          "317": 1
+        }
+      },
+      "detik": {
+        "unique": 5,
+        "counts": {
+          "381.3650851249695": 1,
+          "380.10990858078": 1,
+          "392.2916169166565": 1,
+          "382.6145176887512": 1,
+          "381.52738070487976": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1": {
+        "min": 0.4845880830652646,
+        "max": 0.4867090677016685,
+        "mean": 0.48543123571610797
+      }
+    }
+  },
+  "artifacts/oof/lgbm_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "macro_f1",
+      "best_iter",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "macro_f1": {
+        "unique": 5,
+        "counts": {
+          "0.5040437589911797": 1,
+          "0.5031901300019668": 1,
+          "0.5069993586874924": 1,
+          "0.5044221154315424": 1,
+          "0.504064936413204": 1
+        }
+      },
+      "best_iter": {
+        "unique": 1,
+        "counts": {
+          "400": 5
+        }
+      },
+      "detik": {
+        "unique": 5,
+        "counts": {
+          "143.7794544696808": 1,
+          "144.26706409454346": 1,
+          "138.28093481063843": 1,
+          "138.7380313873291": 1,
+          "141.08919954299927": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1": {
+        "min": 0.5031901300019668,
+        "max": 0.5069993586874924,
+        "mean": 0.504544059905077
+      }
+    }
+  },
+  "artifacts/oof/nn_mlp_m_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "macro_f1",
+      "best_epoch",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "macro_f1": {
+        "unique": 5,
+        "counts": {
+          "0.471592605228138": 1,
+          "0.4686626844765723": 1,
+          "0.4710106196204737": 1,
+          "0.4666964855493008": 1,
+          "0.4712215978195631": 1
+        }
+      },
+      "best_epoch": {
+        "unique": 4,
+        "counts": {
+          "3": 2,
+          "9": 1,
+          "4": 1,
+          "1": 1
+        }
+      },
+      "detik": {
+        "unique": 5,
+        "counts": {
+          "9.785059452056885": 1,
+          "5.763922691345215": 1,
+          "6.7127685546875": 1,
+          "4.2290120124816895": 1,
+          "6.1380615234375": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1": {
+        "min": 0.4666964855493008,
+        "max": 0.471592605228138,
+        "mean": 0.46983679853880955
+      }
+    }
+  },
+  "artifacts/oof/nn_mlp_s_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "macro_f1",
+      "best_epoch",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "macro_f1": {
+        "unique": 5,
+        "counts": {
+          "0.4726607909926218": 1,
+          "0.4696913087924746": 1,
+          "0.4730075219814132": 1,
+          "0.4721984077206683": 1,
+          "0.4735234275975377": 1
+        }
+      },
+      "best_epoch": {
+        "unique": 4,
+        "counts": {
+          "3": 2,
+          "5": 1,
+          "6": 1,
+          "4": 1
+        }
+      },
+      "detik": {
+        "unique": 5,
+        "counts": {
+          "6.2921247482299805": 1,
+          "7.410453081130981": 1,
+          "5.909725904464722": 1,
+          "7.833933115005493": 1,
+          "6.257610321044922": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1": {
+        "min": 0.4696913087924746,
+        "max": 0.4735234275975377,
+        "mean": 0.4722162914169431
+      }
+    }
+  },
+  "artifacts/oof/xgb_cv.csv": {
+    "rows": 5,
+    "columns": [
+      "fold",
+      "macro_f1",
+      "best_iter",
+      "detik"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "fold": {
+        "unique": 5,
+        "counts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "macro_f1": {
+        "unique": 5,
+        "counts": {
+          "0.4970899024947793": 1,
+          "0.4974927079138059": 1,
+          "0.4998158067450365": 1,
+          "0.4968234863930023": 1,
+          "0.4979948395931591": 1
+        }
+      },
+      "best_iter": {
+        "unique": 3,
+        "counts": {
+          "400": 3,
+          "398": 1,
+          "386": 1
+        }
+      },
+      "detik": {
+        "unique": 5,
+        "counts": {
+          "180.26745748519895": 1,
+          "182.5553297996521": 1,
+          "179.9815058708191": 1,
+          "177.65301322937012": 1,
+          "179.4431014060974": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "macro_f1": {
+        "min": 0.4968234863930023,
+        "max": 0.4998158067450365,
+        "mean": 0.49784334862795665
+      }
+    }
+  },
+  "artifacts/pilot_i1.csv": {
+    "rows": 36,
+    "columns": [
+      "metrik",
+      "ambang",
+      "nilai"
+    ],
+    "missing_cells": 16,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "ambang": {
+        "unique": 6,
+        "counts": {
+          "nan": 16,
+          "0.0": 4,
+          "0.1": 4,
+          "0.2": 4,
+          "0.3": 4,
+          "0.4": 4
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/pilot_i1_per_class.csv": {
+    "rows": 7,
+    "columns": [
+      "Unnamed: 0",
+      "base",
+      "abstain_best",
+      "delta"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "Unnamed: 0": {
+        "unique": 7,
+        "counts": {
+          "kode_0": 1,
+          "kode_1": 1,
+          "kode_2": 1,
+          "kode_3": 1,
+          "kode_4": 1,
+          "kode_5": 1,
+          "kode_6": 1
+        }
+      },
+      "base": {
+        "unique": 7,
+        "counts": {
+          "0.7227184553884333": 1,
+          "0.6193837209302325": 1,
+          "0.6384397804326768": 1,
+          "0.3568919293704354": 1,
+          "0.3705535633320967": 1,
+          "0.3927982327809802": 1,
+          "0.4324136185293001": 1
+        }
+      },
+      "abstain_best": {
+        "unique": 7,
+        "counts": {
+          "0.7227184553884333": 1,
+          "0.6193837209302325": 1,
+          "0.6384397804326768": 1,
+          "0.3568919293704354": 1,
+          "0.3705535633320967": 1,
+          "0.3927982327809802": 1,
+          "0.4324136185293001": 1
+        }
+      },
+      "delta": {
+        "unique": 1,
+        "counts": {
+          "0.0": 7
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "delta": {
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      }
+    }
+  },
+  "artifacts/quarantine/QUARANTINE_collapse_1class_normal__submission_baseline_majority.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 1,
+        "counts": {
+          "normal": 362245
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_fase9_best_single_lgbm.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 104886,
+          "konfirmasi_alamat": 71915,
+          "tertunda_operasional": 62350,
+          "gagal_antar_awal": 39754,
+          "retur_pengirim": 36290,
+          "rusak_perjalanan": 31711,
+          "klaim_hilang": 15339
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_fase9_fallback_unscaled.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 103537,
+          "konfirmasi_alamat": 71311,
+          "tertunda_operasional": 62232,
+          "gagal_antar_awal": 39677,
+          "retur_pengirim": 37005,
+          "rusak_perjalanan": 32597,
+          "klaim_hilang": 15886
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_fase9_final_scaled.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 113182,
+          "konfirmasi_alamat": 86256,
+          "tertunda_operasional": 59799,
+          "gagal_antar_awal": 44483,
+          "retur_pengirim": 27666,
+          "rusak_perjalanan": 19184,
+          "klaim_hilang": 11675
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_final.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 113182,
+          "konfirmasi_alamat": 86256,
+          "tertunda_operasional": 59799,
+          "gagal_antar_awal": 44483,
+          "retur_pengirim": 27666,
+          "rusak_perjalanan": 19184,
+          "klaim_hilang": 11675
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_log.csv": {
+    "rows": 4,
+    "columns": [
+      "run_id",
+      "candidate",
+      "file",
+      "cv_macro_f1",
+      "lb_public",
+      "kaggle_ref",
+      "status",
+      "notes"
+    ],
+    "missing_cells": 5,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "run_id": {
+        "unique": 2,
+        "counts": {
+          "run_20261123T063006Z_s42": 3,
+          "run_20261123T025538Z_s42": 1
+        }
+      },
+      "candidate": {
+        "unique": 4,
+        "counts": {
+          "baseline_majority": 1,
+          "fase9_final_scaled": 1,
+          "fase9_fallback_unscaled": 1,
+          "fase9_best_single_lgbm": 1
+        }
+      },
+      "file": {
+        "unique": 4,
+        "counts": {
+          "quarantine/QUARANTINE_collapse_1class_normal__submission_baseline_majority.csv": 1,
+          "submission_final.csv": 1,
+          "submission_fase9_fallback_unscaled.csv": 1,
+          "submission_fase9_best_single_lgbm.csv": 1
+        }
+      },
+      "cv_macro_f1": {
+        "unique": 4,
+        "counts": {
+          "nan": 1,
+          "0.516565": 1,
+          "0.505213": 1,
+          "0.504544": 1
+        }
+      },
+      "lb_public": {
+        "unique": 3,
+        "counts": {
+          "nan": 2,
+          "0.0729": 1,
+          "0.49983": 1
+        }
+      },
+      "kaggle_ref": {
+        "unique": 3,
+        "counts": {
+          "nan": 2,
+          "58750436.0": 1,
+          "58765862.0": 1
+        }
+      },
+      "status": {
+        "unique": 3,
+        "counts": {
+          "GENERATED-LOCAL": 2,
+          "QUARANTINED": 1,
+          "SUBMITTED-COMPLETE": 1
+        }
+      },
+      "notes": {
+        "unique": 4,
+        "counts": {
+          "titik nol; CV train penuh 0.0788 | dikarantina Fase 10 (collapse, jangan diupload)": 1,
+          "scale[mean lgbm+xgb] + skala rata-rata 5 fold | LB publik 0.49983 (ref 58765862), selisih vs OOF 0.516565 = -0.0167": 1,
+          "weighted honest (w per fold) tanpa post-processing": 1,
+          "LightGBM tunggal, argmax": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "cv_macro_f1": {
+        "min": 0.504544,
+        "max": 0.516565,
+        "mean": 0.508774
+      }
+    }
+  },
+  "artifacts/submission_nn_best_single_nn.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 95571,
+          "konfirmasi_alamat": 68018,
+          "tertunda_operasional": 62570,
+          "retur_pengirim": 39824,
+          "gagal_antar_awal": 38990,
+          "rusak_perjalanan": 37590,
+          "klaim_hilang": 19682
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_nn_fallback_unscaled.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 95450,
+          "konfirmasi_alamat": 68329,
+          "tertunda_operasional": 61565,
+          "retur_pengirim": 40206,
+          "gagal_antar_awal": 39194,
+          "rusak_perjalanan": 37463,
+          "klaim_hilang": 20038
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "artifacts/submission_nn_final.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 108514,
+          "konfirmasi_alamat": 84767,
+          "tertunda_operasional": 59609,
+          "gagal_antar_awal": 46075,
+          "retur_pengirim": 29764,
+          "rusak_perjalanan": 21332,
+          "klaim_hilang": 12184
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "kataopus/experiments_table.csv": {
+    "rows": 21,
+    "columns": [
+      "id",
+      "run",
+      "setup",
+      "isi",
+      "acuan",
+      "honest_fold_mean",
+      "delta",
+      "fold_positif",
+      "dF1_kelas_min",
+      "d_normal",
+      "d_konfir",
+      "d_tertun",
+      "d_gagal_",
+      "d_retur_",
+      "d_rusak_",
+      "d_klaim_",
+      "gate",
+      "runtime_s"
+    ],
+    "missing_cells": 73,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "setup": {
+        "unique": 3,
+        "counts": {
+          "S190": 14,
+          "FULL-noscan": 4,
+          "FULL-final": 3
+        }
+      },
+      "acuan": {
+        "unique": 8,
+        "counts": {
+          "s190_te_agg": 9,
+          "s190_te": 3,
+          "—": 2,
+          "full_ns_te_agg": 2,
+          "final_lgbm": 2,
+          "s190_base": 1,
+          "full_ns_base": 1,
+          "kandidat terkirim 0,5166": 1
+        }
+      },
+      "fold_positif": {
+        "unique": 7,
+        "counts": {
+          "5.0": 8,
+          "3.0": 4,
+          "nan": 3,
+          "2.0": 2,
+          "1.0": 2,
+          "4.0": 1,
+          "0.0": 1
+        }
+      },
+      "d_normal": {
+        "unique": 12,
+        "counts": {
+          "nan": 9,
+          "0.0017": 2,
+          "0.05": 1,
+          "0.0015": 1,
+          "0.001": 1,
+          "0.0068": 1,
+          "-0.0013": 1,
+          "0.0051": 1,
+          "0.0076": 1,
+          "0.0174": 1,
+          "0.0023": 1,
+          "0.0434": 1
+        }
+      },
+      "d_tertun": {
+        "unique": 12,
+        "counts": {
+          "nan": 9,
+          "-0.0016": 2,
+          "0.1155": 1,
+          "0.0033": 1,
+          "0.0018": 1,
+          "0.0151": 1,
+          "0.002": 1,
+          "0.0047": 1,
+          "0.0057": 1,
+          "-0.0014": 1,
+          "-0.0029": 1,
+          "0.0939": 1
+        }
+      },
+      "d_gagal_": {
+        "unique": 12,
+        "counts": {
+          "nan": 9,
+          "0.0043": 2,
+          "0.0693": 1,
+          "0.0018": 1,
+          "0.0002": 1,
+          "0.0001": 1,
+          "0.0123": 1,
+          "0.0147": 1,
+          "-0.0009": 1,
+          "0.0056": 1,
+          "-0.0007": 1,
+          "0.0634": 1
+        }
+      },
+      "d_rusak_": {
+        "unique": 12,
+        "counts": {
+          "nan": 9,
+          "0.0029": 2,
+          "0.0524": 1,
+          "-0.0014": 1,
+          "0.0028": 1,
+          "0.0071": 1,
+          "-0.0005": 1,
+          "0.0042": 1,
+          "-0.0035": 1,
+          "-0.0002": 1,
+          "-0.0086": 1,
+          "0.06": 1
+        }
+      },
+      "gate": {
+        "unique": 6,
+        "counts": {
+          "REJECT": 9,
+          "PASS": 5,
+          "diagnostik": 3,
+          "acuan": 2,
+          "REJECT (2 fold)": 1,
+          "TERPILIH": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "delta": {
+        "min": -0.00154,
+        "max": 0.07529,
+        "mean": 0.01290842105263158
+      },
+      "dF1_kelas_min": {
+        "min": -0.0086,
+        "max": 0.05,
+        "mean": 0.001955555555555556
+      }
+    }
+  },
+  "kataopus/final_candidates.csv": {
+    "rows": 3,
+    "columns": [
+      "kandidat",
+      "argmax_fold_mean",
+      "honest_fold_mean",
+      "honest_std",
+      "honest_per_fold",
+      "delta_vs_lgbm",
+      "fold_positif_vs_lgbm",
+      "dkelas_min_vs_lgbm",
+      "gate_vs_lgbm",
+      "F1_normal",
+      "F1_konfirmasi_alamat",
+      "F1_tertunda_operasional",
+      "F1_gagal_antar_awal",
+      "F1_retur_pengirim",
+      "F1_rusak_perjalanan",
+      "F1_klaim_hilang",
+      "scale_mean"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "kandidat": {
+        "unique": 3,
+        "counts": {
+          "lgbm": 1,
+          "xgb": 1,
+          "mean_lgbm_xgb": 1
+        }
+      },
+      "argmax_fold_mean": {
+        "unique": 3,
+        "counts": {
+          "0.5693545020780666": 1,
+          "0.5683663948768165": 1,
+          "0.5715883830420154": 1
+        }
+      },
+      "honest_fold_mean": {
+        "unique": 3,
+        "counts": {
+          "0.5790943144540639": 1,
+          "0.5825788997295237": 1,
+          "0.5832616091417429": 1
+        }
+      },
+      "honest_std": {
+        "unique": 3,
+        "counts": {
+          "0.0006841366298707": 1,
+          "0.0010321738516586": 1,
+          "0.0017182464088613": 1
+        }
+      },
+      "honest_per_fold": {
+        "unique": 3,
+        "counts": {
+          "[0.57902, 0.57869, 0.58009, 0.5783, 0.57937]": 1,
+          "[0.58119, 0.58199, 0.5839, 0.58283, 0.58299]": 1,
+          "[0.58189, 0.58253, 0.58584, 0.58188, 0.58418]": 1
+        }
+      },
+      "delta_vs_lgbm": {
+        "unique": 3,
+        "counts": {
+          "0.0": 1,
+          "0.0034845852754597": 1,
+          "0.0041672946876788": 1
+        }
+      },
+      "fold_positif_vs_lgbm": {
+        "unique": 2,
+        "counts": {
+          "5": 2,
+          "0": 1
+        }
+      },
+      "dkelas_min_vs_lgbm": {
+        "unique": 3,
+        "counts": {
+          "0.0": 1,
+          "-0.0041722703238902": 1,
+          "-0.0021852334088393": 1
+        }
+      },
+      "gate_vs_lgbm": {
+        "unique": 1,
+        "counts": {
+          "False": 3
+        }
+      },
+      "F1_normal": {
+        "unique": 3,
+        "counts": {
+          "0.7883348169937922": 1,
+          "0.7841625466699019": 1,
+          "0.7861495835849528": 1
+        }
+      },
+      "F1_konfirmasi_alamat": {
+        "unique": 3,
+        "counts": {
+          "0.6923339783670637": 1,
+          "0.695077920828935": 1,
+          "0.6943929110642341": 1
+        }
+      },
+      "F1_tertunda_operasional": {
+        "unique": 3,
+        "counts": {
+          "0.7364443259066886": 1,
+          "0.7382183117614975": 1,
+          "0.7395294349782334": 1
+        }
+      },
+      "F1_gagal_antar_awal": {
+        "unique": 3,
+        "counts": {
+          "0.4290465075023042": 1,
+          "0.4302868985329703": 1,
+          "0.4327903889342869": 1
+        }
+      },
+      "F1_retur_pengirim": {
+        "unique": 3,
+        "counts": {
+          "0.4988017768728543": 1,
+          "0.5060485923023647": 1,
+          "0.5070100989215707": 1
+        }
+      },
+      "F1_rusak_perjalanan": {
+        "unique": 3,
+        "counts": {
+          "0.4226963330529892": 1,
+          "0.4303447858116266": 1,
+          "0.4298543089460906": 1
+        }
+      },
+      "F1_klaim_hilang": {
+        "unique": 3,
+        "counts": {
+          "0.4860024624827556": 1,
+          "0.4939132421993698": 1,
+          "0.4931045375628309": 1
+        }
+      },
+      "scale_mean": {
+        "unique": 3,
+        "counts": {
+          "[1.0, 0.9782000184059143, 0.6453999876976013, 0.7936999797821045, 0.5, 0.5, 0.5]": 1,
+          "[1.0, 1.0490000247955322, 0.7089999914169312, 0.7764000296592712, 0.5367000102996826, 0.5, 0.5]": 1,
+          "[1.0, 1.0245000123977661, 0.724399983882904, 0.8325999975204468, 0.574999988079071, 0.5245000123977661, 0.5]": 1
+        }
+      }
+    },
+    "numeric_metric_summary": {
+      "delta_vs_lgbm": {
+        "min": 0.0,
+        "max": 0.0041672946876788,
+        "mean": 0.0025506266543795
+      },
+      "F1_normal": {
+        "min": 0.7841625466699019,
+        "max": 0.7883348169937922,
+        "mean": 0.7862156490828823
+      },
+      "F1_konfirmasi_alamat": {
+        "min": 0.6923339783670637,
+        "max": 0.695077920828935,
+        "mean": 0.6939349367534109
+      },
+      "F1_tertunda_operasional": {
+        "min": 0.7364443259066886,
+        "max": 0.7395294349782334,
+        "mean": 0.7380640242154732
+      },
+      "F1_gagal_antar_awal": {
+        "min": 0.4290465075023042,
+        "max": 0.4327903889342869,
+        "mean": 0.4307079316565205
+      },
+      "F1_retur_pengirim": {
+        "min": 0.4988017768728543,
+        "max": 0.5070100989215707,
+        "mean": 0.5039534893655966
+      },
+      "F1_rusak_perjalanan": {
+        "min": 0.4226963330529892,
+        "max": 0.4303447858116266,
+        "mean": 0.42763180927023553
+      },
+      "F1_klaim_hilang": {
+        "min": 0.4860024624827556,
+        "max": 0.4939132421993698,
+        "mean": 0.49100674741498546
+      }
+    }
+  },
+  "kataopus/submission_fase11_lgbm.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 127525,
+          "konfirmasi_alamat": 82949,
+          "tertunda_operasional": 56667,
+          "gagal_antar_awal": 42576,
+          "retur_pengirim": 23983,
+          "rusak_perjalanan": 17496,
+          "klaim_hilang": 11049
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  },
+  "kataopus/submission_fase11_lgbm_interim.csv": {
+    "rows": 362245,
+    "columns": [
+      "shipment_id",
+      "status_penanganan"
+    ],
+    "missing_cells": 0,
+    "exact_duplicate_rows": 0,
+    "low_cardinality": {
+      "status_penanganan": {
+        "unique": 7,
+        "counts": {
+          "normal": 127525,
+          "konfirmasi_alamat": 82949,
+          "tertunda_operasional": 56667,
+          "gagal_antar_awal": 42576,
+          "retur_pengirim": 23983,
+          "rusak_perjalanan": 17496,
+          "klaim_hilang": 11049
+        }
+      }
+    },
+    "numeric_metric_summary": {}
+  }
+}

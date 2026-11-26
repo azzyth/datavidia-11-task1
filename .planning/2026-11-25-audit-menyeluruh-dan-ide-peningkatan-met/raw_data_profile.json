@@ -1,0 +1,3027 @@
+{
+  "train/couriers.csv": {
+    "rows": 23806,
+    "columns": 11,
+    "missing": {
+      "courier_score": 256
+    },
+    "unique": {
+      "courier_id": 23806,
+      "hub_id": 654,
+      "vehicle_type": 4,
+      "experience_years": 9,
+      "contract_type": 3,
+      "shift_code": 3,
+      "training_level": 3,
+      "kapasitas_muatan_kg": 4,
+      "sertifikasi_hazardous": 2
+    },
+    "numeric": {
+      "experience_years": {
+        "min": 0.0,
+        "max": 8.0,
+        "mean": 3.9863899857178864,
+        "std": 1.3545531910741158,
+        "zero": 38,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "courier_score": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.575244161358811,
+        "std": 0.9322294202488939,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "training_level": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.9967235150802318,
+        "std": 0.8151341017825094,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jarak_domisili_hub_km": {
+        "min": 0.0,
+        "max": 41.1,
+        "mean": 12.45086112744686,
+        "std": 7.248502518817703,
+        "zero": 29,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "kapasitas_muatan_kg": {
+        "min": 15.0,
+        "max": 500.0,
+        "mean": 87.18894396370663,
+        "std": 131.2531423882697,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "sertifikasi_hazardous": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17949256489960513,
+        "std": 0.38376422976271013,
+        "zero": 19533,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "vehicle_type": [
+        [
+          "motor",
+          11072
+        ],
+        [
+          "mobil_van",
+          7027
+        ],
+        [
+          "truk_kecil",
+          3807
+        ],
+        [
+          "truk_besar",
+          1900
+        ]
+      ],
+      "contract_type": [
+        [
+          "tetap",
+          10013
+        ],
+        [
+          "kontrak",
+          8618
+        ],
+        [
+          "mitra",
+          5175
+        ]
+      ],
+      "shift_code": [
+        [
+          "pagi",
+          10664
+        ],
+        [
+          "siang",
+          8310
+        ],
+        [
+          "malam",
+          4832
+        ]
+      ]
+    },
+    "seconds": 0.08
+  },
+  "train/customers.csv": {
+    "rows": 573841,
+    "columns": 14,
+    "missing": {
+      "credit_score": 11429
+    },
+    "unique": {
+      "customer_id": 573841,
+      "region": 7,
+      "segment": 4,
+      "tenure_months": 60,
+      "is_business": 2,
+      "preferred_payment": 4,
+      "loyalty_tier": 4,
+      "address_quality": 5,
+      "is_verified": 2,
+      "kota_tipe": 3,
+      "metode_notifikasi": 4,
+      "tagihan_langganan": 2
+    },
+    "numeric": {
+      "tenure_months": {
+        "min": 12.0,
+        "max": 71.0,
+        "mean": 43.49820420639167,
+        "std": 14.951803981084618,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "credit_score": {
+        "min": 320.0,
+        "max": 840.0,
+        "mean": 559.9400304783397,
+        "std": 65.03938466072617,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_business": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17972748548814044,
+        "std": 0.3839603058237279,
+        "zero": 470706,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "address_quality": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.175593936299428,
+        "std": 1.1716779028629054,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "complaint_index": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.24162609150158673,
+        "std": 0.1980602446298929,
+        "zero": 97454,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_verified": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7197551238060718,
+        "std": 0.44911878780672054,
+        "zero": 160816,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "tagihan_langganan": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22033106731655633,
+        "std": 0.4144698880397748,
+        "zero": 447406,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "region": [
+        [
+          "jawa_barat",
+          82403
+        ],
+        [
+          "sumatera",
+          82060
+        ],
+        [
+          "sulawesi",
+          81969
+        ],
+        [
+          "kalimantan",
+          81958
+        ],
+        [
+          "bali_nusa",
+          81877
+        ],
+        [
+          "jawa_tengah",
+          81868
+        ],
+        [
+          "jawa_timur",
+          81706
+        ]
+      ],
+      "segment": [
+        [
+          "retail",
+          315254
+        ],
+        [
+          "umkm",
+          143621
+        ],
+        [
+          "korporat",
+          75032
+        ],
+        [
+          "institusi",
+          39934
+        ]
+      ],
+      "preferred_payment": [
+        [
+          "transfer",
+          218143
+        ],
+        [
+          "ewallet",
+          171867
+        ],
+        [
+          "kartu",
+          97819
+        ],
+        [
+          "cod",
+          86012
+        ]
+      ],
+      "loyalty_tier": [
+        [
+          "perak",
+          287252
+        ],
+        [
+          "emas",
+          160315
+        ],
+        [
+          "platina",
+          86187
+        ],
+        [
+          "berlian",
+          40087
+        ]
+      ],
+      "kota_tipe": [
+        [
+          "urban",
+          286910
+        ],
+        [
+          "suburban",
+          172107
+        ],
+        [
+          "pedesaan",
+          114824
+        ]
+      ],
+      "metode_notifikasi": [
+        [
+          "push",
+          229582
+        ],
+        [
+          "email",
+          144276
+        ],
+        [
+          "wa",
+          114244
+        ],
+        [
+          "sms",
+          85739
+        ]
+      ]
+    },
+    "seconds": 1.97
+  },
+  "train/hubs.csv": {
+    "rows": 654,
+    "columns": 9,
+    "missing": {},
+    "unique": {
+      "hub_id": 654,
+      "region": 7,
+      "hub_type": 3,
+      "automation_level": 5,
+      "luas_gudang_m2": 253,
+      "jam_buka": 3,
+      "jam_tutup": 3
+    },
+    "numeric": {
+      "automation_level": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.974006116207951,
+        "std": 1.0186022863216015,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "capacity_index": {
+        "min": 0.0022261344551736,
+        "max": 1.0,
+        "mean": 0.5419550294212034,
+        "std": 0.18593008467947508,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "density_index": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.501501566708176,
+        "std": 0.2039411620530926,
+        "zero": 2,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "luas_gudang_m2": {
+        "min": 200.0,
+        "max": 4280.0,
+        "mean": 1800.4587155963302,
+        "std": 715.9231571544759,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jam_buka": {
+        "min": 6.0,
+        "max": 8.0,
+        "mean": 7.09480122324159,
+        "std": 0.8166111110346052,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jam_tutup": {
+        "min": 18.0,
+        "max": 22.0,
+        "mean": 19.966360856269112,
+        "std": 1.6307724754620758,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "region": [
+        [
+          "bali_nusa",
+          105
+        ],
+        [
+          "kalimantan",
+          104
+        ],
+        [
+          "jawa_tengah",
+          98
+        ],
+        [
+          "sulawesi",
+          94
+        ],
+        [
+          "jawa_barat",
+          88
+        ],
+        [
+          "sumatera",
+          85
+        ],
+        [
+          "jawa_timur",
+          80
+        ]
+      ],
+      "hub_type": [
+        [
+          "cabang",
+          277
+        ],
+        [
+          "agen",
+          204
+        ],
+        [
+          "sortasi",
+          173
+        ]
+      ]
+    },
+    "seconds": 0.04
+  },
+  "train/invoices.csv": {
+    "rows": 1467722,
+    "columns": 12,
+    "missing": {
+      "discount": 622355
+    },
+    "unique": {
+      "shipment_id": 1243617,
+      "customer_id": 508086,
+      "invoice_type": 3,
+      "payment_method": 4,
+      "payment_status": 3,
+      "issued_month": 12,
+      "days_to_pay": 46,
+      "is_penalty": 2
+    },
+    "numeric": {
+      "amount": {
+        "min": 3000.0,
+        "max": 204000.0,
+        "mean": 10822.926957557358,
+        "std": 4566.82219103103,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "discount": {
+        "min": 0.0,
+        "max": 49900.0,
+        "mean": 1351.0239931296112,
+        "std": 1348.2917814877496,
+        "zero": 18840,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "tax": {
+        "min": 300.0,
+        "max": 22400.0,
+        "mean": 1195.3743965137812,
+        "std": 492.6450855380922,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "issued_month": {
+        "min": 1.0,
+        "max": 12.0,
+        "mean": 6.912772991070516,
+        "std": 3.5220026789539016,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "days_to_pay": {
+        "min": 0.0,
+        "max": 45.0,
+        "mean": 4.245425904905697,
+        "std": 3.5491396867836205,
+        "zero": 47082,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_penalty": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0013319961137054565,
+        "std": 0.03647220722767584,
+        "zero": 1465767,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "invoice_type": [
+        [
+          "langganan",
+          622355
+        ],
+        [
+          "pengiriman",
+          621262
+        ],
+        [
+          "klaim",
+          224105
+        ]
+      ],
+      "payment_method": [
+        [
+          "transfer",
+          557753
+        ],
+        [
+          "ewallet",
+          440158
+        ],
+        [
+          "kartu",
+          249370
+        ],
+        [
+          "cod",
+          220441
+        ]
+      ],
+      "payment_status": [
+        [
+          "lunas",
+          1404954
+        ],
+        [
+          "tertunda",
+          60813
+        ],
+        [
+          "gagal",
+          1955
+        ]
+      ]
+    },
+    "seconds": 5.03
+  },
+  "train/promotions.csv": {
+    "rows": 34,
+    "columns": 6,
+    "missing": {},
+    "unique": {
+      "promo_id": 34,
+      "nama_promo": 19,
+      "tipe_promo": 4,
+      "diskon_persen": 31,
+      "bulan_mulai": 10,
+      "bulan_akhir": 10
+    },
+    "numeric": {
+      "diskon_persen": {
+        "min": 3.5,
+        "max": 24.5,
+        "mean": 12.41470588235294,
+        "std": 7.236229614318627,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "bulan_mulai": {
+        "min": 1.0,
+        "max": 10.0,
+        "mean": 5.529411764705882,
+        "std": 2.9529177407085028,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "bulan_akhir": {
+        "min": 2.0,
+        "max": 12.0,
+        "mean": 6.411764705882353,
+        "std": 2.6470588235294112,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "nama_promo": [
+        [
+          "gajian_hemat",
+          4
+        ],
+        [
+          "promo_luar_jawa",
+          3
+        ],
+        [
+          "promo_dokumen",
+          3
+        ],
+        [
+          "umkm_naik_kelas",
+          3
+        ],
+        [
+          "setia_kln",
+          3
+        ],
+        [
+          "kilat_ramadan",
+          2
+        ],
+        [
+          "promo_lokal",
+          2
+        ],
+        [
+          "pengguna_baru",
+          2
+        ],
+        [
+          "kilat_merdeka",
+          2
+        ],
+        [
+          "kilat_jarak_jauh",
+          1
+        ],
+        [
+          "promo_bisnis",
+          1
+        ],
+        [
+          "promo_reguler",
+          1
+        ],
+        [
+          "kilat_papua",
+          1
+        ],
+        [
+          "belanja_ceria",
+          1
+        ],
+        [
+          "cashback_digital",
+          1
+        ],
+        [
+          "promo_cod",
+          1
+        ],
+        [
+          "kilat_sekolah",
+          1
+        ],
+        [
+          "kilat_same_day",
+          1
+        ],
+        [
+          "promo_ringan",
+          1
+        ]
+      ],
+      "tipe_promo": [
+        [
+          "gratis_ongkir",
+          12
+        ],
+        [
+          "cashback",
+          8
+        ],
+        [
+          "potongan",
+          7
+        ],
+        [
+          "bundling",
+          7
+        ]
+      ]
+    },
+    "seconds": 0.12
+  },
+  "train/route_segments.csv": {
+    "rows": 2200148,
+    "columns": 8,
+    "missing": {
+      "durasi_jam": 43968
+    },
+    "unique": {
+      "shipment_id": 1243617,
+      "urutan": 3,
+      "moda": 4,
+      "segmen_hub_id": 654
+    },
+    "numeric": {
+      "urutan": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.5028670798509918,
+        "std": 0.6214586050948714,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jarak_segmen_km": {
+        "min": 0.1,
+        "max": 1877.2,
+        "mean": 504.8190489003467,
+        "std": 344.1157406132408,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "durasi_jam": {
+        "min": 0.0,
+        "max": 196.73,
+        "mean": 14.335377538053407,
+        "std": 12.350934119189802,
+        "zero": 13,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "biaya_segmen": {
+        "min": 100.0,
+        "max": 4617300.0,
+        "mean": 833065.3259235288,
+        "std": 642165.3156597677,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "moda": [
+        [
+          "darat",
+          1363486
+        ],
+        [
+          "udara",
+          308598
+        ],
+        [
+          "laut",
+          308198
+        ],
+        [
+          "kereta",
+          219866
+        ]
+      ]
+    },
+    "seconds": 4.09
+  },
+  "train/scan_events.csv": {
+    "rows": 6837111,
+    "columns": 8,
+    "missing": {},
+    "unique": {
+      "shipment_id": 1243617,
+      "hub_id": 654,
+      "event_type": 6,
+      "device_type": 4,
+      "scan_quality": 5,
+      "is_manual": 2
+    },
+    "numeric": {
+      "gap_hours": {
+        "min": 0.0,
+        "max": 221.26,
+        "mean": 8.41551033762652,
+        "std": 7.876711015711202,
+        "zero": 31,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "scan_quality": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.6358517508345263,
+        "std": 0.9157241299221195,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_manual": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1783459417288969,
+        "std": 0.38280369224673083,
+        "zero": 5617740,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "event_type": [
+        [
+          "pickup",
+          1970057
+        ],
+        [
+          "upaya_antar",
+          1855144
+        ],
+        [
+          "selesai",
+          831294
+        ],
+        [
+          "keluar_hub",
+          727125
+        ],
+        [
+          "sortasi",
+          727051
+        ],
+        [
+          "transit",
+          726440
+        ]
+      ],
+      "device_type": [
+        [
+          "scanner",
+          3419597
+        ],
+        [
+          "pda",
+          1914201
+        ],
+        [
+          "manual",
+          819532
+        ],
+        [
+          "gerbang_otomatis",
+          683781
+        ]
+      ]
+    },
+    "seconds": 14.84
+  },
+  "train/service_packages.csv": {
+    "rows": 62,
+    "columns": 10,
+    "missing": {},
+    "unique": {
+      "package_id": 62,
+      "speed_class": 3,
+      "handling_class": 3,
+      "insurance_default": 2,
+      "cod_allowed": 2,
+      "cost_multiplier": 37,
+      "estimasi_hari": 7
+    },
+    "numeric": {
+      "insurance_default": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.4838709677419355,
+        "std": 0.49973978660740864,
+        "zero": 32,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "cod_allowed": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.43548387096774194,
+        "std": 0.4958201983528838,
+        "zero": 35,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "cost_multiplier": {
+        "min": 0.8,
+        "max": 1.33,
+        "mean": 1.0856451612903226,
+        "std": 0.13727322610625559,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "max_weight_kg": {
+        "min": 2.0,
+        "max": 40.0,
+        "mean": 16.048387096774192,
+        "std": 13.823107604665317,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "fragile_score": {
+        "min": 0.03,
+        "max": 0.73,
+        "mean": 0.2817741935483871,
+        "std": 0.1626546330622269,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "estimasi_hari": {
+        "min": 1.0,
+        "max": 7.0,
+        "mean": 2.661290322580645,
+        "std": 1.7221849249464474,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "biaya_dasar": {
+        "min": 7000.0,
+        "max": 45000.0,
+        "mean": 24193.548387096773,
+        "std": 11472.039936827927,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "speed_class": [
+        [
+          "reguler",
+          33
+        ],
+        [
+          "express",
+          19
+        ],
+        [
+          "same_day",
+          10
+        ]
+      ],
+      "handling_class": [
+        [
+          "standar",
+          31
+        ],
+        [
+          "ekstra",
+          22
+        ],
+        [
+          "fragile",
+          9
+        ]
+      ]
+    },
+    "seconds": 0.08
+  },
+  "train/shipments.csv": {
+    "rows": 1243617,
+    "columns": 38,
+    "missing": {
+      "volume_l": 37012
+    },
+    "unique": {
+      "shipment_id": 1243617,
+      "customer_id": 508086,
+      "courier_id": 23806,
+      "hub_id": 654,
+      "package_id": 62,
+      "promo_id": 35,
+      "ship_month": 12,
+      "ship_dow": 7,
+      "ship_hour": 24,
+      "is_cod": 2,
+      "is_promo": 2,
+      "channel": 4,
+      "pickup_type": 3,
+      "goods_category": 6,
+      "dest_region": 7,
+      "insurance_opt": 2,
+      "qty_items": 17,
+      "coupon_count": 6,
+      "gift_wrap": 2,
+      "fragility_flag": 2,
+      "prioritas_pengiriman": 3,
+      "jumlah_catatan": 8,
+      "flag_alamat_baru": 2,
+      "kota_asal": 44,
+      "kota_tujuan": 44,
+      "skor_prioritas_kirim": 8661,
+      "skor_kualitas_cek": 8655,
+      "status_penanganan": 7
+    },
+    "numeric": {
+      "weight_kg": {
+        "min": 0.2,
+        "max": 60.0,
+        "mean": 4.140105731909422,
+        "std": 3.896917330171447,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "volume_l": {
+        "min": 0.2,
+        "max": 201.6,
+        "mean": 9.51878394337832,
+        "std": 9.639884595338334,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "declared_value": {
+        "min": 15000.0,
+        "max": 13365000.0,
+        "mean": 134370.0592706597,
+        "std": 204255.82196048103,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "distance_km": {
+        "min": 0.8,
+        "max": 1890.6,
+        "mean": 893.1018175209894,
+        "std": 405.5647357581158,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "ship_month": {
+        "min": 1.0,
+        "max": 12.0,
+        "mean": 6.773208310918876,
+        "std": 3.5247630639238783,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "ship_dow": {
+        "min": 0.0,
+        "max": 6.0,
+        "mean": 3.002430008595894,
+        "std": 2.000891686851213,
+        "zero": 177593,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "ship_hour": {
+        "min": 0.0,
+        "max": 23.0,
+        "mean": 12.494919255687241,
+        "std": 4.182432816816019,
+        "zero": 2496,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_cod": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0653094964124807,
+        "std": 0.24707117616352756,
+        "zero": 1162397,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_promo": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1698344425976808,
+        "std": 0.3754872896719886,
+        "zero": 1032408,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "insurance_opt": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.5455932172043322,
+        "std": 0.49791691931983856,
+        "zero": 565108,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "qty_items": {
+        "min": 1.0,
+        "max": 17.0,
+        "mean": 1.9010306227721236,
+        "std": 1.2887807353678564,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "coupon_count": {
+        "min": 0.0,
+        "max": 5.0,
+        "mean": 0.3125536238246984,
+        "std": 0.5206848231696961,
+        "zero": 886927,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "gift_wrap": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0896513958879623,
+        "std": 0.2856816814276025,
+        "zero": 1132125,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "fragility_flag": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.1453236808438611,
+        "std": 0.3524268840906617,
+        "zero": 1062890,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "order_to_ship_hours": {
+        "min": 0.2,
+        "max": 96.0,
+        "mean": 6.691721808241605,
+        "std": 5.3530967431744,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "prioritas_pengiriman": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.6452203532116398,
+        "std": 0.6589661007874388,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jumlah_catatan": {
+        "min": 0.0,
+        "max": 7.0,
+        "mean": 0.4771887164617402,
+        "std": 0.6326616743583163,
+        "zero": 731306,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "flag_alamat_baru": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.13106125117298975,
+        "std": 0.3374673311803088,
+        "zero": 1080627,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "berat_volumetrik": {
+        "min": 0.22,
+        "max": 184.47,
+        "mean": 8.69345043530283,
+        "std": 8.809256757972394,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "skor_prioritas_kirim": {
+        "min": 0.05,
+        "max": 104.46,
+        "mean": 49.998064508606745,
+        "std": 11.99315054979754,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "indeks_rute_sekunder": {
+        "min": 0.06,
+        "max": 109.65,
+        "mean": 50.02170870131238,
+        "std": 12.002138871784759,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "faktor_muatan_internal": {
+        "min": 0.02,
+        "max": 111.94,
+        "mean": 49.979476358074876,
+        "std": 11.99339118823004,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "varian_cuaca_rute": {
+        "min": 0.07,
+        "max": 107.79,
+        "mean": 50.0181812487285,
+        "std": 11.993185648393503,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "indeks_waktu_proses": {
+        "min": 0.17,
+        "max": 116.06,
+        "mean": 50.0085852477089,
+        "std": 11.985570214551798,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "skor_kualitas_cek": {
+        "min": 0.11,
+        "max": 109.71,
+        "mean": 49.990374970750636,
+        "std": 12.000767601546874,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "channel": [
+        [
+          "aplikasi",
+          571068
+        ],
+        [
+          "web",
+          299093
+        ],
+        [
+          "agen",
+          224131
+        ],
+        [
+          "korporat",
+          149325
+        ]
+      ],
+      "pickup_type": [
+        [
+          "jemput",
+          560256
+        ],
+        [
+          "dropoff",
+          410137
+        ],
+        [
+          "agen",
+          273224
+        ]
+      ],
+      "goods_category": [
+        [
+          "dokumen",
+          207884
+        ],
+        [
+          "elektronik",
+          207598
+        ],
+        [
+          "perabot",
+          207432
+        ],
+        [
+          "fashion",
+          207083
+        ],
+        [
+          "kesehatan",
+          206970
+        ],
+        [
+          "makanan",
+          206650
+        ]
+      ],
+      "dest_region": [
+        [
+          "jawa_barat",
+          178304
+        ],
+        [
+          "sumatera",
+          177989
+        ],
+        [
+          "bali_nusa",
+          177753
+        ],
+        [
+          "kalimantan",
+          177561
+        ],
+        [
+          "sulawesi",
+          177498
+        ],
+        [
+          "jawa_tengah",
+          177460
+        ],
+        [
+          "jawa_timur",
+          177052
+        ]
+      ],
+      "kota_asal": [
+        [
+          "ambon",
+          28577
+        ],
+        [
+          "lampung",
+          28569
+        ],
+        [
+          "magelang",
+          28556
+        ],
+        [
+          "jayapura",
+          28517
+        ],
+        [
+          "palembang",
+          28486
+        ],
+        [
+          "medan",
+          28459
+        ],
+        [
+          "sidoarjo",
+          28442
+        ],
+        [
+          "surabaya",
+          28438
+        ],
+        [
+          "denpasar",
+          28426
+        ],
+        [
+          "tegal",
+          28413
+        ],
+        [
+          "kediri",
+          28413
+        ],
+        [
+          "kudus",
+          28388
+        ],
+        [
+          "pekanbaru",
+          28364
+        ],
+        [
+          "yogyakarta",
+          28349
+        ],
+        [
+          "samarinda",
+          28328
+        ],
+        [
+          "bekasi",
+          28315
+        ],
+        [
+          "depok",
+          28294
+        ],
+        [
+          "bogor",
+          28292
+        ],
+        [
+          "malang",
+          28271
+        ],
+        [
+          "kupang",
+          28265
+        ]
+      ],
+      "kota_tujuan": [
+        [
+          "kendari",
+          28798
+        ],
+        [
+          "tangerang",
+          28568
+        ],
+        [
+          "purwokerto",
+          28556
+        ],
+        [
+          "semarang",
+          28548
+        ],
+        [
+          "cirebon",
+          28540
+        ],
+        [
+          "palembang",
+          28508
+        ],
+        [
+          "yogyakarta",
+          28500
+        ],
+        [
+          "lampung",
+          28463
+        ],
+        [
+          "banjarmasin",
+          28447
+        ],
+        [
+          "ambon",
+          28445
+        ],
+        [
+          "surabaya",
+          28440
+        ],
+        [
+          "bandung",
+          28439
+        ],
+        [
+          "kediri",
+          28435
+        ],
+        [
+          "kudus",
+          28425
+        ],
+        [
+          "banyuwangi",
+          28364
+        ],
+        [
+          "sorong",
+          28352
+        ],
+        [
+          "balikpapan",
+          28340
+        ],
+        [
+          "tegal",
+          28308
+        ],
+        [
+          "pekanbaru",
+          28304
+        ],
+        [
+          "malang",
+          28301
+        ]
+      ],
+      "status_penanganan": [
+        [
+          "normal",
+          473531
+        ],
+        [
+          "konfirmasi_alamat",
+          272911
+        ],
+        [
+          "tertunda_operasional",
+          185496
+        ],
+        [
+          "gagal_antar_awal",
+          124341
+        ],
+        [
+          "retur_pengirim",
+          87740
+        ],
+        [
+          "rusak_perjalanan",
+          61942
+        ],
+        [
+          "klaim_hilang",
+          37656
+        ]
+      ]
+    },
+    "seconds": 11.82
+  },
+  "test/couriers.csv": {
+    "rows": 23806,
+    "columns": 11,
+    "missing": {
+      "courier_score": 256
+    },
+    "unique": {
+      "courier_id": 23806,
+      "hub_id": 654,
+      "vehicle_type": 4,
+      "experience_years": 9,
+      "contract_type": 3,
+      "shift_code": 3,
+      "training_level": 3,
+      "kapasitas_muatan_kg": 4,
+      "sertifikasi_hazardous": 2
+    },
+    "numeric": {
+      "experience_years": {
+        "min": 0.0,
+        "max": 8.0,
+        "mean": 3.9863899857178864,
+        "std": 1.3545531910741158,
+        "zero": 38,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "courier_score": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.575244161358811,
+        "std": 0.9322294202488939,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "training_level": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.9967235150802318,
+        "std": 0.8151341017825094,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jarak_domisili_hub_km": {
+        "min": 0.0,
+        "max": 41.1,
+        "mean": 12.45086112744686,
+        "std": 7.248502518817703,
+        "zero": 29,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "kapasitas_muatan_kg": {
+        "min": 15.0,
+        "max": 500.0,
+        "mean": 87.18894396370663,
+        "std": 131.2531423882697,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "sertifikasi_hazardous": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17949256489960513,
+        "std": 0.38376422976271013,
+        "zero": 19533,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "vehicle_type": [
+        [
+          "motor",
+          11072
+        ],
+        [
+          "mobil_van",
+          7027
+        ],
+        [
+          "truk_kecil",
+          3807
+        ],
+        [
+          "truk_besar",
+          1900
+        ]
+      ],
+      "contract_type": [
+        [
+          "tetap",
+          10013
+        ],
+        [
+          "kontrak",
+          8618
+        ],
+        [
+          "mitra",
+          5175
+        ]
+      ],
+      "shift_code": [
+        [
+          "pagi",
+          10664
+        ],
+        [
+          "siang",
+          8310
+        ],
+        [
+          "malam",
+          4832
+        ]
+      ]
+    },
+    "seconds": 0.17
+  },
+  "test/customers.csv": {
+    "rows": 573841,
+    "columns": 14,
+    "missing": {
+      "credit_score": 11429
+    },
+    "unique": {
+      "customer_id": 573841,
+      "region": 7,
+      "segment": 4,
+      "tenure_months": 60,
+      "is_business": 2,
+      "preferred_payment": 4,
+      "loyalty_tier": 4,
+      "address_quality": 5,
+      "is_verified": 2,
+      "kota_tipe": 3,
+      "metode_notifikasi": 4,
+      "tagihan_langganan": 2
+    },
+    "numeric": {
+      "tenure_months": {
+        "min": 12.0,
+        "max": 71.0,
+        "mean": 43.49820420639167,
+        "std": 14.951803981084618,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "credit_score": {
+        "min": 320.0,
+        "max": 840.0,
+        "mean": 559.9400304783397,
+        "std": 65.03938466072617,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_business": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17972748548814044,
+        "std": 0.3839603058237279,
+        "zero": 470706,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "address_quality": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.175593936299428,
+        "std": 1.1716779028629054,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "complaint_index": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.24162609150158673,
+        "std": 0.1980602446298929,
+        "zero": 97454,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_verified": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.7197551238060718,
+        "std": 0.44911878780672054,
+        "zero": 160816,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "tagihan_langganan": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.22033106731655633,
+        "std": 0.4144698880397748,
+        "zero": 447406,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "region": [
+        [
+          "jawa_barat",
+          82403
+        ],
+        [
+          "sumatera",
+          82060
+        ],
+        [
+          "sulawesi",
+          81969
+        ],
+        [
+          "kalimantan",
+          81958
+        ],
+        [
+          "bali_nusa",
+          81877
+        ],
+        [
+          "jawa_tengah",
+          81868
+        ],
+        [
+          "jawa_timur",
+          81706
+        ]
+      ],
+      "segment": [
+        [
+          "retail",
+          315254
+        ],
+        [
+          "umkm",
+          143621
+        ],
+        [
+          "korporat",
+          75032
+        ],
+        [
+          "institusi",
+          39934
+        ]
+      ],
+      "preferred_payment": [
+        [
+          "transfer",
+          218143
+        ],
+        [
+          "ewallet",
+          171867
+        ],
+        [
+          "kartu",
+          97819
+        ],
+        [
+          "cod",
+          86012
+        ]
+      ],
+      "loyalty_tier": [
+        [
+          "perak",
+          287252
+        ],
+        [
+          "emas",
+          160315
+        ],
+        [
+          "platina",
+          86187
+        ],
+        [
+          "berlian",
+          40087
+        ]
+      ],
+      "kota_tipe": [
+        [
+          "urban",
+          286910
+        ],
+        [
+          "suburban",
+          172107
+        ],
+        [
+          "pedesaan",
+          114824
+        ]
+      ],
+      "metode_notifikasi": [
+        [
+          "push",
+          229582
+        ],
+        [
+          "email",
+          144276
+        ],
+        [
+          "wa",
+          114244
+        ],
+        [
+          "sms",
+          85739
+        ]
+      ]
+    },
+    "seconds": 2.03
+  },
+  "test/hubs.csv": {
+    "rows": 654,
+    "columns": 9,
+    "missing": {},
+    "unique": {
+      "hub_id": 654,
+      "region": 7,
+      "hub_type": 3,
+      "automation_level": 5,
+      "luas_gudang_m2": 253,
+      "jam_buka": 3,
+      "jam_tutup": 3
+    },
+    "numeric": {
+      "automation_level": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.974006116207951,
+        "std": 1.0186022863216015,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "capacity_index": {
+        "min": 0.0022261344551736,
+        "max": 1.0,
+        "mean": 0.5419550294212034,
+        "std": 0.18593008467947508,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "density_index": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.501501566708176,
+        "std": 0.2039411620530926,
+        "zero": 2,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "luas_gudang_m2": {
+        "min": 200.0,
+        "max": 4280.0,
+        "mean": 1800.4587155963302,
+        "std": 715.9231571544759,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jam_buka": {
+        "min": 6.0,
+        "max": 8.0,
+        "mean": 7.09480122324159,
+        "std": 0.8166111110346052,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jam_tutup": {
+        "min": 18.0,
+        "max": 22.0,
+        "mean": 19.966360856269112,
+        "std": 1.6307724754620758,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "region": [
+        [
+          "bali_nusa",
+          105
+        ],
+        [
+          "kalimantan",
+          104
+        ],
+        [
+          "jawa_tengah",
+          98
+        ],
+        [
+          "sulawesi",
+          94
+        ],
+        [
+          "jawa_barat",
+          88
+        ],
+        [
+          "sumatera",
+          85
+        ],
+        [
+          "jawa_timur",
+          80
+        ]
+      ],
+      "hub_type": [
+        [
+          "cabang",
+          277
+        ],
+        [
+          "agen",
+          204
+        ],
+        [
+          "sortasi",
+          173
+        ]
+      ]
+    },
+    "seconds": 0.05
+  },
+  "test/invoices.csv": {
+    "rows": 427458,
+    "columns": 12,
+    "missing": {
+      "discount": 181088
+    },
+    "unique": {
+      "shipment_id": 362245,
+      "customer_id": 268812,
+      "invoice_type": 3,
+      "payment_method": 4,
+      "payment_status": 3,
+      "issued_month": 12,
+      "days_to_pay": 46,
+      "is_penalty": 2
+    },
+    "numeric": {
+      "amount": {
+        "min": 3000.0,
+        "max": 300000.0,
+        "mean": 10821.119267857895,
+        "std": 4586.851717621067,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "discount": {
+        "min": 0.0,
+        "max": 47800.0,
+        "mean": 1350.162357429882,
+        "std": 1352.6429573048586,
+        "zero": 5416,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "tax": {
+        "min": 300.0,
+        "max": 33000.0,
+        "mean": 1195.2191794281543,
+        "std": 494.9639232291484,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "issued_month": {
+        "min": 1.0,
+        "max": 12.0,
+        "mean": 7.061847011870172,
+        "std": 3.572830576544979,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "days_to_pay": {
+        "min": 0.0,
+        "max": 45.0,
+        "mean": 4.255540895245849,
+        "std": 3.5655877905476734,
+        "zero": 13457,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_penalty": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.0013311249292328135,
+        "std": 0.03646029396008195,
+        "zero": 426889,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "invoice_type": [
+        [
+          "pengiriman",
+          181157
+        ],
+        [
+          "langganan",
+          181088
+        ],
+        [
+          "klaim",
+          65213
+        ]
+      ],
+      "payment_method": [
+        [
+          "transfer",
+          162346
+        ],
+        [
+          "ewallet",
+          128135
+        ],
+        [
+          "kartu",
+          73012
+        ],
+        [
+          "cod",
+          63965
+        ]
+      ],
+      "payment_status": [
+        [
+          "lunas",
+          409105
+        ],
+        [
+          "tertunda",
+          17784
+        ],
+        [
+          "gagal",
+          569
+        ]
+      ]
+    },
+    "seconds": 1.67
+  },
+  "test/promotions.csv": {
+    "rows": 34,
+    "columns": 6,
+    "missing": {},
+    "unique": {
+      "promo_id": 34,
+      "nama_promo": 19,
+      "tipe_promo": 4,
+      "diskon_persen": 31,
+      "bulan_mulai": 10,
+      "bulan_akhir": 10
+    },
+    "numeric": {
+      "diskon_persen": {
+        "min": 3.5,
+        "max": 24.5,
+        "mean": 12.41470588235294,
+        "std": 7.236229614318627,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "bulan_mulai": {
+        "min": 1.0,
+        "max": 10.0,
+        "mean": 5.529411764705882,
+        "std": 2.9529177407085028,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "bulan_akhir": {
+        "min": 2.0,
+        "max": 12.0,
+        "mean": 6.411764705882353,
+        "std": 2.6470588235294112,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "nama_promo": [
+        [
+          "gajian_hemat",
+          4
+        ],
+        [
+          "promo_luar_jawa",
+          3
+        ],
+        [
+          "promo_dokumen",
+          3
+        ],
+        [
+          "umkm_naik_kelas",
+          3
+        ],
+        [
+          "setia_kln",
+          3
+        ],
+        [
+          "kilat_ramadan",
+          2
+        ],
+        [
+          "promo_lokal",
+          2
+        ],
+        [
+          "pengguna_baru",
+          2
+        ],
+        [
+          "kilat_merdeka",
+          2
+        ],
+        [
+          "kilat_jarak_jauh",
+          1
+        ],
+        [
+          "promo_bisnis",
+          1
+        ],
+        [
+          "promo_reguler",
+          1
+        ],
+        [
+          "kilat_papua",
+          1
+        ],
+        [
+          "belanja_ceria",
+          1
+        ],
+        [
+          "cashback_digital",
+          1
+        ],
+        [
+          "promo_cod",
+          1
+        ],
+        [
+          "kilat_sekolah",
+          1
+        ],
+        [
+          "kilat_same_day",
+          1
+        ],
+        [
+          "promo_ringan",
+          1
+        ]
+      ],
+      "tipe_promo": [
+        [
+          "gratis_ongkir",
+          12
+        ],
+        [
+          "cashback",
+          8
+        ],
+        [
+          "potongan",
+          7
+        ],
+        [
+          "bundling",
+          7
+        ]
+      ]
+    },
+    "seconds": 0.05
+  },
+  "test/route_segments.csv": {
+    "rows": 641446,
+    "columns": 8,
+    "missing": {
+      "durasi_jam": 12824
+    },
+    "unique": {
+      "shipment_id": 362245,
+      "urutan": 3,
+      "moda": 4,
+      "segmen_hub_id": 654
+    },
+    "numeric": {
+      "urutan": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.5036901001799061,
+        "std": 0.6219568525038204,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jarak_segmen_km": {
+        "min": 0.1,
+        "max": 1884.5,
+        "mean": 504.4760396042691,
+        "std": 343.7731182926443,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "durasi_jam": {
+        "min": 0.0,
+        "max": 199.72,
+        "mean": 14.566645694869097,
+        "std": 12.553429931680029,
+        "zero": 3,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "biaya_segmen": {
+        "min": 100.0,
+        "max": 4603000.0,
+        "mean": 832869.8387705279,
+        "std": 641982.1367297076,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "moda": [
+        [
+          "darat",
+          397396
+        ],
+        [
+          "laut",
+          90151
+        ],
+        [
+          "udara",
+          89922
+        ],
+        [
+          "kereta",
+          63977
+        ]
+      ]
+    },
+    "seconds": 1.32
+  },
+  "test/scan_events.csv": {
+    "rows": 1993132,
+    "columns": 8,
+    "missing": {},
+    "unique": {
+      "shipment_id": 362245,
+      "hub_id": 654,
+      "event_type": 6,
+      "device_type": 4,
+      "scan_quality": 5,
+      "is_manual": 2
+    },
+    "numeric": {
+      "gap_hours": {
+        "min": 0.0,
+        "max": 290.99,
+        "mean": 8.64196718531437,
+        "std": 8.089588450948213,
+        "zero": 10,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "scan_quality": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.5843406257086836,
+        "std": 0.9231729016870941,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_manual": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.18784907371915158,
+        "std": 0.39059160157638867,
+        "zero": 1618724,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "event_type": [
+        [
+          "pickup",
+          572048
+        ],
+        [
+          "upaya_antar",
+          551522
+        ],
+        [
+          "selesai",
+          239748
+        ],
+        [
+          "sortasi",
+          210401
+        ],
+        [
+          "transit",
+          210084
+        ],
+        [
+          "keluar_hub",
+          209329
+        ]
+      ],
+      "device_type": [
+        [
+          "scanner",
+          996340
+        ],
+        [
+          "pda",
+          558320
+        ],
+        [
+          "manual",
+          239689
+        ],
+        [
+          "gerbang_otomatis",
+          198783
+        ]
+      ]
+    },
+    "seconds": 4.41
+  },
+  "test/service_packages.csv": {
+    "rows": 62,
+    "columns": 10,
+    "missing": {},
+    "unique": {
+      "package_id": 62,
+      "speed_class": 3,
+      "handling_class": 3,
+      "insurance_default": 2,
+      "cod_allowed": 2,
+      "cost_multiplier": 37,
+      "estimasi_hari": 7
+    },
+    "numeric": {
+      "insurance_default": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.4838709677419355,
+        "std": 0.49973978660740864,
+        "zero": 32,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "cod_allowed": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.43548387096774194,
+        "std": 0.4958201983528838,
+        "zero": 35,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "cost_multiplier": {
+        "min": 0.8,
+        "max": 1.33,
+        "mean": 1.0856451612903226,
+        "std": 0.13727322610625559,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "max_weight_kg": {
+        "min": 2.0,
+        "max": 40.0,
+        "mean": 16.048387096774192,
+        "std": 13.823107604665317,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "fragile_score": {
+        "min": 0.03,
+        "max": 0.73,
+        "mean": 0.2817741935483871,
+        "std": 0.1626546330622269,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "estimasi_hari": {
+        "min": 1.0,
+        "max": 7.0,
+        "mean": 2.661290322580645,
+        "std": 1.7221849249464474,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "biaya_dasar": {
+        "min": 7000.0,
+        "max": 45000.0,
+        "mean": 24193.548387096773,
+        "std": 11472.039936827927,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "speed_class": [
+        [
+          "reguler",
+          33
+        ],
+        [
+          "express",
+          19
+        ],
+        [
+          "same_day",
+          10
+        ]
+      ],
+      "handling_class": [
+        [
+          "standar",
+          31
+        ],
+        [
+          "ekstra",
+          22
+        ],
+        [
+          "fragile",
+          9
+        ]
+      ]
+    },
+    "seconds": 0.03
+  },
+  "test/shipments.csv": {
+    "rows": 362245,
+    "columns": 37,
+    "missing": {
+      "volume_l": 11013
+    },
+    "unique": {
+      "shipment_id": 362245,
+      "customer_id": 268812,
+      "courier_id": 23806,
+      "hub_id": 654,
+      "package_id": 62,
+      "promo_id": 35,
+      "ship_month": 12,
+      "ship_dow": 7,
+      "ship_hour": 24,
+      "is_cod": 2,
+      "is_promo": 2,
+      "channel": 4,
+      "pickup_type": 3,
+      "goods_category": 6,
+      "dest_region": 7,
+      "insurance_opt": 2,
+      "qty_items": 17,
+      "coupon_count": 6,
+      "gift_wrap": 2,
+      "fragility_flag": 2,
+      "prioritas_pengiriman": 3,
+      "jumlah_catatan": 8,
+      "flag_alamat_baru": 2,
+      "kota_asal": 44,
+      "kota_tujuan": 44,
+      "skor_prioritas_kirim": 7798,
+      "skor_kualitas_cek": 7786
+    },
+    "numeric": {
+      "weight_kg": {
+        "min": 0.2,
+        "max": 60.0,
+        "mean": 4.144134356581871,
+        "std": 3.8862721772739772,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "volume_l": {
+        "min": 0.2,
+        "max": 185.4,
+        "mean": 9.523338704901605,
+        "std": 9.604720264115489,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "declared_value": {
+        "min": 15000.0,
+        "max": 12866000.0,
+        "mean": 133960.44941959172,
+        "std": 202386.80815322354,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "distance_km": {
+        "min": 0.8,
+        "max": 1884.5,
+        "mean": 893.3018567544066,
+        "std": 404.711363999339,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "ship_month": {
+        "min": 1.0,
+        "max": 12.0,
+        "mean": 6.92132948694944,
+        "std": 3.5767217689658124,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "ship_dow": {
+        "min": 0.0,
+        "max": 6.0,
+        "mean": 2.998205634308272,
+        "std": 2.0006022873041225,
+        "zero": 51805,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "ship_hour": {
+        "min": 0.0,
+        "max": 23.0,
+        "mean": 12.48450634239258,
+        "std": 4.183775495421586,
+        "zero": 810,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_cod": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.06610995320846388,
+        "std": 0.24847419844973562,
+        "zero": 338297,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "is_promo": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.17044541677593894,
+        "std": 0.3760236384537751,
+        "zero": 300502,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "insurance_opt": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.5458791701748816,
+        "std": 0.49789065239675295,
+        "zero": 164503,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "qty_items": {
+        "min": 1.0,
+        "max": 18.0,
+        "mean": 1.8997556902096648,
+        "std": 1.2883221601228856,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "coupon_count": {
+        "min": 0.0,
+        "max": 5.0,
+        "mean": 0.31217546135902496,
+        "std": 0.52026245829868,
+        "zero": 258456,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "gift_wrap": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.08997501690844593,
+        "std": 0.2861459649213506,
+        "zero": 329652,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "fragility_flag": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.14570525473091417,
+        "std": 0.35281047812489014,
+        "zero": 309464,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "order_to_ship_hours": {
+        "min": 0.2,
+        "max": 96.0,
+        "mean": 6.7367439164101635,
+        "std": 5.423685931189132,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "prioritas_pengiriman": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.6441303537660976,
+        "std": 0.6583755642436427,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "jumlah_catatan": {
+        "min": 0.0,
+        "max": 8.0,
+        "mean": 0.4770500628027992,
+        "std": 0.6312156988083336,
+        "zero": 212815,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "flag_alamat_baru": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.13187759665419813,
+        "std": 0.3383576453324363,
+        "zero": 314473,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "berat_volumetrik": {
+        "min": 0.22,
+        "max": 178.69,
+        "mean": 8.704137669256994,
+        "std": 8.792062222156686,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "skor_prioritas_kirim": {
+        "min": 0.07,
+        "max": 105.17,
+        "mean": 50.02316542671396,
+        "std": 12.016834012443683,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "indeks_rute_sekunder": {
+        "min": 0.12,
+        "max": 102.33,
+        "mean": 49.97337625087993,
+        "std": 11.997757340741437,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "faktor_muatan_internal": {
+        "min": 0.06,
+        "max": 104.89,
+        "mean": 50.02038645115875,
+        "std": 11.97647315143845,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "varian_cuaca_rute": {
+        "min": 0.09,
+        "max": 103.82,
+        "mean": 49.98854071139698,
+        "std": 11.996973404731337,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "indeks_waktu_proses": {
+        "min": 0.26,
+        "max": 103.45,
+        "mean": 49.98222286021891,
+        "std": 12.014229398986874,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      },
+      "skor_kualitas_cek": {
+        "min": 0.4,
+        "max": 100.65,
+        "mean": 49.98205291998509,
+        "std": 11.973487423597163,
+        "zero": 0,
+        "negative": 0,
+        "nonfinite": 0
+      }
+    },
+    "top_categories": {
+      "channel": [
+        [
+          "aplikasi",
+          166780
+        ],
+        [
+          "web",
+          86771
+        ],
+        [
+          "agen",
+          65177
+        ],
+        [
+          "korporat",
+          43517
+        ]
+      ],
+      "pickup_type": [
+        [
+          "jemput",
+          163255
+        ],
+        [
+          "dropoff",
+          119438
+        ],
+        [
+          "agen",
+          79552
+        ]
+      ],
+      "goods_category": [
+        [
+          "perabot",
+          60675
+        ],
+        [
+          "fashion",
+          60603
+        ],
+        [
+          "elektronik",
+          60498
+        ],
+        [
+          "dokumen",
+          60311
+        ],
+        [
+          "kesehatan",
+          60141
+        ],
+        [
+          "makanan",
+          60017
+        ]
+      ],
+      "dest_region": [
+        [
+          "bali_nusa",
+          52348
+        ],
+        [
+          "jawa_tengah",
+          52060
+        ],
+        [
+          "sulawesi",
+          51670
+        ],
+        [
+          "jawa_barat",
+          51644
+        ],
+        [
+          "sumatera",
+          51592
+        ],
+        [
+          "jawa_timur",
+          51548
+        ],
+        [
+          "kalimantan",
+          51383
+        ]
+      ],
+      "kota_asal": [
+        [
+          "banjarmasin",
+          8382
+        ],
+        [
+          "tegal",
+          8349
+        ],
+        [
+          "ambon",
+          8348
+        ],
+        [
+          "samarinda",
+          8342
+        ],
+        [
+          "makassar",
+          8339
+        ],
+        [
+          "jayapura",
+          8336
+        ],
+        [
+          "banyuwangi",
+          8330
+        ],
+        [
+          "kudus",
+          8329
+        ],
+        [
+          "surabaya",
+          8326
+        ],
+        [
+          "padang",
+          8325
+        ],
+        [
+          "magelang",
+          8312
+        ],
+        [
+          "bogor",
+          8300
+        ],
+        [
+          "yogyakarta",
+          8293
+        ],
+        [
+          "kendari",
+          8282
+        ],
+        [
+          "lampung",
+          8269
+        ],
+        [
+          "balikpapan",
+          8269
+        ],
+        [
+          "depok",
+          8268
+        ],
+        [
+          "jember",
+          8261
+        ],
+        [
+          "batam",
+          8258
+        ],
+        [
+          "pontianak",
+          8257
+        ]
+      ],
+      "kota_tujuan": [
+        [
+          "pekanbaru",
+          8416
+        ],
+        [
+          "jember",
+          8406
+        ],
+        [
+          "samarinda",
+          8347
+        ],
+        [
+          "pati",
+          8338
+        ],
+        [
+          "kendari",
+          8325
+        ],
+        [
+          "palangka",
+          8323
+        ],
+        [
+          "manado",
+          8319
+        ],
+        [
+          "balikpapan",
+          8300
+        ],
+        [
+          "yogyakarta",
+          8299
+        ],
+        [
+          "sorong",
+          8298
+        ],
+        [
+          "surabaya",
+          8292
+        ],
+        [
+          "ambon",
+          8282
+        ],
+        [
+          "depok",
+          8277
+        ],
+        [
+          "kupang",
+          8275
+        ],
+        [
+          "cirebon",
+          8273
+        ],
+        [
+          "tarakan",
+          8272
+        ],
+        [
+          "palu",
+          8271
+        ],
+        [
+          "lampung",
+          8261
+        ],
+        [
+          "bogor",
+          8254
+        ],
+        [
+          "padang",
+          8246
+        ]
+      ]
+    },
+    "seconds": 3.47
+  }
+}

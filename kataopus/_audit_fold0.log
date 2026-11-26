@@ -1,0 +1,11 @@
+[audit] train 1,243,617 baris x 133 fitur | test 362,245
+[audit] agregat LOO 13 kolom dalam 6s
+[audit] self-check TE: validasi True (0.029832) | latih True (0.031736)
+[audit] matriks fold0: A (994893, 170) (677 MB) | B (248724, 170) | siap 2s
+C:\Users\PONGO AMD\AppData\Roaming\Python\Python314\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[audit] FOLD 0 macro-F1 (argmax) = 0.572545 | best_iter 400 | fit 232s
+[audit] klaim opus: fold 0 0,5665 argmax, iterasi 229
+[audit] per-kelas: normal 0.7713 | konfirmasi_alamat 0.6830 | tertunda_operasional 0.7341 | gagal_antar_awal 0.4166 | retur_pengirim 0.4960 | rusak_perjalanan 0.4327 | klaim_hilang 0.4741
+[RESULT] {"fold": 0, "macro_f1_argmax": 0.572545169638098, "best_iter": 400, "detik_fit": 231.7, "detik_total": 240.5, "per_class_f1": {"normal": 0.771323, "konfirmasi_alamat": 0.683013, "tertunda_operasional": 0.734083, "gagal_antar_awal": 0.416569, "retur_pengirim": 0.496027, "rusak_perjalanan": 0.432728, "klaim_hilang": 0.474072}, "pred_rate": {"normal": 0.31731, "konfirmasi_alamat": 0.20524, "tertunda_operasional": 0.16135, "gagal_antar_awal": 0.11034, "retur_pengirim": 0.09337, "rusak_perjalanan": 0.07289, "klaim_hilang": 0.0395}, "selfcheck_te": {"validasi": true, "latih": true}}
+[audit] selesai total 241s

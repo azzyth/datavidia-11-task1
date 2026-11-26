@@ -1,0 +1,247 @@
+{
+  "status": "NESTED_SINGLE_OUTER_DEVELOPMENT_NOT_SUBMISSION_GATE",
+  "config": {
+    "outer_fold": 0,
+    "outer_seed": 20261125,
+    "inner_seed": 20261126,
+    "inner_folds": 4,
+    "models": [
+      "lgbm"
+    ],
+    "fixed_iterations": 400,
+    "outer_train_rows": 994893,
+    "outer_valid_rows": 248724
+  },
+  "candidates": {
+    "r1": {
+      "candidate": "r1",
+      "raw": {
+        "inner_macro_f1": 0.5632073928218941,
+        "outer_macro_f1": 0.5686829379021996,
+        "outer_per_class": {
+          "normal": {
+            "support": 94707,
+            "precision": 0.8493183814263712,
+            "recall": 0.7045413749775624,
+            "f1": 0.7701852599988457
+          },
+          "konfirmasi_alamat": {
+            "support": 54582,
+            "precision": 0.7071486515897983,
+            "recall": 0.6547946209373053,
+            "f1": 0.6799653738953416
+          },
+          "tertunda_operasional": {
+            "support": 37099,
+            "precision": 0.7018507521773555,
+            "recall": 0.7646028194830049,
+            "f1": 0.7318841514545572
+          },
+          "gagal_antar_awal": {
+            "support": 24868,
+            "precision": 0.39699610606341557,
+            "recall": 0.4304728968956088,
+            "f1": 0.41305731869658324
+          },
+          "retur_pengirim": {
+            "support": 17548,
+            "precision": 0.42687913662999033,
+            "recall": 0.5770458171871439,
+            "f1": 0.4907315418352759
+          },
+          "rusak_perjalanan": {
+            "support": 12389,
+            "precision": 0.34707227570068605,
+            "recall": 0.5267576075550892,
+            "f1": 0.41844062580148755
+          },
+          "klaim_hilang": {
+            "support": 7531,
+            "precision": 0.42295419454451877,
+            "recall": 0.5456114725800026,
+            "f1": 0.4765162936333063
+          }
+        }
+      },
+      "original_scaling": {
+        "inner_macro_f1": 0.5701787005136848,
+        "outer_macro_f1": 0.5783574570201259,
+        "outer_per_class": {
+          "normal": {
+            "support": 94707,
+            "precision": 0.8237200407663151,
+            "recall": 0.7595320303673435,
+            "f1": 0.790324884362262
+          },
+          "konfirmasi_alamat": {
+            "support": 54582,
+            "precision": 0.6937045332543547,
+            "recall": 0.6865999780147302,
+            "f1": 0.6901339717324249
+          },
+          "tertunda_operasional": {
+            "support": 37099,
+            "precision": 0.7309339504695023,
+            "recall": 0.740666864335966,
+            "f1": 0.7357682214962781
+          },
+          "gagal_antar_awal": {
+            "support": 24868,
+            "precision": 0.3968932443703086,
+            "recall": 0.4592649187711115,
+            "f1": 0.4258071732160167
+          },
+          "retur_pengirim": {
+            "support": 17548,
+            "precision": 0.4866165576163954,
+            "recall": 0.5128219740141327,
+            "f1": 0.49937571099581035
+          },
+          "rusak_perjalanan": {
+            "support": 12389,
+            "precision": 0.3957104185465399,
+            "recall": 0.46016627653563646,
+            "f1": 0.42551127033885655
+          },
+          "klaim_hilang": {
+            "support": 7531,
+            "precision": 0.46452806909315236,
+            "recall": 0.49993360775461426,
+            "f1": 0.48158096699923253
+          }
+        },
+        "scales": [
+          1.0,
+          0.8909000158309937,
+          0.6299999952316284,
+          0.7936999797821045,
+          0.5612000226974487,
+          0.5612000226974487,
+          0.5612000226974487
+        ]
+      },
+      "extended_scaling_control": {
+        "inner_macro_f1": 0.5701787005136848,
+        "outer_macro_f1": 0.5783574570201259,
+        "outer_per_class": {
+          "normal": {
+            "support": 94707,
+            "precision": 0.8237200407663151,
+            "recall": 0.7595320303673435,
+            "f1": 0.790324884362262
+          },
+          "konfirmasi_alamat": {
+            "support": 54582,
+            "precision": 0.6937045332543547,
+            "recall": 0.6865999780147302,
+            "f1": 0.6901339717324249
+          },
+          "tertunda_operasional": {
+            "support": 37099,
+            "precision": 0.7309339504695023,
+            "recall": 0.740666864335966,
+            "f1": 0.7357682214962781
+          },
+          "gagal_antar_awal": {
+            "support": 24868,
+            "precision": 0.3968932443703086,
+            "recall": 0.4592649187711115,
+            "f1": 0.4258071732160167
+          },
+          "retur_pengirim": {
+            "support": 17548,
+            "precision": 0.4866165576163954,
+            "recall": 0.5128219740141327,
+            "f1": 0.49937571099581035
+          },
+          "rusak_perjalanan": {
+            "support": 12389,
+            "precision": 0.3957104185465399,
+            "recall": 0.46016627653563646,
+            "f1": 0.42551127033885655
+          },
+          "klaim_hilang": {
+            "support": 7531,
+            "precision": 0.46452806909315236,
+            "recall": 0.49993360775461426,
+            "f1": 0.48158096699923253
+          }
+        },
+        "scales": [
+          1.0,
+          0.8909000158309937,
+          0.6299999952316284,
+          0.7936999797821045,
+          0.5612000226974487,
+          0.5612000226974487,
+          0.5612000226974487
+        ]
+      },
+      "bayesian_residual": {
+        "inner_macro_f1": 0.5701787005136848,
+        "outer_macro_f1": 0.5783574570201259,
+        "outer_per_class": {
+          "normal": {
+            "support": 94707,
+            "precision": 0.8237200407663151,
+            "recall": 0.7595320303673435,
+            "f1": 0.790324884362262
+          },
+          "konfirmasi_alamat": {
+            "support": 54582,
+            "precision": 0.6937045332543547,
+            "recall": 0.6865999780147302,
+            "f1": 0.6901339717324249
+          },
+          "tertunda_operasional": {
+            "support": 37099,
+            "precision": 0.7309339504695023,
+            "recall": 0.740666864335966,
+            "f1": 0.7357682214962781
+          },
+          "gagal_antar_awal": {
+            "support": 24868,
+            "precision": 0.3968932443703086,
+            "recall": 0.4592649187711115,
+            "f1": 0.4258071732160167
+          },
+          "retur_pengirim": {
+            "support": 17548,
+            "precision": 0.4866165576163954,
+            "recall": 0.5128219740141327,
+            "f1": 0.49937571099581035
+          },
+          "rusak_perjalanan": {
+            "support": 12389,
+            "precision": 0.3957104185465399,
+            "recall": 0.46016627653563646,
+            "f1": 0.42551127033885655
+          },
+          "klaim_hilang": {
+            "support": 7531,
+            "precision": 0.46452806909315236,
+            "recall": 0.49993360775461426,
+            "f1": 0.48158096699923253
+          }
+        },
+        "alphas": {
+          "customer_id": 0.0,
+          "courier_id": 0.0,
+          "hub_id": 0.0
+        },
+        "scales": [
+          1.0,
+          0.8909000158309937,
+          0.6299999952316284,
+          0.7936999797821045,
+          0.5612000226974487,
+          0.5612000226974487,
+          0.5612000226974487
+        ],
+        "passes": 1
+      },
+      "delta_residual_vs_original": 0.0,
+      "delta_residual_vs_extended_control": 0.0
+    }
+  }
+}

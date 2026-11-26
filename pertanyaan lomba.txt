@@ -1,0 +1,30 @@
+2	Berapa maksimal submit di Kaggle? Per tim atau per anggota, per hari atau per task? Bisa ditambah?	3 kali submission per hari, dihitung per tim. Jatah tidak bisa ditambah.
+3	Bagaimana format & isi write-up 1 dan 2? Berapa halaman? Apa yang dinilai?	"Cakupan Write Up : 
+1. Write-Up 1 : Taks 1 & Taks 2
+2. Write-Up 2 : Task 3 & Task 4
+
+Kriteria (lebih lengkap silahkan melihat guidebook atau technical meeting):
+1. Maksimal 5 halaman (diluar cover, lampiran, daftar pustaka)
+2. Komponen penilaian silahkan melihat guidebook"
+4	Ada berapa task, apa tipe/modalitas dan datasetnya, dan apakah saling berhubungan?	Ada 4 task, dengan Dataset yang berbeda-beda. Ketentuan masing-masing task akan di rilis pada saat hari pengerjaan di Kaggle, dan masing-masing Task TIDAK SALING BERHUBUNGAN.
+5	Bagaimana penilaian (public vs private, normalisasi, peringkat atau skor)?	"Penilaian : 
+1. Kaggle: 70% Private Score + 30% Public Score
+2. Ada normalisasi
+3. Public Score akan langsung terlihat pada saat submission
+4. Private Score akna di rilis setelah deadline penggumpulan WU 1 (untuk Task-1 dan Task-2) dan WU 2 (untuk Task-3 dan Task-4)"
+6	Apa fungsi notebook, perlu penjelasan, format nama file, batas runtime, platform pengerjaan?	"1. Notebook kami gunakan untuk reproduce submission
+2. Apabila terdapat hal krusial, dapat ditambahkan penjelasan (untuk menghindari kesalahpahaman panitia)
+3. Format nama file: <Nama_Tim>_Task<no>_Notebook.ipynb
+4. Tidak ada batasan runtime, dan boleh menggunakan platform apa saja 
+5. CASE: apabila notebook tidak bisa di run, panitia akan menghubungi tim yang bersangkutan"
+7	Boleh pakai data eksternal, pseudo labeling, gated model, API eksternal/cloud inference (mis. TabPFN)?	"1. Data eksternal TIDAK DIPERBOLEHKAN (termasuk untuk pseudo labeling) 
+2. Namun Gated model, API eksternal / cloud inference diperbolehkan (NOTES: asal menyertakan code atau sumber terkait dengan jelas.)"
+8	Apa batasan AI dan internet di final? Boleh siapkan template / skeleton kode?	Akan dijelaskan pada saat TM final
+9	Boleh akun Kaggle beda dengan akun pendaftaran? Siapa yang submit? Nama tim terlalu panjang?	"1. Akun Kaggle boleh berbeda dengan akun pendaftaran. Silahkan mengisi form untuk melakukan pendataan email account Kaggle.
+2. Untuk submission, semua anggota boleh melakukan submission setelah melakukan merge kedalam 1 tim yang sama di kaggle
+3. Untuk nama tim yang terlalu panjang, maksimalkan space yang ada di kaggle"
+10	Apakah ada notulensi QnA, recording Zoom, atau PPT TM yang dibagikan?	Open diatas 07.00, close 23.59.
+11	Jam berapa task dibuka dan ditutup?	"1. Top 10 lolos ke final. 
+2. Write Up yang dinilai hanya top 50 leaderboard Kaggle (Dihitung dari yang mengumpulkan) tetapi tidak menutup kemungkinan diluar Top 50 tetap akan dinilai"
+12	Top berapa yang lolos penyisihan/final? Write-up hanya top 50 yang dinilai?	Akan ditindaklanjuti oleh panitia.
+13	Bagaimana jika ground truth task ketemu peserta?	Akan ditindaklanjuti oleh panitia.

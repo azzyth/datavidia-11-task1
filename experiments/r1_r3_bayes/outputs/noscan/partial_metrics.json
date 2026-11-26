@@ -1,0 +1,496 @@
+{
+  "lgbm": {
+    "0": {
+      "macro_f1_argmax": 0.5673286736524169,
+      "per_class": {
+        "normal": {
+          "support": 94707,
+          "precision": 0.8523253222147924,
+          "recall": 0.6863906575015575,
+          "f1": 0.7604108178925697
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7110125646711013,
+          "recall": 0.6521197464365541,
+          "f1": 0.6802939518171306
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.705673670272566,
+          "recall": 0.7613682309496212,
+          "f1": 0.7324637605995384
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.3922313398072168,
+          "recall": 0.4401640662699051,
+          "f1": 0.4148176219801042
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.42648462464207165,
+          "recall": 0.5856507864144062,
+          "f1": 0.49355264737663584
+        },
+        "rusak_perjalanan": {
+          "support": 12389,
+          "precision": 0.33918753817959685,
+          "recall": 0.5378158043425619,
+          "f1": 0.4160084912434052
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.40330254687937306,
+          "recall": 0.5740273536050989,
+          "f1": 0.47375342465753423
+        }
+      },
+      "best_iteration": 269,
+      "fit_seconds": 295.55063343048096
+    },
+    "1": {
+      "macro_f1_argmax": 0.5690316582674109,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.8481535625754782,
+          "recall": 0.7044960192596034,
+          "f1": 0.7696788967012937
+        },
+        "konfirmasi_alamat": {
+          "support": 54583,
+          "precision": 0.7066070757608717,
+          "recall": 0.6546177381235916,
+          "f1": 0.6796195910603899
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7032407753910636,
+          "recall": 0.7598048464918192,
+          "f1": 0.7304293747246767
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.3990975457647016,
+          "recall": 0.43746984075920864,
+          "f1": 0.4174036487808621
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.42868692026210536,
+          "recall": 0.5741395030772738,
+          "f1": 0.49086479902557856
+        },
+        "rusak_perjalanan": {
+          "support": 12389,
+          "precision": 0.3516454067960124,
+          "recall": 0.5295826943256114,
+          "f1": 0.42264953135568656
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.4144144144144144,
+          "recall": 0.5497277917939185,
+          "f1": 0.4725757662233891
+        }
+      },
+      "best_iteration": 400,
+      "fit_seconds": 409.4637427330017
+    },
+    "2": {
+      "macro_f1_argmax": 0.5712776793530058,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.8484972085553318,
+          "recall": 0.7028910523092518,
+          "f1": 0.7688611688611688
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7051060147122458,
+          "recall": 0.6567916162837566,
+          "f1": 0.6800918196994992
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7012192099915746,
+          "recall": 0.7627429310763093,
+          "f1": 0.7306882883813409
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.3999631811487482,
+          "recall": 0.43682644362232587,
+          "f1": 0.4175828400092258
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.4306829765545362,
+          "recall": 0.5778436289035788,
+          "f1": 0.49352672052954344
+        },
+        "rusak_perjalanan": {
+          "support": 12388,
+          "precision": 0.35179118105161394,
+          "recall": 0.5287374878915079,
+          "f1": 0.4224852452671977
+        },
+        "klaim_hilang": {
+          "support": 7532,
+          "precision": 0.43046153846153845,
+          "recall": 0.557222517259692,
+          "f1": 0.4857076727230645
+        }
+      },
+      "best_iteration": 400,
+      "fit_seconds": 372.70511388778687
+    },
+    "3": {
+      "macro_f1_argmax": 0.5703124508840499,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.8482578798026534,
+          "recall": 0.7007581357041792,
+          "f1": 0.7674854288093256
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7037624926513816,
+          "recall": 0.6579641640101133,
+          "f1": 0.680093171230542
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7026852952833927,
+          "recall": 0.7646028194830049,
+          "f1": 0.7323376405437154
+        },
+        "gagal_antar_awal": {
+          "support": 24869,
+          "precision": 0.39631678609883786,
+          "recall": 0.42920905545056093,
+          "f1": 0.41210764063163585
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.43064701134287775,
+          "recall": 0.577672669250057,
+          "f1": 0.4934407476817485
+        },
+        "rusak_perjalanan": {
+          "support": 12388,
+          "precision": 0.3502120890774125,
+          "recall": 0.5331772683241847,
+          "f1": 0.42274705581157196
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.42880574064582266,
+          "recall": 0.555437524897092,
+          "f1": 0.48397547147981024
+        }
+      },
+      "best_iteration": 400,
+      "fit_seconds": 426.6807346343994
+    },
+    "4": {
+      "macro_f1_argmax": 0.5693220443374383,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.848856011509912,
+          "recall": 0.7039680696048825,
+          "f1": 0.7696525769565995
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.705610599984273,
+          "recall": 0.6575977428456268,
+          "f1": 0.6807586533902323
+        },
+        "tertunda_operasional": {
+          "support": 37100,
+          "precision": 0.7060988041073071,
+          "recall": 0.7654986522911051,
+          "f1": 0.7345999146415592
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.3996203662349263,
+          "recall": 0.4317596911693743,
+          "f1": 0.4150688108860368
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.4283673640870515,
+          "recall": 0.5810348757693184,
+          "f1": 0.4931559854897219
+        },
+        "rusak_perjalanan": {
+          "support": 12388,
+          "precision": 0.3467333979119578,
+          "recall": 0.5201000968679367,
+          "f1": 0.4160800774943494
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.4200792602377807,
+          "recall": 0.5489310848492897,
+          "f1": 0.475938291503569
+        }
+      },
+      "best_iteration": 400,
+      "fit_seconds": 397.2677116394043
+    }
+  },
+  "xgb": {
+    "0": {
+      "macro_f1_argmax": 0.5658791446520232,
+      "per_class": {
+        "normal": {
+          "support": 94707,
+          "precision": 0.8576680531329666,
+          "recall": 0.6749448298436229,
+          "f1": 0.7554140052116263
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7158657358551831,
+          "recall": 0.6462753288629951,
+          "f1": 0.6792928806639835
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7069216483461326,
+          "recall": 0.7592657484029219,
+          "f1": 0.732159334589642
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.39415187768822063,
+          "recall": 0.4385153611066431,
+          "f1": 0.41515180355953174
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.42271662763466045,
+          "recall": 0.5965922042397994,
+          "f1": 0.4948244079973531
+        },
+        "rusak_perjalanan": {
+          "support": 12389,
+          "precision": 0.32772272533308044,
+          "recall": 0.5579142787957059,
+          "f1": 0.4129032258064516
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.3894180810529962,
+          "recall": 0.5971318549993361,
+          "f1": 0.47140835473557313
+        }
+      },
+      "best_iteration": 302,
+      "fit_seconds": 400.11571860313416
+    },
+    "1": {
+      "macro_f1_argmax": 0.5695457449537976,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.8583028074954707,
+          "recall": 0.6853208878001393,
+          "f1": 0.7621194774695436
+        },
+        "konfirmasi_alamat": {
+          "support": 54583,
+          "precision": 0.7158769843689656,
+          "recall": 0.645237528168111,
+          "f1": 0.6787242243206784
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7103409980060073,
+          "recall": 0.7585918757918003,
+          "f1": 0.7336739748168618
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.4008101638740563,
+          "recall": 0.43767090236448447,
+          "f1": 0.4184303096707226
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.42157575757575755,
+          "recall": 0.5945976749487121,
+          "f1": 0.49335665988935645
+        },
+        "rusak_perjalanan": {
+          "support": 12389,
+          "precision": 0.33967077396996537,
+          "recall": 0.5696182097021552,
+          "f1": 0.42556912407658676
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.39154031702274295,
+          "recall": 0.603505510556367,
+          "f1": 0.47494644443283346
+        }
+      },
+      "best_iteration": 368,
+      "fit_seconds": 456.49212765693665
+    },
+    "2": {
+      "macro_f1_argmax": 0.5696010632881321,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.8580142144902938,
+          "recall": 0.6832513251536334,
+          "f1": 0.7607246564230375
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7143605870020965,
+          "recall": 0.6492616613535598,
+          "f1": 0.6802572223821864
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7073323952155995,
+          "recall": 0.7587536052184695,
+          "f1": 0.7321412315495156
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.40058145953704044,
+          "recall": 0.43771111468553964,
+          "f1": 0.4183240137583828
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.42414170483563696,
+          "recall": 0.5963072714839298,
+          "f1": 0.4957009877069566
+        },
+        "rusak_perjalanan": {
+          "support": 12388,
+          "precision": 0.33445588376792074,
+          "recall": 0.5611882466903455,
+          "f1": 0.41912340989931873
+        },
+        "klaim_hilang": {
+          "support": 7532,
+          "precision": 0.4011354564002484,
+          "recall": 0.6003717472118959,
+          "f1": 0.48093592129752727
+        }
+      },
+      "best_iteration": 393,
+      "fit_seconds": 458.5718424320221
+    },
+    "3": {
+      "macro_f1_argmax": 0.5683014242684138,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.8578366152208622,
+          "recall": 0.6807910797626339,
+          "f1": 0.7591277830760718
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7144219647314272,
+          "recall": 0.6450111758455168,
+          "f1": 0.6779445605183851
+        },
+        "tertunda_operasional": {
+          "support": 37099,
+          "precision": 0.7079286198328439,
+          "recall": 0.7602900347718268,
+          "f1": 0.733175638792857
+        },
+        "gagal_antar_awal": {
+          "support": 24869,
+          "precision": 0.3972699023379698,
+          "recall": 0.4318227512163738,
+          "f1": 0.41382632319223134
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.4207960358056266,
+          "recall": 0.6000683838614087,
+          "f1": 0.4946913464248802
+        },
+        "rusak_perjalanan": {
+          "support": 12388,
+          "precision": 0.3363416140217546,
+          "recall": 0.5716015498869874,
+          "f1": 0.4234921204509435
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.39604659371690787,
+          "recall": 0.5959367945823928,
+          "f1": 0.4758521974235275
+        }
+      },
+      "best_iteration": 347,
+      "fit_seconds": 448.9413414001465
+    },
+    "4": {
+      "macro_f1_argmax": 0.5690616171220652,
+      "per_class": {
+        "normal": {
+          "support": 94706,
+          "precision": 0.859095118401905,
+          "recall": 0.6856904525584441,
+          "f1": 0.7626603091088457
+        },
+        "konfirmasi_alamat": {
+          "support": 54582,
+          "precision": 0.7163512306067744,
+          "recall": 0.6462936499212194,
+          "f1": 0.6795215071369407
+        },
+        "tertunda_operasional": {
+          "support": 37100,
+          "precision": 0.7112226964599548,
+          "recall": 0.7635579514824797,
+          "f1": 0.7364617184453399
+        },
+        "gagal_antar_awal": {
+          "support": 24868,
+          "precision": 0.40155354170519697,
+          "recall": 0.4365449573749397,
+          "f1": 0.418318786967998
+        },
+        "retur_pengirim": {
+          "support": 17548,
+          "precision": 0.42130479916952807,
+          "recall": 0.601322087987235,
+          "f1": 0.4954688453772832
+        },
+        "rusak_perjalanan": {
+          "support": 12388,
+          "precision": 0.3329456237278279,
+          "recall": 0.5545689376816274,
+          "f1": 0.41608624553328083
+        },
+        "klaim_hilang": {
+          "support": 7531,
+          "precision": 0.39509873060648804,
+          "recall": 0.5951400876377639,
+          "f1": 0.47491390728476823
+        }
+      },
+      "best_iteration": 399,
+      "fit_seconds": 452.2288520336151
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Competition data — not redistributed. Put the Kaggle download here locally.
+# ---------------------------------------------------------------------------
+Task-1-Datavidia-11.0/
+data/
+
+# ---------------------------------------------------------------------------
+# Generated artifacts (features, folds, OOF matrices, submissions)
+# Regenerate with the notebook / pipeline; see README "Reproduce".
+# ---------------------------------------------------------------------------
+artifacts/
+*.npz
+*.parquet
+
+# Duplicate submissions: only the best candidate is kept (kataopus/submission_fase11_lgbm.csv)
+kataopus/*_interim.csv
+experiments/r1_r3_bayes/outputs/**/submission_*_reimplemented.csv
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---------------------------------------------------------------------------
+# Local agent tooling / scratch
+# ---------------------------------------------------------------------------
+.cloud-attachments/
+.freebuff/
+session-*.md
+
+# ---------------------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db

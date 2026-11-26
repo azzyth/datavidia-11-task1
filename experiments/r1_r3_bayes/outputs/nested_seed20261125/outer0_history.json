@@ -1,0 +1,22 @@
+{
+  "inner_mean": {
+    "customer_id": 1.3021541009937752,
+    "courier_id": 31.335196850314556,
+    "hub_id": 1175.997881179182
+  },
+  "outer_mean": {
+    "customer_id": 1.7329449510300574,
+    "courier_id": 41.807067271352985,
+    "hub_id": 1568.2109205384281
+  },
+  "inner_coverage": {
+    "customer_id": 0.7273857590715785,
+    "courier_id": 1.0,
+    "hub_id": 1.0
+  },
+  "outer_coverage": {
+    "customer_id": 0.8237644939772599,
+    "courier_id": 1.0,
+    "hub_id": 1.0
+  }
+}
