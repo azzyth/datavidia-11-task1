@@ -1,5 +1,11 @@
 # DataVidia 11.0 — Task 1: Shipment Handling Status
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![LightGBM](https://img.shields.io/badge/LightGBM-4.7-0B6B3A)](https://lightgbm.readthedocs.io/)
+[![XGBoost](https://img.shields.io/badge/XGBoost-3.4-189AB4)](https://xgboost.readthedocs.io/)
+[![CatBoost](https://img.shields.io/badge/CatBoost-1.2-yellow)](https://catboost.ai/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+
 Predict one of seven `status_penanganan` labels for **362,245 test shipments** built from nine
 relational tables (shipments, scan events, route segments, invoices, customers, couriers, hubs,
 service packages, promotions). Scored with **macro F1**, so every class counts the same even though
