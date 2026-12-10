@@ -83,4 +83,4 @@ res = {"argmax_fold_mean": float(np.mean(pf_base)), "honest_fold_mean": float(np
        "acuan_tercatat": 0.5165646338, "selisih": float(np.mean(pf_hon) - 0.5165646338),
        "skala_rata2": [round(float(x), 4) for x in np.mean(scales, axis=0)]}
 print("[RESULT] " + json.dumps(res), flush=True)
-(ROOT / "kataopus" / "_audit_scale_repro_result.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
+(ROOT / "nested-te-audit" / "_audit_scale_repro_result.json").write_text(json.dumps(res, indent=2), encoding="utf-8")

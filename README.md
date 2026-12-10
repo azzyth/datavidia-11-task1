@@ -53,7 +53,7 @@ Tree models cannot see that without a summary of each entity's history, so:
   added **+0.0753**;
 - **13 leave-one-out aggregates** over customer and courier history added **+0.0106**;
 - every capacity/blend sweep before that moved the score by **±0.01 at most** (see
-  [`kataopus/experiments_table.csv`](kataopus/experiments_table.csv)).
+  [`nested-te-audit/experiments_table.csv`](nested-te-audit/experiments_table.csv)).
 
 That comparison — information about entities vs. model capacity — was worth more than any
 hyperparameter search in this competition.
@@ -70,7 +70,7 @@ hyperparameter search in this competition.
 The residual null result is documented in
 [`experiments/r1_r3_bayes/STATUS.md`](experiments/r1_r3_bayes/STATUS.md); the full audit of the
 third-party solution these numbers come from, including what reproduces and what does not, is in
-[`kataopus/AUDIT_TEMUAN.md`](kataopus/AUDIT_TEMUAN.md).
+[`nested-te-audit/AUDIT_TEMUAN.md`](nested-te-audit/AUDIT_TEMUAN.md).
 
 ## Reproduction status
 
@@ -101,7 +101,7 @@ for `konfirmasi_alamat` — the same score, a different operating point.
 │   ├── metrics.py · entity_evidence.py · residual.py · evaluation.py · splits.py · artifact_io.py
 │   ├── tests/                        # 24 unit / integration tests
 │   └── outputs/                      # metrics JSON + per-fold checkpoint metadata
-├── kataopus/                         # audited third-party solution
+├── nested-te-audit/                         # audited third-party solution
 │   ├── AUDIT_TEMUAN.md               # audit: claims vs. measurements, follow-up ranking
 │   ├── experiments_table.csv         # 21 experiments with gates and runtimes
 │   ├── final_candidates.csv          # R1 / R2 / R3 scores, per-fold and per-class
@@ -147,7 +147,7 @@ instead of restarting.
 
 - Code and analysis are shared for reference. The dataset belongs to the competition organizers;
   the submission CSV is included only as a reproducibility artefact.
-- `kataopus/` keeps the audited third-party solution under its original folder name; the audit
+- `nested-te-audit/` keeps the audited third-party solution under its original folder name; the audit
   document explains which of its claims were verified, reproduced, or could not be checked.
 - Everything here was run locally on a single 4-thread worker; runtimes in the experiment table are
   wall-clock on that machine.

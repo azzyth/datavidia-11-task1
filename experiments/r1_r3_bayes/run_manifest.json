@@ -19,8 +19,8 @@
     "artifacts/features_train.parquet": "22c902b26043ca4fe648f9fecad7e0e4d20e923fa8585038e616263395cfe035",
     "artifacts/features_test.parquet": "3b38edb0ade17ed15b167c32b66d3677d7ba1164b82ebf1c042de2a73dcf51f5",
     "artifacts/folds.csv": "9f3e4352abf7ca302ac4487f75033b3c20bc71ac6ac5c78451cb1825285ad69a",
-    "kataopus/final_candidates.csv": "3e27e7423ab174bf023c30fc75f1153e33e9e85d4c0a4677113c0e2342165da7",
-    "kataopus/submission_fase11_lgbm.csv": "9e77ab9c3b998b1ea314d11ed662ea106242aafd2c70418584e2f476529fd36d"
+    "nested-te-audit/final_candidates.csv": "3e27e7423ab174bf023c30fc75f1153e33e9e85d4c0a4677113c0e2342165da7",
+    "nested-te-audit/submission_fase11_lgbm.csv": "9e77ab9c3b998b1ea314d11ed662ea106242aafd2c70418584e2f476529fd36d"
   },
   "notes": [
     "Parity reproduction memakai early stopping asli; skor development.",

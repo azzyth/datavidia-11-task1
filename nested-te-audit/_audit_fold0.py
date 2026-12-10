@@ -167,5 +167,5 @@ print(f"[audit] FOLD 0 macro-F1 (argmax) = {s:.6f} | best_iter {bi} | fit {time.
 print(f"[audit] klaim opus: fold 0 0,5665 argmax, iterasi 229", flush=True)
 print("[audit] per-kelas: " + " | ".join(f"{k} {v:.4f}" for k, v in zip(CLASSES, pc)), flush=True)
 print("[RESULT] " + json.dumps(res), flush=True)
-(ROOT / "kataopus" / "_audit_fold0_result.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
+(ROOT / "nested-te-audit" / "_audit_fold0_result.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
 print(f"[audit] selesai total {time.time()-t_all:.0f}s", flush=True)

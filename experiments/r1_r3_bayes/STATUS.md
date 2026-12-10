@@ -18,7 +18,7 @@
 - Per-fold honest R1: 0,579145 / 0,578006 / 0,580663 / 0,577807 / 0,579499.
 - F1 per kelas R1 (honest, pooled): normal 0,7887 · konfirmasi 0,6908 · tertunda 0,7357 · gagal 0,4298 · retur 0,4998 · rusak 0,4214 · klaim 0,4870.
 - Full-scan fold 0 = 0,57255 vs no-scan fold 0 = 0,56733 → 18 kolom scan bernilai **−0,0052** di fold 0 (arah sama dengan diagnostik opus, −0,0015 di fold-mean).
-- **Submission replika R1 tidak identik label**: 15.866 dari 362.245 baris (4,38%) berbeda dari `kataopus/submission_fase11_lgbm.csv`, walaupun skornya sama sampai 1e-04. Penyebab paling mungkin perbedaan titik operasi `scale_mean` (konfirmasi 0,9345 vs 0,9782; retur & klaim 0,5122 vs 0,5) — kelas yang skalanya di batas grid, sehingga coordinate ascent memilih nilai berbeda dan membalik label di daerah perbatasan.
+- **Submission replika R1 tidak identik label**: 15.866 dari 362.245 baris (4,38%) berbeda dari `nested-te-audit/submission_fase11_lgbm.csv`, walaupun skornya sama sampai 1e-04. Penyebab paling mungkin perbedaan titik operasi `scale_mean` (konfirmasi 0,9345 vs 0,9782; retur & klaim 0,5122 vs 0,5) — kelas yang skalanya di batas grid, sehingga coordinate ascent memilih nilai berbeda dan membalik label di daerah perbatasan.
 - **Hash aset acuan diverifikasi ulang: 5/5 identik** dengan `run_manifest.json`.
 
 - **Nested Bayesian residual outer fold 0 (LGBM, inner 4-fold, fixed 400): NOL.**
@@ -39,7 +39,7 @@
 
 1. Tidak ada training residual lanjutan: jalur ini ditutup dengan hasil nol yang terukur.
 2. Kenaikan berikutnya harus datang dari **informasi baru**, bukan dari reweighting probabilitas: TE berbobot recency arah mundur, fitur scan prefix, atau TE bersyarat.
-3. Kandidat submission tetap `kataopus/submission_fase11_lgbm.csv` (sudah direproduksi sampai ≤5e-04 pada skor).
+3. Kandidat submission tetap `nested-te-audit/submission_fase11_lgbm.csv` (sudah direproduksi sampai ≤5e-04 pada skor).
 
 ## Status klaim
 

@@ -272,7 +272,7 @@ def finalize(context: Fase11Context, output: Path, models: list[str], sample: pd
         }
         if name == "r1":
             result["submission_parity"] = submission_differences(
-                str(submission_path), str(context.root / "kataopus" / "submission_fase11_lgbm.csv")
+                str(submission_path), str(context.root / "nested-te-audit" / "submission_fase11_lgbm.csv")
             )
             if result["submission_parity"]["exact_match"]:
                 result["status"] = "EXACT_SUBMISSION_PARITY"

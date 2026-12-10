@@ -1,8 +1,8 @@
-# Audit Folder `kataopus` + Peringkat Follow-up
+# Audit Folder `nested-te-audit` + Peringkat Follow-up
 
 **Tanggal:** 25 November 2026
-**Objek:** `kataopus/` — hasil kerja model lain ("opus") untuk Kaggle Task 1 DataVidia (`task-1-datavidia-11-0`, tim `#admin123`)
-**Kandidat yang diajukan opus:** `kataopus/submission_fase11_lgbm.csv` (klaim OOF honest 0,57909 ± 0,0007)
+**Objek:** `nested-te-audit/` — eksperimen nested target encoding dan scaling untuk Kaggle Task 1 DataVidia (`task-1-datavidia-11-0`, tim `#admin123`)
+**Kandidat utama:** `nested-te-audit/submission_fase11_lgbm.csv` (klaim OOF honest 0,57909 ± 0,0007)
 **Sifat dokumen:** audit + rencana. Tidak ada submit, tidak ada unggahan, tidak ada berkas jalur GBDT yang ditimpa.
 
 ---
@@ -222,10 +222,10 @@ Kriteria: (potensi kenaikan × peluang berhasil) ÷ biaya, ditambah nilai keputu
 export PYTHONIOENCODING=utf-8
 
 # fold 0 Fase 11 (~4 menit)  -> _audit_fold0_result.json
-python -u kataopus/_audit_fold0.py 2>&1 | tee kataopus/_audit_fold0.log
+python -u nested-te-audit/_audit_fold0.py 2>&1 | tee nested-te-audit/_audit_fold0.log
 
 # rutin scaling pada npz repo (~1 menit) -> _audit_scale_repro_result.json
-python -u kataopus/_audit_scale_repro.py
+python -u nested-te-audit/_audit_scale_repro.py
 ```
 
 Hasil tercatat:
